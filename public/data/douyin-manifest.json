@@ -1,6 +1,10 @@
 {
-  "updatedAt": "2026-11-27T22:33:43.166Z",
+  "updatedAt": "2026-12-01T04:33:15.399Z",
   "dates": [
+    {
+      "date": "2026-12-01",
+      "report": "douyin-report-2026-12-01.json"
+    },
     {
       "date": "2026-11-28",
       "report": "douyin-report-2026-11-28.json"
