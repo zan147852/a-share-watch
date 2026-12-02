@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "status": "awaiting_close",
-  "startedAt": "2026-11-30T20:25:38.258Z",
+  "startedAt": "2026-12-02T04:48:21.262Z",
   "phase": "尚未到北京时间15:20，不生成收盘名单",
   "done": 0,
   "total": 0,
-  "generatedAt": "2026-11-30T20:25:38.258Z",
+  "generatedAt": "2026-12-02T04:48:21.262Z",
   "candidateCount": 0
 }
