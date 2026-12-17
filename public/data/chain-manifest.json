@@ -1,6 +1,11 @@
 {
-  "updatedAt": "2026-12-03T09:42:01.082Z",
+  "updatedAt": "2026-12-17T14:57:05.621Z",
   "dates": [
+    {
+      "date": "2026-12-17",
+      "status": "partial",
+      "candidateCount": 43
+    },
     {
       "date": "2026-12-03",
       "status": "partial",

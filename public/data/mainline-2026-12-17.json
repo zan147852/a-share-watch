@@ -1,0 +1,5950 @@
+{
+  "schema": 1,
+  "version": "v0.3-mainline",
+  "date": "2026-12-17",
+  "previousDate": "2026-12-16",
+  "marketCoverage": 0.6971958389868838,
+  "status": "partial",
+  "frozenAt": "2026-12-17T14:52:48.060Z",
+  "retrospective": false,
+  "membershipDate": "2026-12-17",
+  "catalog": {
+    "source": "新浪概念分类",
+    "total": 172,
+    "valid": 171
+  },
+  "pool": {
+    "status": "complete",
+    "count": 48,
+    "error": null
+  },
+  "news": {
+    "status": "complete",
+    "count": 2596
+  },
+  "themes": [
+    {
+      "id": "gn_5Ggn",
+      "name": "5G概念",
+      "date": "2026-12-17",
+      "membershipDate": "2026-12-17",
+      "retrospective": false,
+      "memberCount": 40,
+      "coverage": 0.7,
+      "pct": 0.0193387964607161,
+      "state": "证据不足",
+      "steps": [
+        {
+          "key": "news",
+          "name": "消息级别",
+          "status": "review",
+          "summary": "公司事件：待原文与业务受益复核",
+          "items": [
+            {
+              "id": "em-202612163957171942",
+              "title": "美光与苹果将为苹果的5G调制解调器开发内存解决方案",
+              "publishedAt": "2026-12-16T14:18:06.000Z",
+              "source": "东方财富公开快讯",
+              "url": "https://finance.eastmoney.com/a/202612163957171942.html",
+              "publicText": true,
+              "stockCodes": [],
+              "subjects": [],
+              "classification": {
+                "tier": "公司事件",
+                "rank": 1,
+                "catalyst": true,
+                "reason": "公司关联及事件动作关键词命中"
+              },
+              "matchedKeywords": [
+                "5G"
+              ]
+            },
+            {
+              "id": "em-202612173957862964",
+              "title": "主力资金监控：5G概念板块净流入超69亿",
+              "publishedAt": "2026-12-17T06:22:39.000Z",
+              "source": "东方财富公开快讯",
+              "url": "https://finance.eastmoney.com/a/202612173957862964.html",
+              "publicText": true,
+              "stockCodes": [],
+              "subjects": [],
+              "classification": {
+                "tier": "一般资讯",
+                "rank": 0,
+                "catalyst": false,
+                "reason": "未识别明确实施动作"
+              },
+              "matchedKeywords": [
+                "5G"
+              ]
+            }
+          ],
+          "coverage": "complete",
+          "definition": "机器按媒体标题/原文关键词分级；不把媒体A/B/C等级当政策级别，不推断消息首次公开或公司实际受益。"
+        },
+        {
+          "key": "tide",
+          "name": "首板潮",
+          "status": "unknown",
+          "summary": "首板或成分覆盖不足",
+          "firstBoards": [
+            {
+              "code": "002881",
+              "name": "美格智能",
+              "close": 43.05,
+              "streak": 1,
+              "firstTime": "09:34:15",
+              "breaks": 1,
+              "source": "东方财富涨停池"
+            }
+          ],
+          "earlyCount": 1,
+          "limitCount": 1,
+          "coverage": 0.7,
+          "missingLimits": 0,
+          "upBreadth": 0.75,
+          "breakoutBreadth": 0.07142857142857142,
+          "volumeRatio": 1.2700586431422647,
+          "volumeCoverage": 1,
+          "index": null,
+          "proxyPassed": false,
+          "definition": "早盘窗口含集合竞价首次封板09:25至10:30；只统计收盘仍涨停且非连续涨停的首板。广度/量比是成分代理，不能替代官方板块指数创新高；不包含盘中炸板后未回封股票。"
+        },
+        {
+          "key": "capacity",
+          "name": "容量中军",
+          "status": "unknown",
+          "summary": "缺目标日市值或成分覆盖，不能确认中军",
+          "stocks": [
+            {
+              "code": "002281",
+              "name": "光迅科技",
+              "cap": 88482919292.2,
+              "pct": 0.010492485112014283,
+              "volumeRatio": 0.931231276723714,
+              "participating": false
+            },
+            {
+              "code": "002261",
+              "name": "拓维信息",
+              "cap": 32918383699.66,
+              "pct": -0.029028656494231475,
+              "volumeRatio": 0.6237759594996856,
+              "participating": false
+            },
+            {
+              "code": "600487",
+              "name": "亨通光电",
+              "cap": 97077199235.52,
+              "pct": 0.006649616368286315,
+              "volumeRatio": 1.2583245647592334,
+              "participating": false
+            }
+          ],
+          "coverage": 0.7,
+          "definition": "总市值≥100亿元，按目标日成交额挑前3只；至少1只涨幅≥2%且成交量/此前5日均量≥1.2。大市值只提供容量候选身份。"
+        },
+        {
+          "key": "oldLeader",
+          "name": "老龙异动",
+          "status": "unknown",
+          "summary": "历史强势候选尚未完整复核",
+          "stocks": [
+            {
+              "code": "002261",
+              "name": "拓维信息",
+              "pastBoards": 5,
+              "maxChain": 5,
+              "dates": [
+                "2026-11-26",
+                "2026-11-27",
+                "2026-11-30",
+                "2026-12-01",
+                "2026-12-02"
+              ],
+              "previousPct": 0.03306420607458671,
+              "pct": -0.029028656494231475,
+              "advanced": true,
+              "currentActive": false
+            },
+            {
+              "code": "002148",
+              "name": "北纬科技",
+              "pastBoards": 7,
+              "maxChain": 4,
+              "dates": [
+                "2026-11-13",
+                "2026-11-16",
+                "2026-11-18",
+                "2026-11-23",
+                "2026-11-26"
+              ],
+              "previousPct": -0.039893617021276584,
+              "pct": -0.018005540166204925,
+              "advanced": false,
+              "currentActive": false
+            }
+          ],
+          "unchecked": 0,
+          "definition": "在目标日之前60个交易日，排除最近5个交易日，至少3次涨停且曾2连板；前一交易日涨≥3%，今日涨≥3%且量比≥1.2。属于历史强势代理，题材归属和老龙身份仍需复核。"
+        },
+        {
+          "key": "nextDay",
+          "name": "次日验证",
+          "status": "pending",
+          "summary": "缺少前一交易日事前冻结名单，不能事后补选赢家"
+        }
+      ],
+      "snapshot": {
+        "memberCodes": [
+          "000063",
+          "002093",
+          "002104",
+          "002115",
+          "002148",
+          "002194",
+          "002261",
+          "002281",
+          "002313",
+          "002316",
+          "002364",
+          "002369",
+          "002446",
+          "002491",
+          "002544",
+          "002881",
+          "300025",
+          "300047",
+          "300050",
+          "300077",
+          "300134",
+          "300250",
+          "300288",
+          "300292",
+          "300299",
+          "300310",
+          "300565",
+          "300597",
+          "300615",
+          "600050",
+          "600105",
+          "600198",
+          "600345",
+          "600487",
+          "600498",
+          "600522",
+          "600728",
+          "600770",
+          "603322",
+          "603602"
+        ],
+        "firstBoards": [
+          {
+            "code": "002881",
+            "name": "美格智能",
+            "close": 43.05,
+            "streak": 1,
+            "firstTime": "09:34:15",
+            "breaks": 1,
+            "source": "东方财富涨停池"
+          }
+        ],
+        "leaders": [
+          {
+            "code": "002881",
+            "name": "美格智能",
+            "close": 43.05,
+            "streak": 1,
+            "firstTime": "09:34:15",
+            "breaks": 1,
+            "source": "东方财富涨停池"
+          }
+        ],
+        "capacity": [
+          {
+            "code": "002281",
+            "name": "光迅科技",
+            "cap": 88482919292.2,
+            "pct": 0.010492485112014283,
+            "volumeRatio": 0.931231276723714,
+            "participating": false
+          },
+          {
+            "code": "002261",
+            "name": "拓维信息",
+            "cap": 32918383699.66,
+            "pct": -0.029028656494231475,
+            "volumeRatio": 0.6237759594996856,
+            "participating": false
+          },
+          {
+            "code": "600487",
+            "name": "亨通光电",
+            "cap": 97077199235.52,
+            "pct": 0.006649616368286315,
+            "volumeRatio": 1.2583245647592334,
+            "participating": false
+          }
+        ],
+        "oldLeaders": [
+          {
+            "code": "002261",
+            "name": "拓维信息",
+            "pastBoards": 5,
+            "maxChain": 5,
+            "dates": [
+              "2026-11-26",
+              "2026-11-27",
+              "2026-11-30",
+              "2026-12-01",
+              "2026-12-02"
+            ],
+            "previousPct": 0.03306420607458671,
+            "pct": -0.029028656494231475,
+            "advanced": true,
+            "currentActive": false
+          },
+          {
+            "code": "002148",
+            "name": "北纬科技",
+            "pastBoards": 7,
+            "maxChain": 4,
+            "dates": [
+              "2026-11-13",
+              "2026-11-16",
+              "2026-11-18",
+              "2026-11-23",
+              "2026-11-26"
+            ],
+            "previousPct": -0.039893617021276584,
+            "pct": -0.018005540166204925,
+            "advanced": false,
+            "currentActive": false
+          }
+        ],
+        "complete": {
+          "firstBoards": false,
+          "capacity": false
+        }
+      },
+      "passedCount": 0,
+      "reviewCount": 1,
+      "definition": "各阈值为v0.3初版研究规则，未证明预测收益；五步规则共振仍不等于买入许可。"
+    },
+    {
+      "id": "gn_qcdz",
+      "name": "汽车电子",
+      "date": "2026-12-17",
+      "membershipDate": "2026-12-17",
+      "retrospective": false,
+      "memberCount": 30,
+      "coverage": 0.8666666666666667,
+      "pct": 0.012253471131940162,
+      "state": "证据不足",
+      "steps": [
+        {
+          "key": "news",
+          "name": "消息级别",
+          "status": "review",
+          "summary": "公司事件：待原文与业务受益复核",
+          "items": [
+            {
+              "id": "em-202612163956540361",
+              "title": "投资8.2亿元扩张覆铜板产能 南亚新材押注AI与汽车电子赛道",
+              "publishedAt": "2026-12-16T01:09:00.000Z",
+              "source": "东方财富公开快讯",
+              "url": "https://finance.eastmoney.com/a/202612163956540361.html",
+              "publicText": true,
+              "stockCodes": [
+                "688519"
+              ],
+              "subjects": [],
+              "classification": {
+                "tier": "公司事件",
+                "rank": 1,
+                "catalyst": true,
+                "reason": "公司关联及事件动作关键词命中"
+              },
+              "matchedKeywords": [
+                "汽车电子"
+              ]
+            },
+            {
+              "id": "em-202612153955720910",
+              "title": "蔚来ES9获批上海、合肥两地L3级自动驾驶道路测试牌照",
+              "publishedAt": "2026-12-15T07:40:51.000Z",
+              "source": "东方财富公开快讯",
+              "url": "https://finance.eastmoney.com/a/202612153955720910.html",
+              "publicText": true,
+              "stockCodes": [],
+              "subjects": [],
+              "classification": {
+                "tier": "公司事件",
+                "rank": 1,
+                "catalyst": true,
+                "reason": "公司关联及事件动作关键词命中"
+              },
+              "matchedKeywords": [
+                "自动驾驶"
+              ]
+            },
+            {
+              "id": "em-202612173957300857",
+              "title": "特斯拉申请加州无人驾驶测试许可，为进军自动驾驶出租车市场铺路",
+              "publishedAt": "2026-12-16T23:37:09.000Z",
+              "source": "东方财富公开快讯",
+              "url": "https://finance.eastmoney.com/a/202612173957300857.html",
+              "publicText": true,
+              "stockCodes": [],
+              "subjects": [],
+              "classification": {
+                "tier": "一般资讯",
+                "rank": 0,
+                "catalyst": false,
+                "reason": "未识别明确实施动作"
+              },
+              "matchedKeywords": [
+                "自动驾驶",
+                "无人驾驶"
+              ]
+            },
+            {
+              "id": "em-202612163957221730",
+              "title": "特斯拉已向加利福尼亚州机动车管理局申请无人驾驶汽车测试许可加州机动车管理局表示：目前正在审核该申请",
+              "publishedAt": "2026-12-16T15:29:24.000Z",
+              "source": "东方财富公开快讯",
+              "url": "https://finance.eastmoney.com/a/202612163957221730.html",
+              "publicText": true,
+              "stockCodes": [],
+              "subjects": [],
+              "classification": {
+                "tier": "一般资讯",
+                "rank": 0,
+                "catalyst": false,
+                "reason": "未识别明确实施动作"
+              },
+              "matchedKeywords": [
+                "无人驾驶"
+              ]
+            },
+            {
+              "id": "em-202612153956085766",
+              "title": "高通完成对人工智能和自动驾驶软件开发商AImotive的收购",
+              "publishedAt": "2026-12-15T13:59:58.000Z",
+              "source": "东方财富公开快讯",
+              "url": "https://finance.eastmoney.com/a/202612153956085766.html",
+              "publicText": true,
+              "stockCodes": [],
+              "subjects": [],
+              "classification": {
+                "tier": "一般资讯",
+                "rank": 0,
+                "catalyst": false,
+                "reason": "未识别明确实施动作"
+              },
+              "matchedKeywords": [
+                "自动驾驶"
+              ]
+            }
+          ],
+          "coverage": "complete",
+          "definition": "机器按媒体标题/原文关键词分级；不把媒体A/B/C等级当政策级别，不推断消息首次公开或公司实际受益。"
+        },
+        {
+          "key": "tide",
+          "name": "首板潮",
+          "status": "unknown",
+          "summary": "首板或成分覆盖不足",
+          "firstBoards": [
+            {
+              "code": "600654",
+              "name": "中安科",
+              "close": 2.87,
+              "streak": 1,
+              "firstTime": "09:50:39",
+              "breaks": 0,
+              "source": "东方财富涨停池"
+            },
+            {
+              "code": "002368",
+              "name": "太极股份",
+              "close": 13.02,
+              "streak": 1,
+              "firstTime": "10:22:03",
+              "breaks": 0,
+              "source": "东方财富涨停池"
+            }
+          ],
+          "earlyCount": 2,
+          "limitCount": 2,
+          "coverage": 0.8666666666666667,
+          "missingLimits": 0,
+          "upBreadth": 0.5769230769230769,
+          "breakoutBreadth": 0.07692307692307693,
+          "volumeRatio": 1.0380201219764436,
+          "volumeCoverage": 1,
+          "index": null,
+          "proxyPassed": false,
+          "definition": "早盘窗口含集合竞价首次封板09:25至10:30；只统计收盘仍涨停且非连续涨停的首板。广度/量比是成分代理，不能替代官方板块指数创新高；不包含盘中炸板后未回封股票。"
+        },
+        {
+          "key": "capacity",
+          "name": "容量中军",
+          "status": "unknown",
+          "summary": "缺目标日市值或成分覆盖，不能确认中军",
+          "stocks": [
+            {
+              "code": "002463",
+              "name": "沪电股份",
+              "cap": 159842624334.5,
+              "pct": 0.038979001634603216,
+              "volumeRatio": 1.5892702211011749,
+              "participating": true
+            },
+            {
+              "code": "000823",
+              "name": "超声电子",
+              "cap": 12416708992.570002,
+              "pct": 0.0033653846153847145,
+              "volumeRatio": 1.3245626711721883,
+              "participating": false
+            },
+            {
+              "code": "601689",
+              "name": "拓普集团",
+              "cap": 91375394796.4,
+              "pct": -0.029710278649197286,
+              "volumeRatio": 1.2299908303783094,
+              "participating": false
+            }
+          ],
+          "coverage": 0.8666666666666667,
+          "definition": "总市值≥100亿元，按目标日成交额挑前3只；至少1只涨幅≥2%且成交量/此前5日均量≥1.2。大市值只提供容量候选身份。"
+        },
+        {
+          "key": "oldLeader",
+          "name": "老龙异动",
+          "status": "unknown",
+          "summary": "历史强势候选尚未完整复核",
+          "stocks": [
+            {
+              "code": "600198",
+              "name": "大唐电信",
+              "pastBoards": 4,
+              "maxChain": 3,
+              "dates": [
+                "2026-12-02",
+                "2026-12-03",
+                "2026-12-04",
+                "2026-12-09"
+              ],
+              "previousPct": -0.026206896551724146,
+              "pct": 0.03824362606232312,
+              "advanced": false,
+              "currentActive": false
+            },
+            {
+              "code": "000823",
+              "name": "超声电子",
+              "pastBoards": 6,
+              "maxChain": 2,
+              "dates": [
+                "2026-10-13",
+                "2026-10-14",
+                "2026-11-09",
+                "2026-11-20",
+                "2026-12-01"
+              ],
+              "previousPct": 0.060142711518858194,
+              "pct": 0.0033653846153847145,
+              "advanced": true,
+              "currentActive": false
+            }
+          ],
+          "unchecked": 0,
+          "definition": "在目标日之前60个交易日，排除最近5个交易日，至少3次涨停且曾2连板；前一交易日涨≥3%，今日涨≥3%且量比≥1.2。属于历史强势代理，题材归属和老龙身份仍需复核。"
+        },
+        {
+          "key": "nextDay",
+          "name": "次日验证",
+          "status": "pending",
+          "summary": "缺少前一交易日事前冻结名单，不能事后补选赢家"
+        }
+      ],
+      "snapshot": {
+        "memberCodes": [
+          "000030",
+          "000823",
+          "000887",
+          "000901",
+          "000988",
+          "002048",
+          "002232",
+          "002284",
+          "002368",
+          "002405",
+          "002446",
+          "002456",
+          "002463",
+          "002635",
+          "002664",
+          "300032",
+          "300209",
+          "300256",
+          "300304",
+          "300496",
+          "600081",
+          "600198",
+          "600525",
+          "600654",
+          "600699",
+          "600718",
+          "600741",
+          "601689",
+          "601799",
+          "603788"
+        ],
+        "firstBoards": [
+          {
+            "code": "600654",
+            "name": "中安科",
+            "close": 2.87,
+            "streak": 1,
+            "firstTime": "09:50:39",
+            "breaks": 0,
+            "source": "东方财富涨停池"
+          },
+          {
+            "code": "002368",
+            "name": "太极股份",
+            "close": 13.02,
+            "streak": 1,
+            "firstTime": "10:22:03",
+            "breaks": 0,
+            "source": "东方财富涨停池"
+          }
+        ],
+        "leaders": [
+          {
+            "code": "600654",
+            "name": "中安科",
+            "close": 2.87,
+            "streak": 1,
+            "firstTime": "09:50:39",
+            "breaks": 0,
+            "source": "东方财富涨停池"
+          },
+          {
+            "code": "002368",
+            "name": "太极股份",
+            "close": 13.02,
+            "streak": 1,
+            "firstTime": "10:22:03",
+            "breaks": 0,
+            "source": "东方财富涨停池"
+          }
+        ],
+        "capacity": [
+          {
+            "code": "002463",
+            "name": "沪电股份",
+            "cap": 159842624334.5,
+            "pct": 0.038979001634603216,
+            "volumeRatio": 1.5892702211011749,
+            "participating": true
+          },
+          {
+            "code": "000823",
+            "name": "超声电子",
+            "cap": 12416708992.570002,
+            "pct": 0.0033653846153847145,
+            "volumeRatio": 1.3245626711721883,
+            "participating": false
+          },
+          {
+            "code": "601689",
+            "name": "拓普集团",
+            "cap": 91375394796.4,
+            "pct": -0.029710278649197286,
+            "volumeRatio": 1.2299908303783094,
+            "participating": false
+          }
+        ],
+        "oldLeaders": [
+          {
+            "code": "600198",
+            "name": "大唐电信",
+            "pastBoards": 4,
+            "maxChain": 3,
+            "dates": [
+              "2026-12-02",
+              "2026-12-03",
+              "2026-12-04",
+              "2026-12-09"
+            ],
+            "previousPct": -0.026206896551724146,
+            "pct": 0.03824362606232312,
+            "advanced": false,
+            "currentActive": false
+          },
+          {
+            "code": "000823",
+            "name": "超声电子",
+            "pastBoards": 6,
+            "maxChain": 2,
+            "dates": [
+              "2026-10-13",
+              "2026-10-14",
+              "2026-11-09",
+              "2026-11-20",
+              "2026-12-01"
+            ],
+            "previousPct": 0.060142711518858194,
+            "pct": 0.0033653846153847145,
+            "advanced": true,
+            "currentActive": false
+          }
+        ],
+        "complete": {
+          "firstBoards": false,
+          "capacity": false
+        }
+      },
+      "passedCount": 0,
+      "reviewCount": 1,
+      "definition": "各阈值为v0.3初版研究规则，未证明预测收益；五步规则共振仍不等于买入许可。"
+    },
+    {
+      "id": "gn_hwhm",
+      "name": "华为鸿蒙",
+      "date": "2026-12-17",
+      "membershipDate": "2026-12-17",
+      "retrospective": false,
+      "memberCount": 40,
+      "coverage": 0.475,
+      "pct": 0.011094249233102222,
+      "state": "证据不足",
+      "steps": [
+        {
+          "key": "news",
+          "name": "消息级别",
+          "status": "review",
+          "summary": "公司事件：待原文与业务受益复核",
+          "items": [
+            {
+              "id": "em-202612153955698695",
+              "title": "博通集成：公司多颗芯片通过鸿蒙相关认证",
+              "publishedAt": "2026-12-15T07:02:00.000Z",
+              "source": "东方财富公开快讯",
+              "url": "https://finance.eastmoney.com/a/202612153955698695.html",
+              "publicText": true,
+              "stockCodes": [
+                "603068"
+              ],
+              "subjects": [],
+              "classification": {
+                "tier": "公司事件",
+                "rank": 1,
+                "catalyst": true,
+                "reason": "公司关联及事件动作关键词命中"
+              },
+              "matchedKeywords": [
+                "鸿蒙"
+              ]
+            },
+            {
+              "id": "em-202612143954662052",
+              "title": "好上好：在电力鸿蒙生态上可提供硬件模组及相关软件层面的适配和应用开发",
+              "publishedAt": "2026-12-14T07:23:00.000Z",
+              "source": "东方财富公开快讯",
+              "url": "https://finance.eastmoney.com/a/202612143954662052.html",
+              "publicText": true,
+              "stockCodes": [
+                "001298"
+              ],
+              "subjects": [],
+              "classification": {
+                "tier": "一般资讯",
+                "rank": 0,
+                "catalyst": false,
+                "reason": "未识别明确实施动作"
+              },
+              "matchedKeywords": [
+                "鸿蒙"
+              ]
+            }
+          ],
+          "coverage": "complete",
+          "definition": "机器按媒体标题/原文关键词分级；不把媒体A/B/C等级当政策级别，不推断消息首次公开或公司实际受益。"
+        },
+        {
+          "key": "tide",
+          "name": "首板潮",
+          "status": "unknown",
+          "summary": "首板或成分覆盖不足",
+          "firstBoards": [
+            {
+              "code": "002197",
+              "name": "证通电子",
+              "close": 9,
+              "streak": 1,
+              "firstTime": "13:43:33",
+              "breaks": 1,
+              "source": "东方财富涨停池"
+            }
+          ],
+          "earlyCount": 0,
+          "limitCount": 1,
+          "coverage": 0.475,
+          "missingLimits": 0,
+          "upBreadth": 0.631578947368421,
+          "breakoutBreadth": 0.05263157894736842,
+          "volumeRatio": 1.044964046004392,
+          "volumeCoverage": 1,
+          "index": null,
+          "proxyPassed": false,
+          "definition": "早盘窗口含集合竞价首次封板09:25至10:30；只统计收盘仍涨停且非连续涨停的首板。广度/量比是成分代理，不能替代官方板块指数创新高；不包含盘中炸板后未回封股票。"
+        },
+        {
+          "key": "capacity",
+          "name": "容量中军",
+          "status": "unknown",
+          "summary": "缺目标日市值或成分覆盖，不能确认中军",
+          "stocks": [
+            {
+              "code": "002261",
+              "name": "拓维信息",
+              "cap": 32918383699.66,
+              "pct": -0.029028656494231475,
+              "volumeRatio": 0.6237759594996856,
+              "participating": false
+            },
+            {
+              "code": "002558",
+              "name": "巨人网络",
+              "cap": 35616531336.54,
+              "pct": -0.011081794195250683,
+              "volumeRatio": 0.514042981700767,
+              "participating": false
+            },
+            {
+              "code": "000997",
+              "name": "新 大 陆",
+              "cap": 18863883177.3,
+              "pct": 0.008121277747699107,
+              "volumeRatio": 0.7686976350113548,
+              "participating": false
+            }
+          ],
+          "coverage": 0.475,
+          "definition": "总市值≥100亿元，按目标日成交额挑前3只；至少1只涨幅≥2%且成交量/此前5日均量≥1.2。大市值只提供容量候选身份。"
+        },
+        {
+          "key": "oldLeader",
+          "name": "老龙异动",
+          "status": "unknown",
+          "summary": "历史强势候选尚未完整复核",
+          "stocks": [
+            {
+              "code": "002197",
+              "name": "证通电子",
+              "pastBoards": 7,
+              "maxChain": 6,
+              "dates": [
+                "2026-11-26",
+                "2026-11-27",
+                "2026-11-30",
+                "2026-12-01",
+                "2026-12-02"
+              ],
+              "previousPct": -0.05214368482039411,
+              "pct": 0.10024449877750619,
+              "advanced": false,
+              "currentActive": false
+            },
+            {
+              "code": "002261",
+              "name": "拓维信息",
+              "pastBoards": 5,
+              "maxChain": 5,
+              "dates": [
+                "2026-11-26",
+                "2026-11-27",
+                "2026-11-30",
+                "2026-12-01",
+                "2026-12-02"
+              ],
+              "previousPct": 0.03306420607458671,
+              "pct": -0.029028656494231475,
+              "advanced": true,
+              "currentActive": false
+            }
+          ],
+          "unchecked": 0,
+          "definition": "在目标日之前60个交易日，排除最近5个交易日，至少3次涨停且曾2连板；前一交易日涨≥3%，今日涨≥3%且量比≥1.2。属于历史强势代理，题材归属和老龙身份仍需复核。"
+        },
+        {
+          "key": "nextDay",
+          "name": "次日验证",
+          "status": "pending",
+          "summary": "缺少前一交易日事前冻结名单，不能事后补选赢家"
+        }
+      ],
+      "snapshot": {
+        "memberCodes": [
+          "000560",
+          "000676",
+          "000997",
+          "002123",
+          "002139",
+          "002197",
+          "002212",
+          "002261",
+          "002558",
+          "002599",
+          "002869",
+          "002908",
+          "003029",
+          "003032",
+          "300036",
+          "300047",
+          "300250",
+          "300339",
+          "300364",
+          "300459",
+          "300496",
+          "300531",
+          "300542",
+          "300579",
+          "300598",
+          "300608",
+          "300624",
+          "300634",
+          "300674",
+          "300766",
+          "300826",
+          "300830",
+          "300941",
+          "301221",
+          "301236",
+          "301270",
+          "603496",
+          "603610",
+          "603927",
+          "605299"
+        ],
+        "firstBoards": [
+          {
+            "code": "002197",
+            "name": "证通电子",
+            "close": 9,
+            "streak": 1,
+            "firstTime": "13:43:33",
+            "breaks": 1,
+            "source": "东方财富涨停池"
+          }
+        ],
+        "leaders": [
+          {
+            "code": "002197",
+            "name": "证通电子",
+            "close": 9,
+            "streak": 1,
+            "firstTime": "13:43:33",
+            "breaks": 1,
+            "source": "东方财富涨停池"
+          }
+        ],
+        "capacity": [
+          {
+            "code": "002261",
+            "name": "拓维信息",
+            "cap": 32918383699.66,
+            "pct": -0.029028656494231475,
+            "volumeRatio": 0.6237759594996856,
+            "participating": false
+          },
+          {
+            "code": "002558",
+            "name": "巨人网络",
+            "cap": 35616531336.54,
+            "pct": -0.011081794195250683,
+            "volumeRatio": 0.514042981700767,
+            "participating": false
+          },
+          {
+            "code": "000997",
+            "name": "新 大 陆",
+            "cap": 18863883177.3,
+            "pct": 0.008121277747699107,
+            "volumeRatio": 0.7686976350113548,
+            "participating": false
+          }
+        ],
+        "oldLeaders": [
+          {
+            "code": "002197",
+            "name": "证通电子",
+            "pastBoards": 7,
+            "maxChain": 6,
+            "dates": [
+              "2026-11-26",
+              "2026-11-27",
+              "2026-11-30",
+              "2026-12-01",
+              "2026-12-02"
+            ],
+            "previousPct": -0.05214368482039411,
+            "pct": 0.10024449877750619,
+            "advanced": false,
+            "currentActive": false
+          },
+          {
+            "code": "002261",
+            "name": "拓维信息",
+            "pastBoards": 5,
+            "maxChain": 5,
+            "dates": [
+              "2026-11-26",
+              "2026-11-27",
+              "2026-11-30",
+              "2026-12-01",
+              "2026-12-02"
+            ],
+            "previousPct": 0.03306420607458671,
+            "pct": -0.029028656494231475,
+            "advanced": true,
+            "currentActive": false
+          }
+        ],
+        "complete": {
+          "firstBoards": false,
+          "capacity": false
+        }
+      },
+      "passedCount": 0,
+      "reviewCount": 1,
+      "definition": "各阈值为v0.3初版研究规则，未证明预测收益；五步规则共振仍不等于买入许可。"
+    },
+    {
+      "id": "gn_hwgn",
+      "name": "华为概念",
+      "date": "2026-12-17",
+      "membershipDate": "2026-12-17",
+      "retrospective": false,
+      "memberCount": 49,
+      "coverage": 0.6326530612244898,
+      "pct": 0.008159610576232719,
+      "state": "证据不足",
+      "steps": [
+        {
+          "key": "news",
+          "name": "消息级别",
+          "status": "review",
+          "summary": "公司事件：待原文与业务受益复核",
+          "items": [
+            {
+              "id": "em-202612163956964161",
+              "title": "福龙马与华为云联合发布环卫机器人",
+              "publishedAt": "2026-12-16T10:18:53.000Z",
+              "source": "东方财富公开快讯",
+              "url": "https://finance.eastmoney.com/a/202612163956964161.html",
+              "publicText": true,
+              "stockCodes": [
+                "603686"
+              ],
+              "subjects": [],
+              "classification": {
+                "tier": "公司事件",
+                "rank": 1,
+                "catalyst": true,
+                "reason": "公司关联及事件动作关键词命中"
+              },
+              "matchedKeywords": [
+                "华为"
+              ]
+            },
+            {
+              "id": "em-202612153955699696",
+              "title": "华为余承东：问界品牌累计交付126万辆 销售均价近40万元",
+              "publishedAt": "2026-12-15T07:02:00.000Z",
+              "source": "东方财富公开快讯",
+              "url": "https://finance.eastmoney.com/a/202612153955699696.html",
+              "publicText": true,
+              "stockCodes": [
+                "601127"
+              ],
+              "subjects": [],
+              "classification": {
+                "tier": "公司事件",
+                "rank": 1,
+                "catalyst": true,
+                "reason": "公司关联及事件动作关键词命中"
+              },
+              "matchedKeywords": [
+                "华为"
+              ]
+            },
+            {
+              "id": "em-202612153955640652",
+              "title": "华为云联合任意门、元汐发布多场景交互AI硬件解决方案",
+              "publishedAt": "2026-12-15T05:28:44.000Z",
+              "source": "东方财富公开快讯",
+              "url": "https://finance.eastmoney.com/a/202612153955640652.html",
+              "publicText": true,
+              "stockCodes": [],
+              "subjects": [],
+              "classification": {
+                "tier": "公司事件",
+                "rank": 1,
+                "catalyst": true,
+                "reason": "公司关联及事件动作关键词命中"
+              },
+              "matchedKeywords": [
+                "华为"
+              ]
+            },
+            {
+              "id": "em-202612173957779322",
+              "title": "字节、华为、阿里、腾讯集中布局智能座舱，智能网联汽车ETF鹏华涨超2%",
+              "publishedAt": "2026-12-17T02:39:13.000Z",
+              "source": "东方财富公开快讯",
+              "url": "https://finance.eastmoney.com/a/202612173957779322.html",
+              "publicText": true,
+              "stockCodes": [],
+              "subjects": [],
+              "classification": {
+                "tier": "一般资讯",
+                "rank": 0,
+                "catalyst": false,
+                "reason": "未识别明确实施动作"
+              },
+              "matchedKeywords": [
+                "华为"
+              ]
+            },
+            {
+              "id": "em-202612173957566042",
+              "title": "超声电子：目前没有产品供货华为",
+              "publishedAt": "2026-12-17T01:24:34.000Z",
+              "source": "东方财富公开快讯",
+              "url": "https://finance.eastmoney.com/a/202612173957566042.html",
+              "publicText": true,
+              "stockCodes": [
+                "000823"
+              ],
+              "subjects": [],
+              "classification": {
+                "tier": "一般资讯",
+                "rank": 0,
+                "catalyst": false,
+                "reason": "未识别明确实施动作"
+              },
+              "matchedKeywords": [
+                "华为"
+              ]
+            }
+          ],
+          "coverage": "complete",
+          "definition": "机器按媒体标题/原文关键词分级；不把媒体A/B/C等级当政策级别，不推断消息首次公开或公司实际受益。"
+        },
+        {
+          "key": "tide",
+          "name": "首板潮",
+          "status": "unknown",
+          "summary": "首板或成分覆盖不足",
+          "firstBoards": [],
+          "earlyCount": 0,
+          "limitCount": 0,
+          "coverage": 0.6326530612244898,
+          "missingLimits": 0,
+          "upBreadth": 0.6451612903225806,
+          "breakoutBreadth": 0.03225806451612903,
+          "volumeRatio": 1.0782229303636792,
+          "volumeCoverage": 1,
+          "index": null,
+          "proxyPassed": false,
+          "definition": "早盘窗口含集合竞价首次封板09:25至10:30；只统计收盘仍涨停且非连续涨停的首板。广度/量比是成分代理，不能替代官方板块指数创新高；不包含盘中炸板后未回封股票。"
+        },
+        {
+          "key": "capacity",
+          "name": "容量中军",
+          "status": "unknown",
+          "summary": "缺目标日市值或成分覆盖，不能确认中军",
+          "stocks": [
+            {
+              "code": "002384",
+              "name": "东山精密",
+              "cap": 159343186442.88,
+              "pct": 0.06120331950207469,
+              "volumeRatio": 1.8327340121792954,
+              "participating": true
+            },
+            {
+              "code": "002475",
+              "name": "立讯精密",
+              "cap": 378761421334.04004,
+              "pct": 0.0309995782370307,
+              "volumeRatio": 1.7774571960457748,
+              "participating": true
+            },
+            {
+              "code": "002281",
+              "name": "光迅科技",
+              "cap": 88482919292.2,
+              "pct": 0.010492485112014283,
+              "volumeRatio": 0.931231276723714,
+              "participating": false
+            }
+          ],
+          "coverage": 0.6326530612244898,
+          "definition": "总市值≥100亿元，按目标日成交额挑前3只；至少1只涨幅≥2%且成交量/此前5日均量≥1.2。大市值只提供容量候选身份。"
+        },
+        {
+          "key": "oldLeader",
+          "name": "老龙异动",
+          "status": "unknown",
+          "summary": "历史强势候选尚未完整复核",
+          "stocks": [
+            {
+              "code": "002579",
+              "name": "中京电子",
+              "pastBoards": 6,
+              "maxChain": 5,
+              "dates": [
+                "2026-11-19",
+                "2026-11-20",
+                "2026-11-23",
+                "2026-11-24",
+                "2026-11-25"
+              ],
+              "previousPct": 0.05958023019634395,
+              "pct": -0.03578274760383393,
+              "advanced": true,
+              "currentActive": false
+            },
+            {
+              "code": "002261",
+              "name": "拓维信息",
+              "pastBoards": 5,
+              "maxChain": 5,
+              "dates": [
+                "2026-11-26",
+                "2026-11-27",
+                "2026-11-30",
+                "2026-12-01",
+                "2026-12-02"
+              ],
+              "previousPct": 0.03306420607458671,
+              "pct": -0.029028656494231475,
+              "advanced": true,
+              "currentActive": false
+            }
+          ],
+          "unchecked": 0,
+          "definition": "在目标日之前60个交易日，排除最近5个交易日，至少3次涨停且曾2连板；前一交易日涨≥3%，今日涨≥3%且量比≥1.2。属于历史强势代理，题材归属和老龙身份仍需复核。"
+        },
+        {
+          "key": "nextDay",
+          "name": "次日验证",
+          "status": "pending",
+          "summary": "缺少前一交易日事前冻结名单，不能事后补选赢家"
+        }
+      ],
+      "snapshot": {
+        "memberCodes": [
+          "000021",
+          "000034",
+          "000917",
+          "000988",
+          "002179",
+          "002194",
+          "002213",
+          "002241",
+          "002256",
+          "002261",
+          "002281",
+          "002309",
+          "002369",
+          "002384",
+          "002475",
+          "002579",
+          "002635",
+          "002706",
+          "002792",
+          "002845",
+          "002878",
+          "002885",
+          "002889",
+          "002897",
+          "002916",
+          "002922",
+          "002927",
+          "002938",
+          "300134",
+          "300136",
+          "300153",
+          "300207",
+          "300256",
+          "300259",
+          "300322",
+          "300433",
+          "300456",
+          "300496",
+          "300545",
+          "300548",
+          "300598",
+          "300602",
+          "300679",
+          "300687",
+          "300735",
+          "300736",
+          "600183",
+          "600189",
+          "600487"
+        ],
+        "firstBoards": [],
+        "leaders": [],
+        "capacity": [
+          {
+            "code": "002384",
+            "name": "东山精密",
+            "cap": 159343186442.88,
+            "pct": 0.06120331950207469,
+            "volumeRatio": 1.8327340121792954,
+            "participating": true
+          },
+          {
+            "code": "002475",
+            "name": "立讯精密",
+            "cap": 378761421334.04004,
+            "pct": 0.0309995782370307,
+            "volumeRatio": 1.7774571960457748,
+            "participating": true
+          },
+          {
+            "code": "002281",
+            "name": "光迅科技",
+            "cap": 88482919292.2,
+            "pct": 0.010492485112014283,
+            "volumeRatio": 0.931231276723714,
+            "participating": false
+          }
+        ],
+        "oldLeaders": [
+          {
+            "code": "002579",
+            "name": "中京电子",
+            "pastBoards": 6,
+            "maxChain": 5,
+            "dates": [
+              "2026-11-19",
+              "2026-11-20",
+              "2026-11-23",
+              "2026-11-24",
+              "2026-11-25"
+            ],
+            "previousPct": 0.05958023019634395,
+            "pct": -0.03578274760383393,
+            "advanced": true,
+            "currentActive": false
+          },
+          {
+            "code": "002261",
+            "name": "拓维信息",
+            "pastBoards": 5,
+            "maxChain": 5,
+            "dates": [
+              "2026-11-26",
+              "2026-11-27",
+              "2026-11-30",
+              "2026-12-01",
+              "2026-12-02"
+            ],
+            "previousPct": 0.03306420607458671,
+            "pct": -0.029028656494231475,
+            "advanced": true,
+            "currentActive": false
+          }
+        ],
+        "complete": {
+          "firstBoards": false,
+          "capacity": false
+        }
+      },
+      "passedCount": 0,
+      "reviewCount": 1,
+      "definition": "各阈值为v0.3初版研究规则，未证明预测收益；五步规则共振仍不等于买入许可。"
+    },
+    {
+      "id": "gn_hjgn",
+      "name": "黄金概念",
+      "date": "2026-12-17",
+      "membershipDate": "2026-12-17",
+      "retrospective": false,
+      "memberCount": 18,
+      "coverage": 1,
+      "pct": 0.006102363409116851,
+      "state": "条件不符",
+      "steps": [
+        {
+          "key": "news",
+          "name": "消息级别",
+          "status": "review",
+          "summary": "部委政策线索：待原文与业务受益复核",
+          "items": [
+            {
+              "id": "em-202612153955577171",
+              "title": "有色金属、纺织行业科技成果评价规范正式发布",
+              "publishedAt": "2026-12-15T02:28:26.000Z",
+              "source": "东方财富公开快讯",
+              "url": "https://finance.eastmoney.com/a/202612153955577171.html",
+              "publicText": true,
+              "stockCodes": [],
+              "subjects": [],
+              "classification": {
+                "tier": "部委政策线索",
+                "rank": 3,
+                "catalyst": true,
+                "reason": "部委机构与实施动作关键词命中"
+              },
+              "matchedKeywords": [
+                "有色金属"
+              ]
+            },
+            {
+              "id": "em-202612163957002974",
+              "title": "北方铜业：年产5万吨高性能压延铜带箔和200万平方米覆铜板项目延期",
+              "publishedAt": "2026-12-16T11:21:34.000Z",
+              "source": "东方财富公开快讯",
+              "url": "https://finance.eastmoney.com/a/202612163957002974.html",
+              "publicText": true,
+              "stockCodes": [
+                "000737"
+              ],
+              "subjects": [],
+              "classification": {
+                "tier": "公司事件",
+                "rank": 1,
+                "catalyst": true,
+                "reason": "公司关联及事件动作关键词命中"
+              },
+              "matchedKeywords": [
+                "铜"
+              ]
+            },
+            {
+              "id": "em-202612163956965319",
+              "title": "北方铜业：签署铜精矿采购重大合同",
+              "publishedAt": "2026-12-16T10:23:52.000Z",
+              "source": "东方财富公开快讯",
+              "url": "https://finance.eastmoney.com/a/202612163956965319.html",
+              "publicText": true,
+              "stockCodes": [
+                "000737"
+              ],
+              "subjects": [],
+              "classification": {
+                "tier": "公司事件",
+                "rank": 1,
+                "catalyst": true,
+                "reason": "公司关联及事件动作关键词命中"
+              },
+              "matchedKeywords": [
+                "铜"
+              ]
+            },
+            {
+              "id": "em-202612163956750667",
+              "title": "超声电子：公司覆铜板产品订单充足 生产经营及交付情况正常",
+              "publishedAt": "2026-12-16T04:56:31.000Z",
+              "source": "东方财富公开快讯",
+              "url": "https://finance.eastmoney.com/a/202612163956750667.html",
+              "publicText": true,
+              "stockCodes": [
+                "000823"
+              ],
+              "subjects": [],
+              "classification": {
+                "tier": "公司事件",
+                "rank": 1,
+                "catalyst": true,
+                "reason": "公司关联及事件动作关键词命中"
+              },
+              "matchedKeywords": [
+                "铜"
+              ]
+            },
+            {
+              "id": "em-202612163956540361",
+              "title": "投资8.2亿元扩张覆铜板产能 南亚新材押注AI与汽车电子赛道",
+              "publishedAt": "2026-12-16T01:09:00.000Z",
+              "source": "东方财富公开快讯",
+              "url": "https://finance.eastmoney.com/a/202612163956540361.html",
+              "publicText": true,
+              "stockCodes": [
+                "688519"
+              ],
+              "subjects": [],
+              "classification": {
+                "tier": "公司事件",
+                "rank": 1,
+                "catalyst": true,
+                "reason": "公司关联及事件动作关键词命中"
+              },
+              "matchedKeywords": [
+                "铜"
+              ]
+            }
+          ],
+          "coverage": "complete",
+          "definition": "机器按媒体标题/原文关键词分级；不把媒体A/B/C等级当政策级别，不推断消息首次公开或公司实际受益。"
+        },
+        {
+          "key": "tide",
+          "name": "首板潮",
+          "status": "fail",
+          "summary": "收盘首板不足 3 家",
+          "firstBoards": [],
+          "earlyCount": 0,
+          "limitCount": 0,
+          "coverage": 1,
+          "missingLimits": 0,
+          "upBreadth": 0.6111111111111112,
+          "breakoutBreadth": 0,
+          "volumeRatio": 0.6872017047472876,
+          "volumeCoverage": 1,
+          "index": null,
+          "proxyPassed": false,
+          "definition": "早盘窗口含集合竞价首次封板09:25至10:30；只统计收盘仍涨停且非连续涨停的首板。广度/量比是成分代理，不能替代官方板块指数创新高；不包含盘中炸板后未回封股票。"
+        },
+        {
+          "key": "capacity",
+          "name": "容量中军",
+          "status": "fail",
+          "summary": "容量候选未达到涨幅与放量门槛",
+          "stocks": [
+            {
+              "code": "601899",
+              "name": "紫金矿业",
+              "cap": 671516130585.25,
+              "pct": 0.024340770791075217,
+              "volumeRatio": 1.134745458476891,
+              "participating": false
+            },
+            {
+              "code": "600547",
+              "name": "山东黄金",
+              "cap": 117046110639.75,
+              "pct": 0.023790322580645062,
+              "volumeRatio": 0.9944902076135852,
+              "participating": false
+            },
+            {
+              "code": "600988",
+              "name": "赤峰黄金",
+              "cap": 86948862901.87999,
+              "pct": 0.013402061855670278,
+              "volumeRatio": 0.6773510269646392,
+              "participating": false
+            }
+          ],
+          "coverage": 1,
+          "definition": "总市值≥100亿元，按目标日成交额挑前3只；至少1只涨幅≥2%且成交量/此前5日均量≥1.2。大市值只提供容量候选身份。"
+        },
+        {
+          "key": "oldLeader",
+          "name": "老龙异动",
+          "status": "fail",
+          "summary": "历史强势候选未出现规则要求的提前异动",
+          "stocks": [],
+          "unchecked": 0,
+          "definition": "在目标日之前60个交易日，排除最近5个交易日，至少3次涨停且曾2连板；前一交易日涨≥3%，今日涨≥3%且量比≥1.2。属于历史强势代理，题材归属和老龙身份仍需复核。"
+        },
+        {
+          "key": "nextDay",
+          "name": "次日验证",
+          "status": "pending",
+          "summary": "缺少前一交易日事前冻结名单，不能事后补选赢家"
+        }
+      ],
+      "snapshot": {
+        "memberCodes": [
+          "000975",
+          "002155",
+          "002237",
+          "002345",
+          "002574",
+          "002716",
+          "002721",
+          "600489",
+          "600531",
+          "600547",
+          "600612",
+          "600655",
+          "600711",
+          "600807",
+          "600824",
+          "600988",
+          "601069",
+          "601899"
+        ],
+        "firstBoards": [],
+        "leaders": [],
+        "capacity": [
+          {
+            "code": "601899",
+            "name": "紫金矿业",
+            "cap": 671516130585.25,
+            "pct": 0.024340770791075217,
+            "volumeRatio": 1.134745458476891,
+            "participating": false
+          },
+          {
+            "code": "600547",
+            "name": "山东黄金",
+            "cap": 117046110639.75,
+            "pct": 0.023790322580645062,
+            "volumeRatio": 0.9944902076135852,
+            "participating": false
+          },
+          {
+            "code": "600988",
+            "name": "赤峰黄金",
+            "cap": 86948862901.87999,
+            "pct": 0.013402061855670278,
+            "volumeRatio": 0.6773510269646392,
+            "participating": false
+          }
+        ],
+        "oldLeaders": [],
+        "complete": {
+          "firstBoards": true,
+          "capacity": true
+        }
+      },
+      "passedCount": 0,
+      "reviewCount": 1,
+      "definition": "各阈值为v0.3初版研究规则，未证明预测收益；五步规则共振仍不等于买入许可。"
+    },
+    {
+      "id": "gn_xxaq",
+      "name": "信息安全",
+      "date": "2026-12-17",
+      "membershipDate": "2026-12-17",
+      "retrospective": false,
+      "memberCount": 11,
+      "coverage": 0.45454545454545453,
+      "pct": 0.0428112396503177,
+      "state": "条件不符",
+      "steps": [
+        {
+          "key": "news",
+          "name": "消息级别",
+          "status": "fail",
+          "summary": "采集范围内未识别题材催化",
+          "items": [
+            {
+              "id": "em-202612173957773050",
+              "title": "信息安全方向早盘走强 信息安全ETF易方达涨3.14%",
+              "publishedAt": "2026-12-17T02:30:00.000Z",
+              "source": "东方财富公开快讯",
+              "url": "https://finance.eastmoney.com/a/202612173957773050.html",
+              "publicText": true,
+              "stockCodes": [
+                "165523"
+              ],
+              "subjects": [],
+              "classification": {
+                "tier": "一般资讯",
+                "rank": 0,
+                "catalyst": false,
+                "reason": "未识别明确实施动作"
+              },
+              "matchedKeywords": [
+                "信息安全"
+              ]
+            }
+          ],
+          "coverage": "complete",
+          "definition": "机器按媒体标题/原文关键词分级；不把媒体A/B/C等级当政策级别，不推断消息首次公开或公司实际受益。"
+        },
+        {
+          "key": "tide",
+          "name": "首板潮",
+          "status": "unknown",
+          "summary": "首板或成分覆盖不足",
+          "firstBoards": [
+            {
+              "code": "002268",
+              "name": "电科网安",
+              "close": 26.02,
+              "streak": 1,
+              "firstTime": "10:08:09",
+              "breaks": 0,
+              "source": "东方财富涨停池"
+            }
+          ],
+          "earlyCount": 1,
+          "limitCount": 1,
+          "coverage": 0.45454545454545453,
+          "missingLimits": 0,
+          "upBreadth": 1,
+          "breakoutBreadth": 0.2,
+          "volumeRatio": 1.1299172339117507,
+          "volumeCoverage": 1,
+          "index": null,
+          "proxyPassed": false,
+          "definition": "早盘窗口含集合竞价首次封板09:25至10:30；只统计收盘仍涨停且非连续涨停的首板。广度/量比是成分代理，不能替代官方板块指数创新高；不包含盘中炸板后未回封股票。"
+        },
+        {
+          "key": "capacity",
+          "name": "容量中军",
+          "status": "unknown",
+          "summary": "缺目标日市值或成分覆盖，不能确认中军",
+          "stocks": [
+            {
+              "code": "002268",
+              "name": "电科网安",
+              "cap": 22003450879.660004,
+              "pct": 0.10021141649048637,
+              "volumeRatio": 0.8179042366884373,
+              "participating": false
+            },
+            {
+              "code": "300017",
+              "name": "网宿科技",
+              "cap": 44373275335.060005,
+              "pct": 0.022426682001150056,
+              "volumeRatio": 1.3096955955233993,
+              "participating": true
+            },
+            {
+              "code": "002439",
+              "name": "启明星辰",
+              "cap": 18376941109.85,
+              "pct": 0.03904109589041105,
+              "volumeRatio": 1.2792100075116604,
+              "participating": true
+            }
+          ],
+          "coverage": 0.45454545454545453,
+          "definition": "总市值≥100亿元，按目标日成交额挑前3只；至少1只涨幅≥2%且成交量/此前5日均量≥1.2。大市值只提供容量候选身份。"
+        },
+        {
+          "key": "oldLeader",
+          "name": "老龙异动",
+          "status": "unknown",
+          "summary": "历史强势候选尚未完整复核",
+          "stocks": [
+            {
+              "code": "002268",
+              "name": "电科网安",
+              "pastBoards": 6,
+              "maxChain": 5,
+              "dates": [
+                "2026-12-03",
+                "2026-12-04",
+                "2026-12-07",
+                "2026-12-08",
+                "2026-12-09"
+              ],
+              "previousPct": 0.015021459227467782,
+              "pct": 0.10021141649048637,
+              "advanced": false,
+              "currentActive": false
+            }
+          ],
+          "unchecked": 0,
+          "definition": "在目标日之前60个交易日，排除最近5个交易日，至少3次涨停且曾2连板；前一交易日涨≥3%，今日涨≥3%且量比≥1.2。属于历史强势代理，题材归属和老龙身份仍需复核。"
+        },
+        {
+          "key": "nextDay",
+          "name": "次日验证",
+          "status": "pending",
+          "summary": "缺少前一交易日事前冻结名单，不能事后补选赢家"
+        }
+      ],
+      "snapshot": {
+        "memberCodes": [
+          "002268",
+          "002439",
+          "002474",
+          "300017",
+          "300188",
+          "300229",
+          "300302",
+          "300311",
+          "300324",
+          "300369",
+          "600271"
+        ],
+        "firstBoards": [
+          {
+            "code": "002268",
+            "name": "电科网安",
+            "close": 26.02,
+            "streak": 1,
+            "firstTime": "10:08:09",
+            "breaks": 0,
+            "source": "东方财富涨停池"
+          }
+        ],
+        "leaders": [
+          {
+            "code": "002268",
+            "name": "电科网安",
+            "close": 26.02,
+            "streak": 1,
+            "firstTime": "10:08:09",
+            "breaks": 0,
+            "source": "东方财富涨停池"
+          }
+        ],
+        "capacity": [
+          {
+            "code": "002268",
+            "name": "电科网安",
+            "cap": 22003450879.660004,
+            "pct": 0.10021141649048637,
+            "volumeRatio": 0.8179042366884373,
+            "participating": false
+          },
+          {
+            "code": "300017",
+            "name": "网宿科技",
+            "cap": 44373275335.060005,
+            "pct": 0.022426682001150056,
+            "volumeRatio": 1.3096955955233993,
+            "participating": true
+          },
+          {
+            "code": "002439",
+            "name": "启明星辰",
+            "cap": 18376941109.85,
+            "pct": 0.03904109589041105,
+            "volumeRatio": 1.2792100075116604,
+            "participating": true
+          }
+        ],
+        "oldLeaders": [
+          {
+            "code": "002268",
+            "name": "电科网安",
+            "pastBoards": 6,
+            "maxChain": 5,
+            "dates": [
+              "2026-12-03",
+              "2026-12-04",
+              "2026-12-07",
+              "2026-12-08",
+              "2026-12-09"
+            ],
+            "previousPct": 0.015021459227467782,
+            "pct": 0.10021141649048637,
+            "advanced": false,
+            "currentActive": false
+          }
+        ],
+        "complete": {
+          "firstBoards": false,
+          "capacity": false
+        }
+      },
+      "passedCount": 0,
+      "reviewCount": 0,
+      "definition": "各阈值为v0.3初版研究规则，未证明预测收益；五步规则共振仍不等于买入许可。"
+    },
+    {
+      "id": "gn_wxej",
+      "name": "无线耳机",
+      "date": "2026-12-17",
+      "membershipDate": "2026-12-17",
+      "retrospective": false,
+      "memberCount": 37,
+      "coverage": 0.7027027027027027,
+      "pct": 0.02173657469980724,
+      "state": "条件不符",
+      "steps": [
+        {
+          "key": "news",
+          "name": "消息级别",
+          "status": "fail",
+          "summary": "采集范围内未识别题材催化",
+          "items": [],
+          "coverage": "complete",
+          "definition": "机器按媒体标题/原文关键词分级；不把媒体A/B/C等级当政策级别，不推断消息首次公开或公司实际受益。"
+        },
+        {
+          "key": "tide",
+          "name": "首板潮",
+          "status": "unknown",
+          "summary": "首板或成分覆盖不足",
+          "firstBoards": [
+            {
+              "code": "002888",
+              "name": "惠威科技",
+              "close": 17.22,
+              "streak": 1,
+              "firstTime": "09:31:21",
+              "breaks": 0,
+              "source": "东方财富涨停池"
+            }
+          ],
+          "earlyCount": 1,
+          "limitCount": 2,
+          "coverage": 0.7027027027027027,
+          "missingLimits": 0,
+          "upBreadth": 0.6923076923076923,
+          "breakoutBreadth": 0.15384615384615385,
+          "volumeRatio": 1.3618681106840471,
+          "volumeCoverage": 1,
+          "index": null,
+          "proxyPassed": false,
+          "definition": "早盘窗口含集合竞价首次封板09:25至10:30；只统计收盘仍涨停且非连续涨停的首板。广度/量比是成分代理，不能替代官方板块指数创新高；不包含盘中炸板后未回封股票。"
+        },
+        {
+          "key": "capacity",
+          "name": "容量中军",
+          "status": "unknown",
+          "summary": "缺目标日市值或成分覆盖，不能确认中军",
+          "stocks": [
+            {
+              "code": "002475",
+              "name": "立讯精密",
+              "cap": 378761421334.04004,
+              "pct": 0.0309995782370307,
+              "volumeRatio": 1.7774571960457748,
+              "participating": true
+            },
+            {
+              "code": "603986",
+              "name": "兆易创新",
+              "cap": 159766315357.65,
+              "pct": 0.017849934968829917,
+              "volumeRatio": 1.0464585098449561,
+              "participating": false
+            },
+            {
+              "code": "603501",
+              "name": "豪威集团",
+              "cap": 103764512981.65999,
+              "pct": 0.04078282828282842,
+              "volumeRatio": 1.5508301435653968,
+              "participating": true
+            }
+          ],
+          "coverage": 0.7027027027027027,
+          "definition": "总市值≥100亿元，按目标日成交额挑前3只；至少1只涨幅≥2%且成交量/此前5日均量≥1.2。大市值只提供容量候选身份。"
+        },
+        {
+          "key": "oldLeader",
+          "name": "老龙异动",
+          "status": "unknown",
+          "summary": "历史强势候选尚未完整复核",
+          "stocks": [
+            {
+              "code": "603068",
+              "name": "博通集成",
+              "pastBoards": 7,
+              "maxChain": 3,
+              "dates": [
+                "2026-09-22",
+                "2026-10-20",
+                "2026-11-05",
+                "2026-11-27",
+                "2026-12-08"
+              ],
+              "previousPct": -0.003062787136294043,
+              "pct": 0.04485407066052227,
+              "advanced": false,
+              "currentActive": true
+            },
+            {
+              "code": "002855",
+              "name": "捷荣技术",
+              "pastBoards": 5,
+              "maxChain": 3,
+              "dates": [
+                "2026-11-17",
+                "2026-11-27",
+                "2026-12-04",
+                "2026-12-07",
+                "2026-12-08"
+              ],
+              "previousPct": -0.004766444232602529,
+              "pct": 0.004789272030651492,
+              "advanced": false,
+              "currentActive": false
+            }
+          ],
+          "unchecked": 0,
+          "definition": "在目标日之前60个交易日，排除最近5个交易日，至少3次涨停且曾2连板；前一交易日涨≥3%，今日涨≥3%且量比≥1.2。属于历史强势代理，题材归属和老龙身份仍需复核。"
+        },
+        {
+          "key": "nextDay",
+          "name": "次日验证",
+          "status": "pending",
+          "summary": "缺少前一交易日事前冻结名单，不能事后补选赢家"
+        }
+      ],
+      "snapshot": {
+        "memberCodes": [
+          "000049",
+          "002045",
+          "002079",
+          "002156",
+          "002241",
+          "002351",
+          "002369",
+          "002460",
+          "002475",
+          "002577",
+          "002635",
+          "002655",
+          "002681",
+          "002855",
+          "002861",
+          "002888",
+          "002938",
+          "002947",
+          "300014",
+          "300115",
+          "300136",
+          "300184",
+          "300207",
+          "300433",
+          "300438",
+          "300464",
+          "300493",
+          "300661",
+          "300787",
+          "300793",
+          "601231",
+          "603068",
+          "603283",
+          "603501",
+          "603595",
+          "603626",
+          "603986"
+        ],
+        "firstBoards": [
+          {
+            "code": "002888",
+            "name": "惠威科技",
+            "close": 17.22,
+            "streak": 1,
+            "firstTime": "09:31:21",
+            "breaks": 0,
+            "source": "东方财富涨停池"
+          }
+        ],
+        "leaders": [
+          {
+            "code": "002045",
+            "name": "国光电器",
+            "close": 12.24,
+            "streak": 2,
+            "firstTime": "09:30:24",
+            "breaks": 0,
+            "source": "东方财富涨停池"
+          }
+        ],
+        "capacity": [
+          {
+            "code": "002475",
+            "name": "立讯精密",
+            "cap": 378761421334.04004,
+            "pct": 0.0309995782370307,
+            "volumeRatio": 1.7774571960457748,
+            "participating": true
+          },
+          {
+            "code": "603986",
+            "name": "兆易创新",
+            "cap": 159766315357.65,
+            "pct": 0.017849934968829917,
+            "volumeRatio": 1.0464585098449561,
+            "participating": false
+          },
+          {
+            "code": "603501",
+            "name": "豪威集团",
+            "cap": 103764512981.65999,
+            "pct": 0.04078282828282842,
+            "volumeRatio": 1.5508301435653968,
+            "participating": true
+          }
+        ],
+        "oldLeaders": [
+          {
+            "code": "603068",
+            "name": "博通集成",
+            "pastBoards": 7,
+            "maxChain": 3,
+            "dates": [
+              "2026-09-22",
+              "2026-10-20",
+              "2026-11-05",
+              "2026-11-27",
+              "2026-12-08"
+            ],
+            "previousPct": -0.003062787136294043,
+            "pct": 0.04485407066052227,
+            "advanced": false,
+            "currentActive": true
+          },
+          {
+            "code": "002855",
+            "name": "捷荣技术",
+            "pastBoards": 5,
+            "maxChain": 3,
+            "dates": [
+              "2026-11-17",
+              "2026-11-27",
+              "2026-12-04",
+              "2026-12-07",
+              "2026-12-08"
+            ],
+            "previousPct": -0.004766444232602529,
+            "pct": 0.004789272030651492,
+            "advanced": false,
+            "currentActive": false
+          }
+        ],
+        "complete": {
+          "firstBoards": false,
+          "capacity": false
+        }
+      },
+      "passedCount": 0,
+      "reviewCount": 0,
+      "definition": "各阈值为v0.3初版研究规则，未证明预测收益；五步规则共振仍不等于买入许可。"
+    },
+    {
+      "id": "gn_dzzf",
+      "name": "电子支付",
+      "date": "2026-12-17",
+      "membershipDate": "2026-12-17",
+      "retrospective": false,
+      "memberCount": 35,
+      "coverage": 0.7714285714285715,
+      "pct": 0.015623609427610747,
+      "state": "条件不符",
+      "steps": [
+        {
+          "key": "news",
+          "name": "消息级别",
+          "status": "fail",
+          "summary": "采集范围内未识别题材催化",
+          "items": [],
+          "coverage": "complete",
+          "definition": "机器按媒体标题/原文关键词分级；不把媒体A/B/C等级当政策级别，不推断消息首次公开或公司实际受益。"
+        },
+        {
+          "key": "tide",
+          "name": "首板潮",
+          "status": "unknown",
+          "summary": "首板或成分覆盖不足",
+          "firstBoards": [
+            {
+              "code": "002197",
+              "name": "证通电子",
+              "close": 9,
+              "streak": 1,
+              "firstTime": "13:43:33",
+              "breaks": 1,
+              "source": "东方财富涨停池"
+            },
+            {
+              "code": "002268",
+              "name": "电科网安",
+              "close": 26.02,
+              "streak": 1,
+              "firstTime": "10:08:09",
+              "breaks": 0,
+              "source": "东方财富涨停池"
+            }
+          ],
+          "earlyCount": 1,
+          "limitCount": 2,
+          "coverage": 0.7714285714285715,
+          "missingLimits": 0,
+          "upBreadth": 0.8518518518518519,
+          "breakoutBreadth": 0.037037037037037035,
+          "volumeRatio": 0.9375703617468963,
+          "volumeCoverage": 1,
+          "index": null,
+          "proxyPassed": false,
+          "definition": "早盘窗口含集合竞价首次封板09:25至10:30；只统计收盘仍涨停且非连续涨停的首板。广度/量比是成分代理，不能替代官方板块指数创新高；不包含盘中炸板后未回封股票。"
+        },
+        {
+          "key": "capacity",
+          "name": "容量中军",
+          "status": "unknown",
+          "summary": "缺目标日市值或成分覆盖，不能确认中军",
+          "stocks": [
+            {
+              "code": "002268",
+              "name": "电科网安",
+              "cap": 22003450879.660004,
+              "pct": 0.10021141649048637,
+              "volumeRatio": 0.8179042366884373,
+              "participating": false
+            },
+            {
+              "code": "600584",
+              "name": "长电科技",
+              "cap": 98739895972.6,
+              "pct": -0.009157838031962573,
+              "volumeRatio": 0.7176226989203897,
+              "participating": false
+            },
+            {
+              "code": "002396",
+              "name": "星网锐捷",
+              "cap": 18738449722.440002,
+              "pct": 0.04432249894470219,
+              "volumeRatio": 1.4347610285731043,
+              "participating": true
+            }
+          ],
+          "coverage": 0.7714285714285715,
+          "definition": "总市值≥100亿元，按目标日成交额挑前3只；至少1只涨幅≥2%且成交量/此前5日均量≥1.2。大市值只提供容量候选身份。"
+        },
+        {
+          "key": "oldLeader",
+          "name": "老龙异动",
+          "status": "unknown",
+          "summary": "历史强势候选尚未完整复核",
+          "stocks": [
+            {
+              "code": "002197",
+              "name": "证通电子",
+              "pastBoards": 7,
+              "maxChain": 6,
+              "dates": [
+                "2026-11-26",
+                "2026-11-27",
+                "2026-11-30",
+                "2026-12-01",
+                "2026-12-02"
+              ],
+              "previousPct": -0.05214368482039411,
+              "pct": 0.10024449877750619,
+              "advanced": false,
+              "currentActive": false
+            },
+            {
+              "code": "002268",
+              "name": "电科网安",
+              "pastBoards": 6,
+              "maxChain": 5,
+              "dates": [
+                "2026-12-03",
+                "2026-12-04",
+                "2026-12-07",
+                "2026-12-08",
+                "2026-12-09"
+              ],
+              "previousPct": 0.015021459227467782,
+              "pct": 0.10021141649048637,
+              "advanced": false,
+              "currentActive": false
+            }
+          ],
+          "unchecked": 0,
+          "definition": "在目标日之前60个交易日，排除最近5个交易日，至少3次涨停且曾2连板；前一交易日涨≥3%，今日涨≥3%且量比≥1.2。属于历史强势代理，题材归属和老龙身份仍需复核。"
+        },
+        {
+          "key": "nextDay",
+          "name": "次日验证",
+          "status": "pending",
+          "summary": "缺少前一交易日事前冻结名单，不能事后补选赢家"
+        }
+      ],
+      "snapshot": {
+        "memberCodes": [
+          "000032",
+          "000701",
+          "000748",
+          "000948",
+          "000997",
+          "002017",
+          "002049",
+          "002095",
+          "002104",
+          "002117",
+          "002119",
+          "002138",
+          "002152",
+          "002156",
+          "002177",
+          "002197",
+          "002268",
+          "002315",
+          "002396",
+          "002537",
+          "002609",
+          "300077",
+          "300096",
+          "300130",
+          "300188",
+          "300248",
+          "300333",
+          "300359",
+          "600198",
+          "600271",
+          "600571",
+          "600584",
+          "600764",
+          "600797",
+          "600800"
+        ],
+        "firstBoards": [
+          {
+            "code": "002197",
+            "name": "证通电子",
+            "close": 9,
+            "streak": 1,
+            "firstTime": "13:43:33",
+            "breaks": 1,
+            "source": "东方财富涨停池"
+          },
+          {
+            "code": "002268",
+            "name": "电科网安",
+            "close": 26.02,
+            "streak": 1,
+            "firstTime": "10:08:09",
+            "breaks": 0,
+            "source": "东方财富涨停池"
+          }
+        ],
+        "leaders": [
+          {
+            "code": "002268",
+            "name": "电科网安",
+            "close": 26.02,
+            "streak": 1,
+            "firstTime": "10:08:09",
+            "breaks": 0,
+            "source": "东方财富涨停池"
+          },
+          {
+            "code": "002197",
+            "name": "证通电子",
+            "close": 9,
+            "streak": 1,
+            "firstTime": "13:43:33",
+            "breaks": 1,
+            "source": "东方财富涨停池"
+          }
+        ],
+        "capacity": [
+          {
+            "code": "002268",
+            "name": "电科网安",
+            "cap": 22003450879.660004,
+            "pct": 0.10021141649048637,
+            "volumeRatio": 0.8179042366884373,
+            "participating": false
+          },
+          {
+            "code": "600584",
+            "name": "长电科技",
+            "cap": 98739895972.6,
+            "pct": -0.009157838031962573,
+            "volumeRatio": 0.7176226989203897,
+            "participating": false
+          },
+          {
+            "code": "002396",
+            "name": "星网锐捷",
+            "cap": 18738449722.440002,
+            "pct": 0.04432249894470219,
+            "volumeRatio": 1.4347610285731043,
+            "participating": true
+          }
+        ],
+        "oldLeaders": [
+          {
+            "code": "002197",
+            "name": "证通电子",
+            "pastBoards": 7,
+            "maxChain": 6,
+            "dates": [
+              "2026-11-26",
+              "2026-11-27",
+              "2026-11-30",
+              "2026-12-01",
+              "2026-12-02"
+            ],
+            "previousPct": -0.05214368482039411,
+            "pct": 0.10024449877750619,
+            "advanced": false,
+            "currentActive": false
+          },
+          {
+            "code": "002268",
+            "name": "电科网安",
+            "pastBoards": 6,
+            "maxChain": 5,
+            "dates": [
+              "2026-12-03",
+              "2026-12-04",
+              "2026-12-07",
+              "2026-12-08",
+              "2026-12-09"
+            ],
+            "previousPct": 0.015021459227467782,
+            "pct": 0.10021141649048637,
+            "advanced": false,
+            "currentActive": false
+          }
+        ],
+        "complete": {
+          "firstBoards": false,
+          "capacity": false
+        }
+      },
+      "passedCount": 0,
+      "reviewCount": 0,
+      "definition": "各阈值为v0.3初版研究规则，未证明预测收益；五步规则共振仍不等于买入许可。"
+    },
+    {
+      "id": "gn_lszm",
+      "name": "绿色照明",
+      "date": "2026-12-17",
+      "membershipDate": "2026-12-17",
+      "retrospective": false,
+      "memberCount": 38,
+      "coverage": 0.7105263157894737,
+      "pct": 0.013151300827378061,
+      "state": "条件不符",
+      "steps": [
+        {
+          "key": "news",
+          "name": "消息级别",
+          "status": "fail",
+          "summary": "采集范围内未识别题材催化",
+          "items": [],
+          "coverage": "complete",
+          "definition": "机器按媒体标题/原文关键词分级；不把媒体A/B/C等级当政策级别，不推断消息首次公开或公司实际受益。"
+        },
+        {
+          "key": "tide",
+          "name": "首板潮",
+          "status": "unknown",
+          "summary": "首板或成分覆盖不足",
+          "firstBoards": [
+            {
+              "code": "002197",
+              "name": "证通电子",
+              "close": 9,
+              "streak": 1,
+              "firstTime": "13:43:33",
+              "breaks": 1,
+              "source": "东方财富涨停池"
+            },
+            {
+              "code": "002660",
+              "name": "茂硕电源",
+              "close": 7.29,
+              "streak": 1,
+              "firstTime": "09:51:15",
+              "breaks": 0,
+              "source": "东方财富涨停池"
+            }
+          ],
+          "earlyCount": 1,
+          "limitCount": 2,
+          "coverage": 0.7105263157894737,
+          "missingLimits": 0,
+          "upBreadth": 0.5555555555555556,
+          "breakoutBreadth": 0.037037037037037035,
+          "volumeRatio": 0.9783412226690271,
+          "volumeCoverage": 1,
+          "index": null,
+          "proxyPassed": false,
+          "definition": "早盘窗口含集合竞价首次封板09:25至10:30；只统计收盘仍涨停且非连续涨停的首板。广度/量比是成分代理，不能替代官方板块指数创新高；不包含盘中炸板后未回封股票。"
+        },
+        {
+          "key": "capacity",
+          "name": "容量中军",
+          "status": "unknown",
+          "summary": "缺目标日市值或成分覆盖，不能确认中军",
+          "stocks": [
+            {
+              "code": "002384",
+              "name": "东山精密",
+              "cap": 159343186442.88,
+              "pct": 0.06120331950207469,
+              "volumeRatio": 1.8327340121792954,
+              "participating": true
+            },
+            {
+              "code": "600584",
+              "name": "长电科技",
+              "cap": 98739895972.6,
+              "pct": -0.009157838031962573,
+              "volumeRatio": 0.7176226989203897,
+              "participating": false
+            },
+            {
+              "code": "002241",
+              "name": "歌尔股份",
+              "cap": 80418267548.79,
+              "pct": -0.0026560424966799445,
+              "volumeRatio": 1.1995493513146318,
+              "participating": false
+            }
+          ],
+          "coverage": 0.7105263157894737,
+          "definition": "总市值≥100亿元，按目标日成交额挑前3只；至少1只涨幅≥2%且成交量/此前5日均量≥1.2。大市值只提供容量候选身份。"
+        },
+        {
+          "key": "oldLeader",
+          "name": "老龙异动",
+          "status": "unknown",
+          "summary": "历史强势候选尚未完整复核",
+          "stocks": [
+            {
+              "code": "002197",
+              "name": "证通电子",
+              "pastBoards": 7,
+              "maxChain": 6,
+              "dates": [
+                "2026-11-26",
+                "2026-11-27",
+                "2026-11-30",
+                "2026-12-01",
+                "2026-12-02"
+              ],
+              "previousPct": -0.05214368482039411,
+              "pct": 0.10024449877750619,
+              "advanced": false,
+              "currentActive": false
+            },
+            {
+              "code": "600261",
+              "name": "阳光照明",
+              "pastBoards": 11,
+              "maxChain": 4,
+              "dates": [
+                "2026-11-05",
+                "2026-11-06",
+                "2026-11-10",
+                "2026-11-17",
+                "2026-11-24"
+              ],
+              "previousPct": -0.025139664804469275,
+              "pct": 0.005730659025787732,
+              "advanced": false,
+              "currentActive": false
+            }
+          ],
+          "unchecked": 0,
+          "definition": "在目标日之前60个交易日，排除最近5个交易日，至少3次涨停且曾2连板；前一交易日涨≥3%，今日涨≥3%且量比≥1.2。属于历史强势代理，题材归属和老龙身份仍需复核。"
+        },
+        {
+          "key": "nextDay",
+          "name": "次日验证",
+          "status": "pending",
+          "summary": "缺少前一交易日事前冻结名单，不能事后补选赢家"
+        }
+      ],
+      "snapshot": {
+        "memberCodes": [
+          "000032",
+          "000055",
+          "000541",
+          "000701",
+          "002005",
+          "002076",
+          "002137",
+          "002197",
+          "002229",
+          "002241",
+          "002245",
+          "002384",
+          "002402",
+          "002429",
+          "002449",
+          "002638",
+          "002654",
+          "002660",
+          "300102",
+          "300162",
+          "300219",
+          "300232",
+          "300241",
+          "300269",
+          "300296",
+          "300303",
+          "300317",
+          "300323",
+          "300340",
+          "600100",
+          "600203",
+          "600261",
+          "600360",
+          "600460",
+          "600584",
+          "600651",
+          "600703",
+          "600894"
+        ],
+        "firstBoards": [
+          {
+            "code": "002197",
+            "name": "证通电子",
+            "close": 9,
+            "streak": 1,
+            "firstTime": "13:43:33",
+            "breaks": 1,
+            "source": "东方财富涨停池"
+          },
+          {
+            "code": "002660",
+            "name": "茂硕电源",
+            "close": 7.29,
+            "streak": 1,
+            "firstTime": "09:51:15",
+            "breaks": 0,
+            "source": "东方财富涨停池"
+          }
+        ],
+        "leaders": [
+          {
+            "code": "002660",
+            "name": "茂硕电源",
+            "close": 7.29,
+            "streak": 1,
+            "firstTime": "09:51:15",
+            "breaks": 0,
+            "source": "东方财富涨停池"
+          },
+          {
+            "code": "002197",
+            "name": "证通电子",
+            "close": 9,
+            "streak": 1,
+            "firstTime": "13:43:33",
+            "breaks": 1,
+            "source": "东方财富涨停池"
+          }
+        ],
+        "capacity": [
+          {
+            "code": "002384",
+            "name": "东山精密",
+            "cap": 159343186442.88,
+            "pct": 0.06120331950207469,
+            "volumeRatio": 1.8327340121792954,
+            "participating": true
+          },
+          {
+            "code": "600584",
+            "name": "长电科技",
+            "cap": 98739895972.6,
+            "pct": -0.009157838031962573,
+            "volumeRatio": 0.7176226989203897,
+            "participating": false
+          },
+          {
+            "code": "002241",
+            "name": "歌尔股份",
+            "cap": 80418267548.79,
+            "pct": -0.0026560424966799445,
+            "volumeRatio": 1.1995493513146318,
+            "participating": false
+          }
+        ],
+        "oldLeaders": [
+          {
+            "code": "002197",
+            "name": "证通电子",
+            "pastBoards": 7,
+            "maxChain": 6,
+            "dates": [
+              "2026-11-26",
+              "2026-11-27",
+              "2026-11-30",
+              "2026-12-01",
+              "2026-12-02"
+            ],
+            "previousPct": -0.05214368482039411,
+            "pct": 0.10024449877750619,
+            "advanced": false,
+            "currentActive": false
+          },
+          {
+            "code": "600261",
+            "name": "阳光照明",
+            "pastBoards": 11,
+            "maxChain": 4,
+            "dates": [
+              "2026-11-05",
+              "2026-11-06",
+              "2026-11-10",
+              "2026-11-17",
+              "2026-11-24"
+            ],
+            "previousPct": -0.025139664804469275,
+            "pct": 0.005730659025787732,
+            "advanced": false,
+            "currentActive": false
+          }
+        ],
+        "complete": {
+          "firstBoards": false,
+          "capacity": false
+        }
+      },
+      "passedCount": 0,
+      "reviewCount": 0,
+      "definition": "各阈值为v0.3初版研究规则，未证明预测收益；五步规则共振仍不等于买入许可。"
+    },
+    {
+      "id": "gn_zncd",
+      "name": "智能穿戴",
+      "date": "2026-12-17",
+      "membershipDate": "2026-12-17",
+      "retrospective": false,
+      "memberCount": 17,
+      "coverage": 0.7647058823529411,
+      "pct": 0.0126068714430173,
+      "state": "条件不符",
+      "steps": [
+        {
+          "key": "news",
+          "name": "消息级别",
+          "status": "fail",
+          "summary": "采集范围内未识别题材催化",
+          "items": [],
+          "coverage": "complete",
+          "definition": "机器按媒体标题/原文关键词分级；不把媒体A/B/C等级当政策级别，不推断消息首次公开或公司实际受益。"
+        },
+        {
+          "key": "tide",
+          "name": "首板潮",
+          "status": "unknown",
+          "summary": "首板或成分覆盖不足",
+          "firstBoards": [],
+          "earlyCount": 0,
+          "limitCount": 0,
+          "coverage": 0.7647058823529411,
+          "missingLimits": 0,
+          "upBreadth": 0.6923076923076923,
+          "breakoutBreadth": 0.07692307692307693,
+          "volumeRatio": 1.187121358409493,
+          "volumeCoverage": 1,
+          "index": null,
+          "proxyPassed": false,
+          "definition": "早盘窗口含集合竞价首次封板09:25至10:30；只统计收盘仍涨停且非连续涨停的首板。广度/量比是成分代理，不能替代官方板块指数创新高；不包含盘中炸板后未回封股票。"
+        },
+        {
+          "key": "capacity",
+          "name": "容量中军",
+          "status": "unknown",
+          "summary": "缺目标日市值或成分覆盖，不能确认中军",
+          "stocks": [
+            {
+              "code": "002432",
+              "name": "九安医疗",
+              "cap": 28208667684.999996,
+              "pct": 0.0630820593920225,
+              "volumeRatio": 2.0913000346977095,
+              "participating": true
+            },
+            {
+              "code": "600584",
+              "name": "长电科技",
+              "cap": 98739895972.6,
+              "pct": -0.009157838031962573,
+              "volumeRatio": 0.7176226989203897,
+              "participating": false
+            },
+            {
+              "code": "002241",
+              "name": "歌尔股份",
+              "cap": 80418267548.79,
+              "pct": -0.0026560424966799445,
+              "volumeRatio": 1.1995493513146318,
+              "participating": false
+            }
+          ],
+          "coverage": 0.7647058823529411,
+          "definition": "总市值≥100亿元，按目标日成交额挑前3只；至少1只涨幅≥2%且成交量/此前5日均量≥1.2。大市值只提供容量候选身份。"
+        },
+        {
+          "key": "oldLeader",
+          "name": "老龙异动",
+          "status": "unknown",
+          "summary": "历史强势候选尚未完整复核",
+          "stocks": [
+            {
+              "code": "002579",
+              "name": "中京电子",
+              "pastBoards": 6,
+              "maxChain": 5,
+              "dates": [
+                "2026-11-19",
+                "2026-11-20",
+                "2026-11-23",
+                "2026-11-24",
+                "2026-11-25"
+              ],
+              "previousPct": 0.05958023019634395,
+              "pct": -0.03578274760383393,
+              "advanced": true,
+              "currentActive": false
+            },
+            {
+              "code": "002655",
+              "name": "共达电声",
+              "pastBoards": 4,
+              "maxChain": 2,
+              "dates": [
+                "2026-09-16",
+                "2026-09-17",
+                "2026-11-23",
+                "2026-11-27"
+              ],
+              "previousPct": 0.037379421221864995,
+              "pct": 0.009686168151879171,
+              "advanced": true,
+              "currentActive": false
+            }
+          ],
+          "unchecked": 0,
+          "definition": "在目标日之前60个交易日，排除最近5个交易日，至少3次涨停且曾2连板；前一交易日涨≥3%，今日涨≥3%且量比≥1.2。属于历史强势代理，题材归属和老龙身份仍需复核。"
+        },
+        {
+          "key": "nextDay",
+          "name": "次日验证",
+          "status": "pending",
+          "summary": "缺少前一交易日事前冻结名单，不能事后补选赢家"
+        }
+      ],
+      "snapshot": {
+        "memberCodes": [
+          "000063",
+          "002230",
+          "002241",
+          "002273",
+          "002362",
+          "002432",
+          "002579",
+          "002655",
+          "002681",
+          "300061",
+          "300223",
+          "300236",
+          "300327",
+          "600203",
+          "600345",
+          "600584",
+          "601231"
+        ],
+        "firstBoards": [],
+        "leaders": [],
+        "capacity": [
+          {
+            "code": "002432",
+            "name": "九安医疗",
+            "cap": 28208667684.999996,
+            "pct": 0.0630820593920225,
+            "volumeRatio": 2.0913000346977095,
+            "participating": true
+          },
+          {
+            "code": "600584",
+            "name": "长电科技",
+            "cap": 98739895972.6,
+            "pct": -0.009157838031962573,
+            "volumeRatio": 0.7176226989203897,
+            "participating": false
+          },
+          {
+            "code": "002241",
+            "name": "歌尔股份",
+            "cap": 80418267548.79,
+            "pct": -0.0026560424966799445,
+            "volumeRatio": 1.1995493513146318,
+            "participating": false
+          }
+        ],
+        "oldLeaders": [
+          {
+            "code": "002579",
+            "name": "中京电子",
+            "pastBoards": 6,
+            "maxChain": 5,
+            "dates": [
+              "2026-11-19",
+              "2026-11-20",
+              "2026-11-23",
+              "2026-11-24",
+              "2026-11-25"
+            ],
+            "previousPct": 0.05958023019634395,
+            "pct": -0.03578274760383393,
+            "advanced": true,
+            "currentActive": false
+          },
+          {
+            "code": "002655",
+            "name": "共达电声",
+            "pastBoards": 4,
+            "maxChain": 2,
+            "dates": [
+              "2026-09-16",
+              "2026-09-17",
+              "2026-11-23",
+              "2026-11-27"
+            ],
+            "previousPct": 0.037379421221864995,
+            "pct": 0.009686168151879171,
+            "advanced": true,
+            "currentActive": false
+          }
+        ],
+        "complete": {
+          "firstBoards": false,
+          "capacity": false
+        }
+      },
+      "passedCount": 0,
+      "reviewCount": 0,
+      "definition": "各阈值为v0.3初版研究规则，未证明预测收益；五步规则共振仍不等于买入许可。"
+    },
+    {
+      "id": "gn_xmgn",
+      "name": "小米概念",
+      "date": "2026-12-17",
+      "membershipDate": "2026-12-17",
+      "retrospective": false,
+      "memberCount": 39,
+      "coverage": 0.6410256410256411,
+      "pct": 0.011626398040647157,
+      "state": "条件不符",
+      "steps": [
+        {
+          "key": "news",
+          "name": "消息级别",
+          "status": "fail",
+          "summary": "采集范围内未识别题材催化",
+          "items": [
+            {
+              "id": "em-202612153955702864",
+              "title": "标普将小米的评级展望调整为稳定",
+              "publishedAt": "2026-12-15T07:11:37.000Z",
+              "source": "东方财富公开快讯",
+              "url": "https://finance.eastmoney.com/a/202612153955702864.html",
+              "publicText": true,
+              "stockCodes": [],
+              "subjects": [],
+              "classification": {
+                "tier": "一般资讯",
+                "rank": 0,
+                "catalyst": false,
+                "reason": "未识别明确实施动作"
+              },
+              "matchedKeywords": [
+                "小米"
+              ]
+            },
+            {
+              "id": "em-202612153955645282",
+              "title": "小米汽车发布四款车型冬季续航实测数据",
+              "publishedAt": "2026-12-15T05:30:46.000Z",
+              "source": "东方财富公开快讯",
+              "url": "https://finance.eastmoney.com/a/202612153955645282.html",
+              "publicText": true,
+              "stockCodes": [],
+              "subjects": [],
+              "classification": {
+                "tier": "一般资讯",
+                "rank": 0,
+                "catalyst": false,
+                "reason": "未识别明确实施动作"
+              },
+              "matchedKeywords": [
+                "小米"
+              ]
+            }
+          ],
+          "coverage": "complete",
+          "definition": "机器按媒体标题/原文关键词分级；不把媒体A/B/C等级当政策级别，不推断消息首次公开或公司实际受益。"
+        },
+        {
+          "key": "tide",
+          "name": "首板潮",
+          "status": "unknown",
+          "summary": "首板或成分覆盖不足",
+          "firstBoards": [],
+          "earlyCount": 0,
+          "limitCount": 0,
+          "coverage": 0.6410256410256411,
+          "missingLimits": 0,
+          "upBreadth": 0.64,
+          "breakoutBreadth": 0.12,
+          "volumeRatio": 1.2307825990646661,
+          "volumeCoverage": 1,
+          "index": null,
+          "proxyPassed": false,
+          "definition": "早盘窗口含集合竞价首次封板09:25至10:30；只统计收盘仍涨停且非连续涨停的首板。广度/量比是成分代理，不能替代官方板块指数创新高；不包含盘中炸板后未回封股票。"
+        },
+        {
+          "key": "capacity",
+          "name": "容量中军",
+          "status": "unknown",
+          "summary": "缺目标日市值或成分覆盖，不能确认中军",
+          "stocks": [
+            {
+              "code": "002384",
+              "name": "东山精密",
+              "cap": 159343186442.88,
+              "pct": 0.06120331950207469,
+              "volumeRatio": 1.8327340121792954,
+              "participating": true
+            },
+            {
+              "code": "002432",
+              "name": "九安医疗",
+              "cap": 28208667684.999996,
+              "pct": 0.0630820593920225,
+              "volumeRatio": 2.0913000346977095,
+              "participating": true
+            },
+            {
+              "code": "000333",
+              "name": "美的集团",
+              "cap": 692320453489.3,
+              "pct": -0.0009717123731375343,
+              "volumeRatio": 0.6874382756354736,
+              "participating": false
+            }
+          ],
+          "coverage": 0.6410256410256411,
+          "definition": "总市值≥100亿元，按目标日成交额挑前3只；至少1只涨幅≥2%且成交量/此前5日均量≥1.2。大市值只提供容量候选身份。"
+        },
+        {
+          "key": "oldLeader",
+          "name": "老龙异动",
+          "status": "unknown",
+          "summary": "历史强势候选尚未完整复核",
+          "stocks": [
+            {
+              "code": "002148",
+              "name": "北纬科技",
+              "pastBoards": 7,
+              "maxChain": 4,
+              "dates": [
+                "2026-11-13",
+                "2026-11-16",
+                "2026-11-18",
+                "2026-11-23",
+                "2026-11-26"
+              ],
+              "previousPct": -0.039893617021276584,
+              "pct": -0.018005540166204925,
+              "advanced": false,
+              "currentActive": false
+            },
+            {
+              "code": "603386",
+              "name": "骏亚科技",
+              "pastBoards": 8,
+              "maxChain": 3,
+              "dates": [
+                "2026-11-20",
+                "2026-11-26",
+                "2026-11-27",
+                "2026-11-30",
+                "2026-12-02"
+              ],
+              "previousPct": 0.023026315789473673,
+              "pct": -0.0070739549839229365,
+              "advanced": false,
+              "currentActive": false
+            }
+          ],
+          "unchecked": 0,
+          "definition": "在目标日之前60个交易日，排除最近5个交易日，至少3次涨停且曾2连板；前一交易日涨≥3%，今日涨≥3%且量比≥1.2。属于历史强势代理，题材归属和老龙身份仍需复核。"
+        },
+        {
+          "key": "nextDay",
+          "name": "次日验证",
+          "status": "pending",
+          "summary": "缺少前一交易日事前冻结名单，不能事后补选赢家"
+        }
+      ],
+      "snapshot": {
+        "memberCodes": [
+          "000050",
+          "000333",
+          "000889",
+          "002106",
+          "002138",
+          "002148",
+          "002303",
+          "002369",
+          "002384",
+          "002432",
+          "002456",
+          "002600",
+          "002635",
+          "002655",
+          "002681",
+          "002768",
+          "002769",
+          "002831",
+          "002861",
+          "002903",
+          "002913",
+          "300032",
+          "300083",
+          "300088",
+          "300115",
+          "300207",
+          "300221",
+          "300230",
+          "300322",
+          "300408",
+          "300433",
+          "300458",
+          "300538",
+          "300577",
+          "300598",
+          "300679",
+          "600577",
+          "600589",
+          "603386"
+        ],
+        "firstBoards": [],
+        "leaders": [],
+        "capacity": [
+          {
+            "code": "002384",
+            "name": "东山精密",
+            "cap": 159343186442.88,
+            "pct": 0.06120331950207469,
+            "volumeRatio": 1.8327340121792954,
+            "participating": true
+          },
+          {
+            "code": "002432",
+            "name": "九安医疗",
+            "cap": 28208667684.999996,
+            "pct": 0.0630820593920225,
+            "volumeRatio": 2.0913000346977095,
+            "participating": true
+          },
+          {
+            "code": "000333",
+            "name": "美的集团",
+            "cap": 692320453489.3,
+            "pct": -0.0009717123731375343,
+            "volumeRatio": 0.6874382756354736,
+            "participating": false
+          }
+        ],
+        "oldLeaders": [
+          {
+            "code": "002148",
+            "name": "北纬科技",
+            "pastBoards": 7,
+            "maxChain": 4,
+            "dates": [
+              "2026-11-13",
+              "2026-11-16",
+              "2026-11-18",
+              "2026-11-23",
+              "2026-11-26"
+            ],
+            "previousPct": -0.039893617021276584,
+            "pct": -0.018005540166204925,
+            "advanced": false,
+            "currentActive": false
+          },
+          {
+            "code": "603386",
+            "name": "骏亚科技",
+            "pastBoards": 8,
+            "maxChain": 3,
+            "dates": [
+              "2026-11-20",
+              "2026-11-26",
+              "2026-11-27",
+              "2026-11-30",
+              "2026-12-02"
+            ],
+            "previousPct": 0.023026315789473673,
+            "pct": -0.0070739549839229365,
+            "advanced": false,
+            "currentActive": false
+          }
+        ],
+        "complete": {
+          "firstBoards": false,
+          "capacity": false
+        }
+      },
+      "passedCount": 0,
+      "reviewCount": 0,
+      "definition": "各阈值为v0.3初版研究规则，未证明预测收益；五步规则共振仍不等于买入许可。"
+    },
+    {
+      "id": "gn_bdgn",
+      "name": "百度概念",
+      "date": "2026-12-17",
+      "membershipDate": "2026-12-17",
+      "retrospective": false,
+      "memberCount": 16,
+      "coverage": 0.75,
+      "pct": 0.010747877092097615,
+      "state": "条件不符",
+      "steps": [
+        {
+          "key": "news",
+          "name": "消息级别",
+          "status": "fail",
+          "summary": "采集范围内未识别题材催化",
+          "items": [
+            {
+              "id": "em-202612163956837051",
+              "title": "百度回应文心智能体平台将停运：相关能力已并入数字人平台",
+              "publishedAt": "2026-12-16T07:25:09.000Z",
+              "source": "东方财富公开快讯",
+              "url": "https://finance.eastmoney.com/a/202612163956837051.html",
+              "publicText": true,
+              "stockCodes": [],
+              "subjects": [],
+              "classification": {
+                "tier": "一般资讯",
+                "rank": 0,
+                "catalyst": false,
+                "reason": "未识别明确实施动作"
+              },
+              "matchedKeywords": [
+                "百度"
+              ]
+            },
+            {
+              "id": "em-202612153955569965",
+              "title": "百度Apollo开放平台12.0发布 推动自动驾驶生态协同创新",
+              "publishedAt": "2026-12-15T02:12:13.000Z",
+              "source": "东方财富公开快讯",
+              "url": "https://finance.eastmoney.com/a/202612153955569965.html",
+              "publicText": true,
+              "stockCodes": [],
+              "subjects": [],
+              "classification": {
+                "tier": "一般资讯",
+                "rank": 0,
+                "catalyst": false,
+                "reason": "未识别明确实施动作"
+              },
+              "matchedKeywords": [
+                "百度"
+              ]
+            }
+          ],
+          "coverage": "complete",
+          "definition": "机器按媒体标题/原文关键词分级；不把媒体A/B/C等级当政策级别，不推断消息首次公开或公司实际受益。"
+        },
+        {
+          "key": "tide",
+          "name": "首板潮",
+          "status": "unknown",
+          "summary": "首板或成分覆盖不足",
+          "firstBoards": [],
+          "earlyCount": 0,
+          "limitCount": 1,
+          "coverage": 0.75,
+          "missingLimits": 0,
+          "upBreadth": 0.5,
+          "breakoutBreadth": 0.16666666666666666,
+          "volumeRatio": 1.2325840303834141,
+          "volumeCoverage": 1,
+          "index": null,
+          "proxyPassed": false,
+          "definition": "早盘窗口含集合竞价首次封板09:25至10:30；只统计收盘仍涨停且非连续涨停的首板。广度/量比是成分代理，不能替代官方板块指数创新高；不包含盘中炸板后未回封股票。"
+        },
+        {
+          "key": "capacity",
+          "name": "容量中军",
+          "status": "unknown",
+          "summary": "缺目标日市值或成分覆盖，不能确认中军",
+          "stocks": [
+            {
+              "code": "601127",
+              "name": "赛力斯",
+              "cap": 75288595416.92,
+              "pct": -0.021729289271163466,
+              "volumeRatio": 0.9043172486467329,
+              "participating": false
+            },
+            {
+              "code": "000810",
+              "name": "创维数字",
+              "cap": 12156615970.03,
+              "pct": 0.06767676767676756,
+              "volumeRatio": 2.8159172211178416,
+              "participating": true
+            },
+            {
+              "code": "002920",
+              "name": "德赛西威",
+              "cap": 47720871148.24,
+              "pct": -0.008555486670799861,
+              "volumeRatio": 0.605830239862834,
+              "participating": false
+            }
+          ],
+          "coverage": 0.75,
+          "definition": "总市值≥100亿元，按目标日成交额挑前3只；至少1只涨幅≥2%且成交量/此前5日均量≥1.2。大市值只提供容量候选身份。"
+        },
+        {
+          "key": "oldLeader",
+          "name": "老龙异动",
+          "status": "unknown",
+          "summary": "历史强势候选尚未完整复核",
+          "stocks": [
+            {
+              "code": "000810",
+              "name": "创维数字",
+              "pastBoards": 3,
+              "maxChain": 2,
+              "dates": [
+                "2026-10-23",
+                "2026-10-26",
+                "2026-11-10"
+              ],
+              "previousPct": 0.0040567951318459805,
+              "pct": 0.06767676767676756,
+              "advanced": false,
+              "currentActive": true
+            }
+          ],
+          "unchecked": 0,
+          "definition": "在目标日之前60个交易日，排除最近5个交易日，至少3次涨停且曾2连板；前一交易日涨≥3%，今日涨≥3%且量比≥1.2。属于历史强势代理，题材归属和老龙身份仍需复核。"
+        },
+        {
+          "key": "nextDay",
+          "name": "次日验证",
+          "status": "pending",
+          "summary": "缺少前一交易日事前冻结名单，不能事后补选赢家"
+        }
+      ],
+      "snapshot": {
+        "memberCodes": [
+          "000810",
+          "002413",
+          "002813",
+          "002829",
+          "002906",
+          "002920",
+          "300051",
+          "300177",
+          "300242",
+          "300456",
+          "600166",
+          "600686",
+          "601127",
+          "601777",
+          "603399",
+          "603881"
+        ],
+        "firstBoards": [],
+        "leaders": [
+          {
+            "code": "601777",
+            "name": "千里科技",
+            "close": 7.46,
+            "streak": 2,
+            "firstTime": "09:25:00",
+            "breaks": 0,
+            "source": "东方财富涨停池"
+          }
+        ],
+        "capacity": [
+          {
+            "code": "601127",
+            "name": "赛力斯",
+            "cap": 75288595416.92,
+            "pct": -0.021729289271163466,
+            "volumeRatio": 0.9043172486467329,
+            "participating": false
+          },
+          {
+            "code": "000810",
+            "name": "创维数字",
+            "cap": 12156615970.03,
+            "pct": 0.06767676767676756,
+            "volumeRatio": 2.8159172211178416,
+            "participating": true
+          },
+          {
+            "code": "002920",
+            "name": "德赛西威",
+            "cap": 47720871148.24,
+            "pct": -0.008555486670799861,
+            "volumeRatio": 0.605830239862834,
+            "participating": false
+          }
+        ],
+        "oldLeaders": [
+          {
+            "code": "000810",
+            "name": "创维数字",
+            "pastBoards": 3,
+            "maxChain": 2,
+            "dates": [
+              "2026-10-23",
+              "2026-10-26",
+              "2026-11-10"
+            ],
+            "previousPct": 0.0040567951318459805,
+            "pct": 0.06767676767676756,
+            "advanced": false,
+            "currentActive": true
+          }
+        ],
+        "complete": {
+          "firstBoards": false,
+          "capacity": false
+        }
+      },
+      "passedCount": 0,
+      "reviewCount": 0,
+      "definition": "各阈值为v0.3初版研究规则，未证明预测收益；五步规则共振仍不等于买入许可。"
+    },
+    {
+      "id": "gn_wxdh",
+      "name": "卫星导航",
+      "date": "2026-12-17",
+      "membershipDate": "2026-12-17",
+      "retrospective": false,
+      "memberCount": 24,
+      "coverage": 0.7083333333333334,
+      "pct": 0.01068668433102256,
+      "state": "条件不符",
+      "steps": [
+        {
+          "key": "news",
+          "name": "消息级别",
+          "status": "fail",
+          "summary": "采集范围内未识别题材催化",
+          "items": [
+            {
+              "id": "em-202612173957842657",
+              "title": "塞尔维亚军工厂爆炸现场明火已扑灭",
+              "publishedAt": "2026-12-17T05:42:28.000Z",
+              "source": "东方财富公开快讯",
+              "url": "https://finance.eastmoney.com/a/202612173957842657.html",
+              "publicText": true,
+              "stockCodes": [],
+              "subjects": [],
+              "classification": {
+                "tier": "一般资讯",
+                "rank": 0,
+                "catalyst": false,
+                "reason": "未识别明确实施动作"
+              },
+              "matchedKeywords": [
+                "军工"
+              ]
+            },
+            {
+              "id": "em-202612173957803831",
+              "title": "抢占航空航天轻量化赛道 华菱线缆全面进军特种FPC",
+              "publishedAt": "2026-12-17T03:40:00.000Z",
+              "source": "东方财富公开快讯",
+              "url": "https://finance.eastmoney.com/a/202612173957803831.html",
+              "publicText": true,
+              "stockCodes": [
+                "001208"
+              ],
+              "subjects": [],
+              "classification": {
+                "tier": "一般资讯",
+                "rank": 0,
+                "catalyst": false,
+                "reason": "未识别明确实施动作"
+              },
+              "matchedKeywords": [
+                "航空航天"
+              ]
+            },
+            {
+              "id": "em-202612173957790257",
+              "title": "中国移动03星成功入轨，手机宽带直连卫星加速验证，卫星ETF永赢盘中涨超2%！",
+              "publishedAt": "2026-12-17T02:53:39.000Z",
+              "source": "东方财富公开快讯",
+              "url": "https://finance.eastmoney.com/a/202612173957790257.html",
+              "publicText": true,
+              "stockCodes": [],
+              "subjects": [],
+              "classification": {
+                "tier": "一般资讯",
+                "rank": 0,
+                "catalyst": false,
+                "reason": "未识别明确实施动作"
+              },
+              "matchedKeywords": [
+                "卫星"
+              ]
+            },
+            {
+              "id": "em-202612173957254774",
+              "title": "星座组网加速 陆海协同发射 我国商业航天迎来规模化应用关键期",
+              "publishedAt": "2026-12-16T23:06:07.000Z",
+              "source": "东方财富公开快讯",
+              "url": "https://finance.eastmoney.com/a/202612173957254774.html",
+              "publicText": true,
+              "stockCodes": [
+                "600941"
+              ],
+              "subjects": [],
+              "classification": {
+                "tier": "一般资讯",
+                "rank": 0,
+                "catalyst": false,
+                "reason": "未识别明确实施动作"
+              },
+              "matchedKeywords": [
+                "商业航天"
+              ]
+            },
+            {
+              "id": "em-202612163956857917",
+              "title": "电科蓝天：宇航电源产品已长期、广泛应用于卫星、航天器等领域",
+              "publishedAt": "2026-12-16T07:51:00.000Z",
+              "source": "东方财富公开快讯",
+              "url": "https://finance.eastmoney.com/a/202612163956857917.html",
+              "publicText": true,
+              "stockCodes": [
+                "688818"
+              ],
+              "subjects": [],
+              "classification": {
+                "tier": "一般资讯",
+                "rank": 0,
+                "catalyst": false,
+                "reason": "未识别明确实施动作"
+              },
+              "matchedKeywords": [
+                "卫星"
+              ]
+            }
+          ],
+          "coverage": "complete",
+          "definition": "机器按媒体标题/原文关键词分级；不把媒体A/B/C等级当政策级别，不推断消息首次公开或公司实际受益。"
+        },
+        {
+          "key": "tide",
+          "name": "首板潮",
+          "status": "unknown",
+          "summary": "首板或成分覆盖不足",
+          "firstBoards": [],
+          "earlyCount": 0,
+          "limitCount": 0,
+          "coverage": 0.7083333333333334,
+          "missingLimits": 0,
+          "upBreadth": 0.6470588235294118,
+          "breakoutBreadth": 0.058823529411764705,
+          "volumeRatio": 0.9825653645447913,
+          "volumeCoverage": 1,
+          "index": null,
+          "proxyPassed": false,
+          "definition": "早盘窗口含集合竞价首次封板09:25至10:30；只统计收盘仍涨停且非连续涨停的首板。广度/量比是成分代理，不能替代官方板块指数创新高；不包含盘中炸板后未回封股票。"
+        },
+        {
+          "key": "capacity",
+          "name": "容量中军",
+          "status": "unknown",
+          "summary": "缺目标日市值或成分覆盖，不能确认中军",
+          "stocks": [
+            {
+              "code": "600118",
+              "name": "中国卫星",
+              "cap": 57941967615,
+              "pct": 0.0004083299305839283,
+              "volumeRatio": 0.958802444769059,
+              "participating": false
+            },
+            {
+              "code": "600879",
+              "name": "航天电子",
+              "cap": 37677998394.28,
+              "pct": 0.0017543859649122862,
+              "volumeRatio": 0.6725694338928104,
+              "participating": false
+            },
+            {
+              "code": "600345",
+              "name": "长江通信",
+              "cap": 11882517358.599998,
+              "pct": 0.04040404040404044,
+              "volumeRatio": 1.8155895105657174,
+              "participating": true
+            }
+          ],
+          "coverage": 0.7083333333333334,
+          "definition": "总市值≥100亿元，按目标日成交额挑前3只；至少1只涨幅≥2%且成交量/此前5日均量≥1.2。大市值只提供容量候选身份。"
+        },
+        {
+          "key": "oldLeader",
+          "name": "老龙异动",
+          "status": "unknown",
+          "summary": "历史强势候选尚未完整复核",
+          "stocks": [],
+          "unchecked": 0,
+          "definition": "在目标日之前60个交易日，排除最近5个交易日，至少3次涨停且曾2连板；前一交易日涨≥3%，今日涨≥3%且量比≥1.2。属于历史强势代理，题材归属和老龙身份仍需复核。"
+        },
+        {
+          "key": "nextDay",
+          "name": "次日验证",
+          "status": "pending",
+          "summary": "缺少前一交易日事前冻结名单，不能事后补选赢家"
+        }
+      ],
+      "snapshot": {
+        "memberCodes": [
+          "000058",
+          "002025",
+          "002044",
+          "002052",
+          "002151",
+          "002232",
+          "002383",
+          "002405",
+          "002465",
+          "300013",
+          "300018",
+          "300036",
+          "300045",
+          "300053",
+          "300075",
+          "300101",
+          "300102",
+          "300177",
+          "300456",
+          "600118",
+          "600345",
+          "600501",
+          "600879",
+          "600990"
+        ],
+        "firstBoards": [],
+        "leaders": [],
+        "capacity": [
+          {
+            "code": "600118",
+            "name": "中国卫星",
+            "cap": 57941967615,
+            "pct": 0.0004083299305839283,
+            "volumeRatio": 0.958802444769059,
+            "participating": false
+          },
+          {
+            "code": "600879",
+            "name": "航天电子",
+            "cap": 37677998394.28,
+            "pct": 0.0017543859649122862,
+            "volumeRatio": 0.6725694338928104,
+            "participating": false
+          },
+          {
+            "code": "600345",
+            "name": "长江通信",
+            "cap": 11882517358.599998,
+            "pct": 0.04040404040404044,
+            "volumeRatio": 1.8155895105657174,
+            "participating": true
+          }
+        ],
+        "oldLeaders": [],
+        "complete": {
+          "firstBoards": false,
+          "capacity": false
+        }
+      },
+      "passedCount": 0,
+      "reviewCount": 0,
+      "definition": "各阈值为v0.3初版研究规则，未证明预测收益；五步规则共振仍不等于买入许可。"
+    },
+    {
+      "id": "gn_szql",
+      "name": "送转潜力",
+      "date": "2026-12-17",
+      "membershipDate": "2026-12-17",
+      "retrospective": false,
+      "memberCount": 14,
+      "coverage": 0.5714285714285714,
+      "pct": 0.009795972546792514,
+      "state": "条件不符",
+      "steps": [
+        {
+          "key": "news",
+          "name": "消息级别",
+          "status": "fail",
+          "summary": "采集范围内未识别题材催化",
+          "items": [],
+          "coverage": "complete",
+          "definition": "机器按媒体标题/原文关键词分级；不把媒体A/B/C等级当政策级别，不推断消息首次公开或公司实际受益。"
+        },
+        {
+          "key": "tide",
+          "name": "首板潮",
+          "status": "unknown",
+          "summary": "首板或成分覆盖不足",
+          "firstBoards": [],
+          "earlyCount": 0,
+          "limitCount": 0,
+          "coverage": 0.5714285714285714,
+          "missingLimits": 0,
+          "upBreadth": 0.875,
+          "breakoutBreadth": 0.25,
+          "volumeRatio": 0.9353420829635474,
+          "volumeCoverage": 1,
+          "index": null,
+          "proxyPassed": false,
+          "definition": "早盘窗口含集合竞价首次封板09:25至10:30；只统计收盘仍涨停且非连续涨停的首板。广度/量比是成分代理，不能替代官方板块指数创新高；不包含盘中炸板后未回封股票。"
+        },
+        {
+          "key": "capacity",
+          "name": "容量中军",
+          "status": "unknown",
+          "summary": "缺目标日市值或成分覆盖，不能确认中军",
+          "stocks": [],
+          "coverage": 0.5714285714285714,
+          "definition": "总市值≥100亿元，按目标日成交额挑前3只；至少1只涨幅≥2%且成交量/此前5日均量≥1.2。大市值只提供容量候选身份。"
+        },
+        {
+          "key": "oldLeader",
+          "name": "老龙异动",
+          "status": "unknown",
+          "summary": "历史强势候选尚未完整复核",
+          "stocks": [],
+          "unchecked": 0,
+          "definition": "在目标日之前60个交易日，排除最近5个交易日，至少3次涨停且曾2连板；前一交易日涨≥3%，今日涨≥3%且量比≥1.2。属于历史强势代理，题材归属和老龙身份仍需复核。"
+        },
+        {
+          "key": "nextDay",
+          "name": "次日验证",
+          "status": "pending",
+          "summary": "缺少前一交易日事前冻结名单，不能事后补选赢家"
+        }
+      ],
+      "snapshot": {
+        "memberCodes": [
+          "002644",
+          "002649",
+          "002661",
+          "002664",
+          "002671",
+          "002681",
+          "002695",
+          "002700",
+          "300263",
+          "300271",
+          "300285",
+          "300289",
+          "300294",
+          "300342"
+        ],
+        "firstBoards": [],
+        "leaders": [],
+        "capacity": [],
+        "oldLeaders": [],
+        "complete": {
+          "firstBoards": false,
+          "capacity": false
+        }
+      },
+      "passedCount": 0,
+      "reviewCount": 0,
+      "definition": "各阈值为v0.3初版研究规则，未证明预测收益；五步规则共振仍不等于买入许可。"
+    },
+    {
+      "id": "gn_hwfz",
+      "name": "核污防治",
+      "date": "2026-12-17",
+      "membershipDate": "2026-12-17",
+      "retrospective": false,
+      "memberCount": 21,
+      "coverage": 0.6666666666666666,
+      "pct": 0.00855963724568353,
+      "state": "条件不符",
+      "steps": [
+        {
+          "key": "news",
+          "name": "消息级别",
+          "status": "fail",
+          "summary": "采集范围内未识别题材催化",
+          "items": [],
+          "coverage": "complete",
+          "definition": "机器按媒体标题/原文关键词分级；不把媒体A/B/C等级当政策级别，不推断消息首次公开或公司实际受益。"
+        },
+        {
+          "key": "tide",
+          "name": "首板潮",
+          "status": "unknown",
+          "summary": "首板或成分覆盖不足",
+          "firstBoards": [
+            {
+              "code": "000881",
+              "name": "中广核技",
+              "close": 6.25,
+              "streak": 1,
+              "firstTime": "14:24:06",
+              "breaks": 1,
+              "source": "东方财富涨停池"
+            }
+          ],
+          "earlyCount": 0,
+          "limitCount": 1,
+          "coverage": 0.6666666666666666,
+          "missingLimits": 0,
+          "upBreadth": 0.6428571428571429,
+          "breakoutBreadth": 0.07142857142857142,
+          "volumeRatio": 1.3834952552446413,
+          "volumeCoverage": 1,
+          "index": null,
+          "proxyPassed": false,
+          "definition": "早盘窗口含集合竞价首次封板09:25至10:30；只统计收盘仍涨停且非连续涨停的首板。广度/量比是成分代理，不能替代官方板块指数创新高；不包含盘中炸板后未回封股票。"
+        },
+        {
+          "key": "capacity",
+          "name": "容量中军",
+          "status": "unknown",
+          "summary": "缺目标日市值或成分覆盖，不能确认中军",
+          "stocks": [
+            {
+              "code": "003816",
+              "name": "中国广核",
+              "cap": 240707590279.73,
+              "pct": -0.02898550724637672,
+              "volumeRatio": 1.5086413784604435,
+              "participating": false
+            },
+            {
+              "code": "002246",
+              "name": "北化股份",
+              "cap": 10881869617.08,
+              "pct": 0.0005047955577992536,
+              "volumeRatio": 0.7268978227063332,
+              "participating": false
+            },
+            {
+              "code": "002366",
+              "name": "融发核电",
+              "cap": 10300641318,
+              "pct": 0.0399159663865547,
+              "volumeRatio": 2.4453303782389404,
+              "participating": true
+            }
+          ],
+          "coverage": 0.6666666666666666,
+          "definition": "总市值≥100亿元，按目标日成交额挑前3只；至少1只涨幅≥2%且成交量/此前5日均量≥1.2。大市值只提供容量候选身份。"
+        },
+        {
+          "key": "oldLeader",
+          "name": "老龙异动",
+          "status": "unknown",
+          "summary": "历史强势候选尚未完整复核",
+          "stocks": [
+            {
+              "code": "002310",
+              "name": "东方新能",
+              "pastBoards": 3,
+              "maxChain": 3,
+              "dates": [
+                "2026-11-06",
+                "2026-11-09",
+                "2026-11-10"
+              ],
+              "previousPct": -0.02304147465437778,
+              "pct": -0.009433962264150941,
+              "advanced": false,
+              "currentActive": false
+            },
+            {
+              "code": "600202",
+              "name": "哈空调",
+              "pastBoards": 5,
+              "maxChain": 2,
+              "dates": [
+                "2026-10-13",
+                "2026-10-14",
+                "2026-10-21",
+                "2026-10-22",
+                "2026-11-17"
+              ],
+              "previousPct": -0.02350427350427342,
+              "pct": 0.00875273522975939,
+              "advanced": false,
+              "currentActive": false
+            }
+          ],
+          "unchecked": 0,
+          "definition": "在目标日之前60个交易日，排除最近5个交易日，至少3次涨停且曾2连板；前一交易日涨≥3%，今日涨≥3%且量比≥1.2。属于历史强势代理，题材归属和老龙身份仍需复核。"
+        },
+        {
+          "key": "nextDay",
+          "name": "次日验证",
+          "status": "pending",
+          "summary": "缺少前一交易日事前冻结名单，不能事后补选赢家"
+        }
+      ],
+      "snapshot": {
+        "memberCodes": [
+          "000739",
+          "000881",
+          "000931",
+          "002246",
+          "002310",
+          "002324",
+          "002366",
+          "002393",
+          "002474",
+          "002631",
+          "003816",
+          "300172",
+          "300185",
+          "300201",
+          "300487",
+          "300523",
+          "300875",
+          "301233",
+          "600202",
+          "600292",
+          "603218"
+        ],
+        "firstBoards": [
+          {
+            "code": "000881",
+            "name": "中广核技",
+            "close": 6.25,
+            "streak": 1,
+            "firstTime": "14:24:06",
+            "breaks": 1,
+            "source": "东方财富涨停池"
+          }
+        ],
+        "leaders": [
+          {
+            "code": "000881",
+            "name": "中广核技",
+            "close": 6.25,
+            "streak": 1,
+            "firstTime": "14:24:06",
+            "breaks": 1,
+            "source": "东方财富涨停池"
+          }
+        ],
+        "capacity": [
+          {
+            "code": "003816",
+            "name": "中国广核",
+            "cap": 240707590279.73,
+            "pct": -0.02898550724637672,
+            "volumeRatio": 1.5086413784604435,
+            "participating": false
+          },
+          {
+            "code": "002246",
+            "name": "北化股份",
+            "cap": 10881869617.08,
+            "pct": 0.0005047955577992536,
+            "volumeRatio": 0.7268978227063332,
+            "participating": false
+          },
+          {
+            "code": "002366",
+            "name": "融发核电",
+            "cap": 10300641318,
+            "pct": 0.0399159663865547,
+            "volumeRatio": 2.4453303782389404,
+            "participating": true
+          }
+        ],
+        "oldLeaders": [
+          {
+            "code": "002310",
+            "name": "东方新能",
+            "pastBoards": 3,
+            "maxChain": 3,
+            "dates": [
+              "2026-11-06",
+              "2026-11-09",
+              "2026-11-10"
+            ],
+            "previousPct": -0.02304147465437778,
+            "pct": -0.009433962264150941,
+            "advanced": false,
+            "currentActive": false
+          },
+          {
+            "code": "600202",
+            "name": "哈空调",
+            "pastBoards": 5,
+            "maxChain": 2,
+            "dates": [
+              "2026-10-13",
+              "2026-10-14",
+              "2026-10-21",
+              "2026-10-22",
+              "2026-11-17"
+            ],
+            "previousPct": -0.02350427350427342,
+            "pct": 0.00875273522975939,
+            "advanced": false,
+            "currentActive": false
+          }
+        ],
+        "complete": {
+          "firstBoards": false,
+          "capacity": false
+        }
+      },
+      "passedCount": 0,
+      "reviewCount": 0,
+      "definition": "各阈值为v0.3初版研究规则，未证明预测收益；五步规则共振仍不等于买入许可。"
+    },
+    {
+      "id": "gn_hljr",
+      "name": "互联金融",
+      "date": "2026-12-17",
+      "membershipDate": "2026-12-17",
+      "retrospective": false,
+      "memberCount": 13,
+      "coverage": 0.8461538461538461,
+      "pct": 0.008335011826803932,
+      "state": "条件不符",
+      "steps": [
+        {
+          "key": "news",
+          "name": "消息级别",
+          "status": "fail",
+          "summary": "采集范围内未识别题材催化",
+          "items": [],
+          "coverage": "complete",
+          "definition": "机器按媒体标题/原文关键词分级；不把媒体A/B/C等级当政策级别，不推断消息首次公开或公司实际受益。"
+        },
+        {
+          "key": "tide",
+          "name": "首板潮",
+          "status": "unknown",
+          "summary": "首板或成分覆盖不足",
+          "firstBoards": [
+            {
+              "code": "002268",
+              "name": "电科网安",
+              "close": 26.02,
+              "streak": 1,
+              "firstTime": "10:08:09",
+              "breaks": 0,
+              "source": "东方财富涨停池"
+            }
+          ],
+          "earlyCount": 1,
+          "limitCount": 1,
+          "coverage": 0.8461538461538461,
+          "missingLimits": 0,
+          "upBreadth": 0.5454545454545454,
+          "breakoutBreadth": 0.09090909090909091,
+          "volumeRatio": 0.7313210573538669,
+          "volumeCoverage": 1,
+          "index": null,
+          "proxyPassed": false,
+          "definition": "早盘窗口含集合竞价首次封板09:25至10:30；只统计收盘仍涨停且非连续涨停的首板。广度/量比是成分代理，不能替代官方板块指数创新高；不包含盘中炸板后未回封股票。"
+        },
+        {
+          "key": "capacity",
+          "name": "容量中军",
+          "status": "unknown",
+          "summary": "缺目标日市值或成分覆盖，不能确认中军",
+          "stocks": [
+            {
+              "code": "002268",
+              "name": "电科网安",
+              "cap": 22003450879.660004,
+              "pct": 0.10021141649048637,
+              "volumeRatio": 0.8179042366884373,
+              "participating": false
+            },
+            {
+              "code": "300033",
+              "name": "同花顺",
+              "cap": 145854105600,
+              "pct": -0.010215026303692754,
+              "volumeRatio": 0.9679802511793547,
+              "participating": false
+            },
+            {
+              "code": "000062",
+              "name": "深圳华强",
+              "cap": 23281941507.72,
+              "pct": -0.008463251670378535,
+              "volumeRatio": 0.504292014494532,
+              "participating": false
+            }
+          ],
+          "coverage": 0.8461538461538461,
+          "definition": "总市值≥100亿元，按目标日成交额挑前3只；至少1只涨幅≥2%且成交量/此前5日均量≥1.2。大市值只提供容量候选身份。"
+        },
+        {
+          "key": "oldLeader",
+          "name": "老龙异动",
+          "status": "unknown",
+          "summary": "历史强势候选尚未完整复核",
+          "stocks": [
+            {
+              "code": "002268",
+              "name": "电科网安",
+              "pastBoards": 6,
+              "maxChain": 5,
+              "dates": [
+                "2026-12-03",
+                "2026-12-04",
+                "2026-12-07",
+                "2026-12-08",
+                "2026-12-09"
+              ],
+              "previousPct": 0.015021459227467782,
+              "pct": 0.10021141649048637,
+              "advanced": false,
+              "currentActive": false
+            },
+            {
+              "code": "000062",
+              "name": "深圳华强",
+              "pastBoards": 5,
+              "maxChain": 2,
+              "dates": [
+                "2026-11-27",
+                "2026-11-30",
+                "2026-12-02",
+                "2026-12-03",
+                "2026-12-07"
+              ],
+              "previousPct": -0.008392226148409954,
+              "pct": -0.008463251670378535,
+              "advanced": false,
+              "currentActive": false
+            }
+          ],
+          "unchecked": 0,
+          "definition": "在目标日之前60个交易日，排除最近5个交易日，至少3次涨停且曾2连板；前一交易日涨≥3%，今日涨≥3%且量比≥1.2。属于历史强势代理，题材归属和老龙身份仍需复核。"
+        },
+        {
+          "key": "nextDay",
+          "name": "次日验证",
+          "status": "pending",
+          "summary": "缺少前一交易日事前冻结名单，不能事后补选赢家"
+        }
+      ],
+      "snapshot": {
+        "memberCodes": [
+          "000062",
+          "000159",
+          "002095",
+          "002268",
+          "300033",
+          "300059",
+          "300226",
+          "600177",
+          "600415",
+          "600446",
+          "600570",
+          "601216",
+          "601519"
+        ],
+        "firstBoards": [
+          {
+            "code": "002268",
+            "name": "电科网安",
+            "close": 26.02,
+            "streak": 1,
+            "firstTime": "10:08:09",
+            "breaks": 0,
+            "source": "东方财富涨停池"
+          }
+        ],
+        "leaders": [
+          {
+            "code": "002268",
+            "name": "电科网安",
+            "close": 26.02,
+            "streak": 1,
+            "firstTime": "10:08:09",
+            "breaks": 0,
+            "source": "东方财富涨停池"
+          }
+        ],
+        "capacity": [
+          {
+            "code": "002268",
+            "name": "电科网安",
+            "cap": 22003450879.660004,
+            "pct": 0.10021141649048637,
+            "volumeRatio": 0.8179042366884373,
+            "participating": false
+          },
+          {
+            "code": "300033",
+            "name": "同花顺",
+            "cap": 145854105600,
+            "pct": -0.010215026303692754,
+            "volumeRatio": 0.9679802511793547,
+            "participating": false
+          },
+          {
+            "code": "000062",
+            "name": "深圳华强",
+            "cap": 23281941507.72,
+            "pct": -0.008463251670378535,
+            "volumeRatio": 0.504292014494532,
+            "participating": false
+          }
+        ],
+        "oldLeaders": [
+          {
+            "code": "002268",
+            "name": "电科网安",
+            "pastBoards": 6,
+            "maxChain": 5,
+            "dates": [
+              "2026-12-03",
+              "2026-12-04",
+              "2026-12-07",
+              "2026-12-08",
+              "2026-12-09"
+            ],
+            "previousPct": 0.015021459227467782,
+            "pct": 0.10021141649048637,
+            "advanced": false,
+            "currentActive": false
+          },
+          {
+            "code": "000062",
+            "name": "深圳华强",
+            "pastBoards": 5,
+            "maxChain": 2,
+            "dates": [
+              "2026-11-27",
+              "2026-11-30",
+              "2026-12-02",
+              "2026-12-03",
+              "2026-12-07"
+            ],
+            "previousPct": -0.008392226148409954,
+            "pct": -0.008463251670378535,
+            "advanced": false,
+            "currentActive": false
+          }
+        ],
+        "complete": {
+          "firstBoards": false,
+          "capacity": false
+        }
+      },
+      "passedCount": 0,
+      "reviewCount": 0,
+      "definition": "各阈值为v0.3初版研究规则，未证明预测收益；五步规则共振仍不等于买入许可。"
+    },
+    {
+      "id": "gn_kdts",
+      "name": "宽带提速",
+      "date": "2026-12-17",
+      "membershipDate": "2026-12-17",
+      "retrospective": false,
+      "memberCount": 15,
+      "coverage": 0.8666666666666667,
+      "pct": 0.008153448968106863,
+      "state": "条件不符",
+      "steps": [
+        {
+          "key": "news",
+          "name": "消息级别",
+          "status": "fail",
+          "summary": "采集范围内未识别题材催化",
+          "items": [],
+          "coverage": "complete",
+          "definition": "机器按媒体标题/原文关键词分级；不把媒体A/B/C等级当政策级别，不推断消息首次公开或公司实际受益。"
+        },
+        {
+          "key": "tide",
+          "name": "首板潮",
+          "status": "unknown",
+          "summary": "首板或成分覆盖不足",
+          "firstBoards": [],
+          "earlyCount": 0,
+          "limitCount": 0,
+          "coverage": 0.8666666666666667,
+          "missingLimits": 0,
+          "upBreadth": 0.6153846153846154,
+          "breakoutBreadth": 0,
+          "volumeRatio": 1.2173160306890645,
+          "volumeCoverage": 1,
+          "index": null,
+          "proxyPassed": false,
+          "definition": "早盘窗口含集合竞价首次封板09:25至10:30；只统计收盘仍涨停且非连续涨停的首板。广度/量比是成分代理，不能替代官方板块指数创新高；不包含盘中炸板后未回封股票。"
+        },
+        {
+          "key": "capacity",
+          "name": "容量中军",
+          "status": "unknown",
+          "summary": "缺目标日市值或成分覆盖，不能确认中军",
+          "stocks": [
+            {
+              "code": "002281",
+              "name": "光迅科技",
+              "cap": 88482919292.2,
+              "pct": 0.010492485112014283,
+              "volumeRatio": 0.931231276723714,
+              "participating": false
+            },
+            {
+              "code": "600487",
+              "name": "亨通光电",
+              "cap": 97077199235.52,
+              "pct": 0.006649616368286315,
+              "volumeRatio": 1.2583245647592334,
+              "participating": false
+            },
+            {
+              "code": "002396",
+              "name": "星网锐捷",
+              "cap": 18738449722.440002,
+              "pct": 0.04432249894470219,
+              "volumeRatio": 1.4347610285731043,
+              "participating": true
+            }
+          ],
+          "coverage": 0.8666666666666667,
+          "definition": "总市值≥100亿元，按目标日成交额挑前3只；至少1只涨幅≥2%且成交量/此前5日均量≥1.2。大市值只提供容量候选身份。"
+        },
+        {
+          "key": "oldLeader",
+          "name": "老龙异动",
+          "status": "unknown",
+          "summary": "历史强势候选尚未完整复核",
+          "stocks": [
+            {
+              "code": "002281",
+              "name": "光迅科技",
+              "pastBoards": 6,
+              "maxChain": 4,
+              "dates": [
+                "2026-11-11",
+                "2026-11-27",
+                "2026-11-30",
+                "2026-12-01",
+                "2026-12-02"
+              ],
+              "previousPct": -0.010290953316493545,
+              "pct": 0.010492485112014283,
+              "advanced": false,
+              "currentActive": false
+            },
+            {
+              "code": "600198",
+              "name": "大唐电信",
+              "pastBoards": 4,
+              "maxChain": 3,
+              "dates": [
+                "2026-12-02",
+                "2026-12-03",
+                "2026-12-04",
+                "2026-12-09"
+              ],
+              "previousPct": -0.026206896551724146,
+              "pct": 0.03824362606232312,
+              "advanced": false,
+              "currentActive": false
+            }
+          ],
+          "unchecked": 0,
+          "definition": "在目标日之前60个交易日，排除最近5个交易日，至少3次涨停且曾2连板；前一交易日涨≥3%，今日涨≥3%且量比≥1.2。属于历史强势代理，题材归属和老龙身份仍需复核。"
+        },
+        {
+          "key": "nextDay",
+          "name": "次日验证",
+          "status": "pending",
+          "summary": "缺少前一交易日事前冻结名单，不能事后补选赢家"
+        }
+      ],
+      "snapshot": {
+        "memberCodes": [
+          "000063",
+          "000070",
+          "000890",
+          "002194",
+          "002281",
+          "002313",
+          "002396",
+          "002491",
+          "300079",
+          "300250",
+          "600198",
+          "600345",
+          "600487",
+          "600498",
+          "600522"
+        ],
+        "firstBoards": [],
+        "leaders": [],
+        "capacity": [
+          {
+            "code": "002281",
+            "name": "光迅科技",
+            "cap": 88482919292.2,
+            "pct": 0.010492485112014283,
+            "volumeRatio": 0.931231276723714,
+            "participating": false
+          },
+          {
+            "code": "600487",
+            "name": "亨通光电",
+            "cap": 97077199235.52,
+            "pct": 0.006649616368286315,
+            "volumeRatio": 1.2583245647592334,
+            "participating": false
+          },
+          {
+            "code": "002396",
+            "name": "星网锐捷",
+            "cap": 18738449722.440002,
+            "pct": 0.04432249894470219,
+            "volumeRatio": 1.4347610285731043,
+            "participating": true
+          }
+        ],
+        "oldLeaders": [
+          {
+            "code": "002281",
+            "name": "光迅科技",
+            "pastBoards": 6,
+            "maxChain": 4,
+            "dates": [
+              "2026-11-11",
+              "2026-11-27",
+              "2026-11-30",
+              "2026-12-01",
+              "2026-12-02"
+            ],
+            "previousPct": -0.010290953316493545,
+            "pct": 0.010492485112014283,
+            "advanced": false,
+            "currentActive": false
+          },
+          {
+            "code": "600198",
+            "name": "大唐电信",
+            "pastBoards": 4,
+            "maxChain": 3,
+            "dates": [
+              "2026-12-02",
+              "2026-12-03",
+              "2026-12-04",
+              "2026-12-09"
+            ],
+            "previousPct": -0.026206896551724146,
+            "pct": 0.03824362606232312,
+            "advanced": false,
+            "currentActive": false
+          }
+        ],
+        "complete": {
+          "firstBoards": false,
+          "capacity": false
+        }
+      },
+      "passedCount": 0,
+      "reviewCount": 0,
+      "definition": "各阈值为v0.3初版研究规则，未证明预测收益；五步规则共振仍不等于买入许可。"
+    },
+    {
+      "id": "gn_hwhs",
+      "name": "华为海思",
+      "date": "2026-12-17",
+      "membershipDate": "2026-12-17",
+      "retrospective": false,
+      "memberCount": 33,
+      "coverage": 0.42424242424242425,
+      "pct": 0.007394826743606198,
+      "state": "条件不符",
+      "steps": [
+        {
+          "key": "news",
+          "name": "消息级别",
+          "status": "fail",
+          "summary": "采集范围内未识别题材催化",
+          "items": [],
+          "coverage": "complete",
+          "definition": "机器按媒体标题/原文关键词分级；不把媒体A/B/C等级当政策级别，不推断消息首次公开或公司实际受益。"
+        },
+        {
+          "key": "tide",
+          "name": "首板潮",
+          "status": "unknown",
+          "summary": "首板或成分覆盖不足",
+          "firstBoards": [
+            {
+              "code": "002881",
+              "name": "美格智能",
+              "close": 43.05,
+              "streak": 1,
+              "firstTime": "09:34:15",
+              "breaks": 1,
+              "source": "东方财富涨停池"
+            }
+          ],
+          "earlyCount": 1,
+          "limitCount": 1,
+          "coverage": 0.42424242424242425,
+          "missingLimits": 0,
+          "upBreadth": 0.5,
+          "breakoutBreadth": 0.07142857142857142,
+          "volumeRatio": 0.8597328072889996,
+          "volumeCoverage": 1,
+          "index": null,
+          "proxyPassed": false,
+          "definition": "早盘窗口含集合竞价首次封板09:25至10:30；只统计收盘仍涨停且非连续涨停的首板。广度/量比是成分代理，不能替代官方板块指数创新高；不包含盘中炸板后未回封股票。"
+        },
+        {
+          "key": "capacity",
+          "name": "容量中军",
+          "status": "unknown",
+          "summary": "缺目标日市值或成分覆盖，不能确认中军",
+          "stocks": [
+            {
+              "code": "002371",
+              "name": "北方华创",
+              "cap": 398586684829.41003,
+              "pct": -0.014473186801317595,
+              "volumeRatio": 0.6103340810872561,
+              "participating": false
+            },
+            {
+              "code": "603236",
+              "name": "移远通信",
+              "cap": 34561053569.700005,
+              "pct": 0.006389776357827337,
+              "volumeRatio": 1.0095730099915996,
+              "participating": false
+            },
+            {
+              "code": "600584",
+              "name": "长电科技",
+              "cap": 98739895972.6,
+              "pct": -0.009157838031962573,
+              "volumeRatio": 0.7176226989203897,
+              "participating": false
+            }
+          ],
+          "coverage": 0.42424242424242425,
+          "definition": "总市值≥100亿元，按目标日成交额挑前3只；至少1只涨幅≥2%且成交量/此前5日均量≥1.2。大市值只提供容量候选身份。"
+        },
+        {
+          "key": "oldLeader",
+          "name": "老龙异动",
+          "status": "unknown",
+          "summary": "历史强势候选尚未完整复核",
+          "stocks": [
+            {
+              "code": "603236",
+              "name": "移远通信",
+              "pastBoards": 5,
+              "maxChain": 2,
+              "dates": [
+                "2026-10-20",
+                "2026-10-21",
+                "2026-11-23",
+                "2026-11-27",
+                "2026-11-30"
+              ],
+              "previousPct": -0.015952491849091643,
+              "pct": 0.006389776357827337,
+              "advanced": false,
+              "currentActive": false
+            },
+            {
+              "code": "000062",
+              "name": "深圳华强",
+              "pastBoards": 5,
+              "maxChain": 2,
+              "dates": [
+                "2026-11-27",
+                "2026-11-30",
+                "2026-12-02",
+                "2026-12-03",
+                "2026-12-07"
+              ],
+              "previousPct": -0.008392226148409954,
+              "pct": -0.008463251670378535,
+              "advanced": false,
+              "currentActive": false
+            }
+          ],
+          "unchecked": 0,
+          "definition": "在目标日之前60个交易日，排除最近5个交易日，至少3次涨停且曾2连板；前一交易日涨≥3%，今日涨≥3%且量比≥1.2。属于历史强势代理，题材归属和老龙身份仍需复核。"
+        },
+        {
+          "key": "nextDay",
+          "name": "次日验证",
+          "status": "pending",
+          "summary": "缺少前一交易日事前冻结名单，不能事后补选赢家"
+        }
+      ],
+      "snapshot": {
+        "memberCodes": [
+          "000062",
+          "000801",
+          "002156",
+          "002185",
+          "002371",
+          "002436",
+          "002819",
+          "002881",
+          "002902",
+          "002967",
+          "300050",
+          "300079",
+          "300184",
+          "300264",
+          "300292",
+          "300339",
+          "300371",
+          "300448",
+          "300456",
+          "300496",
+          "300504",
+          "300531",
+          "300598",
+          "300602",
+          "300609",
+          "300682",
+          "300726",
+          "301312",
+          "301316",
+          "600584",
+          "603236",
+          "603700",
+          "603738"
+        ],
+        "firstBoards": [
+          {
+            "code": "002881",
+            "name": "美格智能",
+            "close": 43.05,
+            "streak": 1,
+            "firstTime": "09:34:15",
+            "breaks": 1,
+            "source": "东方财富涨停池"
+          }
+        ],
+        "leaders": [
+          {
+            "code": "002881",
+            "name": "美格智能",
+            "close": 43.05,
+            "streak": 1,
+            "firstTime": "09:34:15",
+            "breaks": 1,
+            "source": "东方财富涨停池"
+          }
+        ],
+        "capacity": [
+          {
+            "code": "002371",
+            "name": "北方华创",
+            "cap": 398586684829.41003,
+            "pct": -0.014473186801317595,
+            "volumeRatio": 0.6103340810872561,
+            "participating": false
+          },
+          {
+            "code": "603236",
+            "name": "移远通信",
+            "cap": 34561053569.700005,
+            "pct": 0.006389776357827337,
+            "volumeRatio": 1.0095730099915996,
+            "participating": false
+          },
+          {
+            "code": "600584",
+            "name": "长电科技",
+            "cap": 98739895972.6,
+            "pct": -0.009157838031962573,
+            "volumeRatio": 0.7176226989203897,
+            "participating": false
+          }
+        ],
+        "oldLeaders": [
+          {
+            "code": "603236",
+            "name": "移远通信",
+            "pastBoards": 5,
+            "maxChain": 2,
+            "dates": [
+              "2026-10-20",
+              "2026-10-21",
+              "2026-11-23",
+              "2026-11-27",
+              "2026-11-30"
+            ],
+            "previousPct": -0.015952491849091643,
+            "pct": 0.006389776357827337,
+            "advanced": false,
+            "currentActive": false
+          },
+          {
+            "code": "000062",
+            "name": "深圳华强",
+            "pastBoards": 5,
+            "maxChain": 2,
+            "dates": [
+              "2026-11-27",
+              "2026-11-30",
+              "2026-12-02",
+              "2026-12-03",
+              "2026-12-07"
+            ],
+            "previousPct": -0.008392226148409954,
+            "pct": -0.008463251670378535,
+            "advanced": false,
+            "currentActive": false
+          }
+        ],
+        "complete": {
+          "firstBoards": false,
+          "capacity": false
+        }
+      },
+      "passedCount": 0,
+      "reviewCount": 0,
+      "definition": "各阈值为v0.3初版研究规则，未证明预测收益；五步规则共振仍不等于买入许可。"
+    },
+    {
+      "id": "gn_gfjg",
+      "name": "国防军工",
+      "date": "2026-12-17",
+      "membershipDate": "2026-12-17",
+      "retrospective": false,
+      "memberCount": 207,
+      "coverage": 0.7053140096618358,
+      "pct": 0.006323867861669086,
+      "state": "条件不符",
+      "steps": [
+        {
+          "key": "news",
+          "name": "消息级别",
+          "status": "fail",
+          "summary": "采集范围内未识别题材催化",
+          "items": [
+            {
+              "id": "em-202612173957842657",
+              "title": "塞尔维亚军工厂爆炸现场明火已扑灭",
+              "publishedAt": "2026-12-17T05:42:28.000Z",
+              "source": "东方财富公开快讯",
+              "url": "https://finance.eastmoney.com/a/202612173957842657.html",
+              "publicText": true,
+              "stockCodes": [],
+              "subjects": [],
+              "classification": {
+                "tier": "一般资讯",
+                "rank": 0,
+                "catalyst": false,
+                "reason": "未识别明确实施动作"
+              },
+              "matchedKeywords": [
+                "军工"
+              ]
+            },
+            {
+              "id": "em-202612173957803831",
+              "title": "抢占航空航天轻量化赛道 华菱线缆全面进军特种FPC",
+              "publishedAt": "2026-12-17T03:40:00.000Z",
+              "source": "东方财富公开快讯",
+              "url": "https://finance.eastmoney.com/a/202612173957803831.html",
+              "publicText": true,
+              "stockCodes": [
+                "001208"
+              ],
+              "subjects": [],
+              "classification": {
+                "tier": "一般资讯",
+                "rank": 0,
+                "catalyst": false,
+                "reason": "未识别明确实施动作"
+              },
+              "matchedKeywords": [
+                "航空航天"
+              ]
+            },
+            {
+              "id": "em-202612173957790257",
+              "title": "中国移动03星成功入轨，手机宽带直连卫星加速验证，卫星ETF永赢盘中涨超2%！",
+              "publishedAt": "2026-12-17T02:53:39.000Z",
+              "source": "东方财富公开快讯",
+              "url": "https://finance.eastmoney.com/a/202612173957790257.html",
+              "publicText": true,
+              "stockCodes": [],
+              "subjects": [],
+              "classification": {
+                "tier": "一般资讯",
+                "rank": 0,
+                "catalyst": false,
+                "reason": "未识别明确实施动作"
+              },
+              "matchedKeywords": [
+                "卫星"
+              ]
+            },
+            {
+              "id": "em-202612173957254774",
+              "title": "星座组网加速 陆海协同发射 我国商业航天迎来规模化应用关键期",
+              "publishedAt": "2026-12-16T23:06:07.000Z",
+              "source": "东方财富公开快讯",
+              "url": "https://finance.eastmoney.com/a/202612173957254774.html",
+              "publicText": true,
+              "stockCodes": [
+                "600941"
+              ],
+              "subjects": [],
+              "classification": {
+                "tier": "一般资讯",
+                "rank": 0,
+                "catalyst": false,
+                "reason": "未识别明确实施动作"
+              },
+              "matchedKeywords": [
+                "商业航天"
+              ]
+            },
+            {
+              "id": "em-202612163956857917",
+              "title": "电科蓝天：宇航电源产品已长期、广泛应用于卫星、航天器等领域",
+              "publishedAt": "2026-12-16T07:51:00.000Z",
+              "source": "东方财富公开快讯",
+              "url": "https://finance.eastmoney.com/a/202612163956857917.html",
+              "publicText": true,
+              "stockCodes": [
+                "688818"
+              ],
+              "subjects": [],
+              "classification": {
+                "tier": "一般资讯",
+                "rank": 0,
+                "catalyst": false,
+                "reason": "未识别明确实施动作"
+              },
+              "matchedKeywords": [
+                "卫星"
+              ]
+            }
+          ],
+          "coverage": "complete",
+          "definition": "机器按媒体标题/原文关键词分级；不把媒体A/B/C等级当政策级别，不推断消息首次公开或公司实际受益。"
+        },
+        {
+          "key": "tide",
+          "name": "首板潮",
+          "status": "unknown",
+          "summary": "首板或成分覆盖不足",
+          "firstBoards": [
+            {
+              "code": "600850",
+              "name": "电科数字",
+              "close": 15.42,
+              "streak": 1,
+              "firstTime": "09:54:37",
+              "breaks": 0,
+              "source": "东方财富涨停池"
+            },
+            {
+              "code": "002268",
+              "name": "电科网安",
+              "close": 26.02,
+              "streak": 1,
+              "firstTime": "10:08:09",
+              "breaks": 0,
+              "source": "东方财富涨停池"
+            },
+            {
+              "code": "002368",
+              "name": "太极股份",
+              "close": 13.02,
+              "streak": 1,
+              "firstTime": "10:22:03",
+              "breaks": 0,
+              "source": "东方财富涨停池"
+            },
+            {
+              "code": "002583",
+              "name": "海能达",
+              "close": 9.32,
+              "streak": 1,
+              "firstTime": "10:01:39",
+              "breaks": 0,
+              "source": "东方财富涨停池"
+            },
+            {
+              "code": "002724",
+              "name": "海洋王",
+              "close": 10.54,
+              "streak": 1,
+              "firstTime": "13:24:06",
+              "breaks": 0,
+              "source": "东方财富涨停池"
+            }
+          ],
+          "earlyCount": 4,
+          "limitCount": 6,
+          "coverage": 0.7053140096618358,
+          "missingLimits": 0,
+          "upBreadth": 0.5136986301369864,
+          "breakoutBreadth": 0.04794520547945205,
+          "volumeRatio": 0.9076042477678559,
+          "volumeCoverage": 1,
+          "index": null,
+          "proxyPassed": false,
+          "definition": "早盘窗口含集合竞价首次封板09:25至10:30；只统计收盘仍涨停且非连续涨停的首板。广度/量比是成分代理，不能替代官方板块指数创新高；不包含盘中炸板后未回封股票。"
+        },
+        {
+          "key": "capacity",
+          "name": "容量中军",
+          "status": "unknown",
+          "summary": "缺目标日市值或成分覆盖，不能确认中军",
+          "stocks": [
+            {
+              "code": "002268",
+              "name": "电科网安",
+              "cap": 22003450879.660004,
+              "pct": 0.10021141649048637,
+              "volumeRatio": 0.8179042366884373,
+              "participating": false
+            },
+            {
+              "code": "002436",
+              "name": "兴森科技",
+              "cap": 51330141602.600006,
+              "pct": -0.0088611749261569,
+              "volumeRatio": 0.867898125910008,
+              "participating": false
+            },
+            {
+              "code": "002428",
+              "name": "云南锗业",
+              "cap": 46671955199.99999,
+              "pct": -0.00027979854504767143,
+              "volumeRatio": 0.7682670989917196,
+              "participating": false
+            }
+          ],
+          "coverage": 0.7053140096618358,
+          "definition": "总市值≥100亿元，按目标日成交额挑前3只；至少1只涨幅≥2%且成交量/此前5日均量≥1.2。大市值只提供容量候选身份。"
+        },
+        {
+          "key": "oldLeader",
+          "name": "老龙异动",
+          "status": "unknown",
+          "summary": "历史强势候选尚未完整复核",
+          "stocks": [
+            {
+              "code": "002724",
+              "name": "海洋王",
+              "pastBoards": 13,
+              "maxChain": 6,
+              "dates": [
+                "2026-10-27",
+                "2026-11-23",
+                "2026-11-24",
+                "2026-12-02",
+                "2026-12-09"
+              ],
+              "previousPct": 0.026795284030010746,
+              "pct": 0.10020876826722325,
+              "advanced": false,
+              "currentActive": false
+            },
+            {
+              "code": "002268",
+              "name": "电科网安",
+              "pastBoards": 6,
+              "maxChain": 5,
+              "dates": [
+                "2026-12-03",
+                "2026-12-04",
+                "2026-12-07",
+                "2026-12-08",
+                "2026-12-09"
+              ],
+              "previousPct": 0.015021459227467782,
+              "pct": 0.10021141649048637,
+              "advanced": false,
+              "currentActive": false
+            }
+          ],
+          "unchecked": 0,
+          "definition": "在目标日之前60个交易日，排除最近5个交易日，至少3次涨停且曾2连板；前一交易日涨≥3%，今日涨≥3%且量比≥1.2。属于历史强势代理，题材归属和老龙身份仍需复核。"
+        },
+        {
+          "key": "nextDay",
+          "name": "次日验证",
+          "status": "pending",
+          "summary": "缺少前一交易日事前冻结名单，不能事后补选赢家"
+        }
+      ],
+      "snapshot": {
+        "memberCodes": [
+          "000026",
+          "000050",
+          "000059",
+          "000065",
+          "000070",
+          "000425",
+          "000519",
+          "000547",
+          "000561",
+          "000595",
+          "000625",
+          "000733",
+          "000738",
+          "000768",
+          "000777",
+          "000801",
+          "000818",
+          "000901",
+          "000955",
+          "000977",
+          "002013",
+          "002023",
+          "002025",
+          "002036",
+          "002046",
+          "002049",
+          "002065",
+          "002077",
+          "002097",
+          "002111",
+          "002151",
+          "002167",
+          "002179",
+          "002190",
+          "002214",
+          "002224",
+          "002246",
+          "002253",
+          "002254",
+          "002265",
+          "002268",
+          "002276",
+          "002297",
+          "002300",
+          "002303",
+          "002309",
+          "002328",
+          "002331",
+          "002338",
+          "002339",
+          "002342",
+          "002350",
+          "002361",
+          "002366",
+          "002368",
+          "002402",
+          "002405",
+          "002406",
+          "002413",
+          "002414",
+          "002423",
+          "002428",
+          "002434",
+          "002436",
+          "002439",
+          "002446",
+          "002451",
+          "002465",
+          "002497",
+          "002519",
+          "002520",
+          "002544",
+          "002560",
+          "002564",
+          "002583",
+          "002590",
+          "002611",
+          "002625",
+          "002651",
+          "002669",
+          "002724",
+          "002747",
+          "002765",
+          "002771",
+          "002783",
+          "002829",
+          "002837",
+          "002871",
+          "002917",
+          "300008",
+          "300024",
+          "300034",
+          "300045",
+          "300046",
+          "300053",
+          "300065",
+          "300084",
+          "300092",
+          "300095",
+          "300099",
+          "300101",
+          "300114",
+          "300159",
+          "300177",
+          "300185",
+          "300201",
+          "300213",
+          "300215",
+          "300229",
+          "300252",
+          "300263",
+          "300265",
+          "300278",
+          "300281",
+          "300302",
+          "300311",
+          "300324",
+          "300337",
+          "300342",
+          "300345",
+          "300351",
+          "300353",
+          "300354",
+          "300395",
+          "300397",
+          "300402",
+          "300411",
+          "300414",
+          "300427",
+          "300447",
+          "300456",
+          "300474",
+          "300480",
+          "300489",
+          "300490",
+          "300516",
+          "300527",
+          "300542",
+          "300560",
+          "300563",
+          "300581",
+          "300593",
+          "300629",
+          "300659",
+          "300667",
+          "300696",
+          "300699",
+          "300711",
+          "300719",
+          "300722",
+          "300726",
+          "600031",
+          "600038",
+          "600072",
+          "600100",
+          "600118",
+          "600148",
+          "600150",
+          "600151",
+          "600172",
+          "600178",
+          "600184",
+          "600262",
+          "600271",
+          "600316",
+          "600330",
+          "600343",
+          "600353",
+          "600372",
+          "600378",
+          "600391",
+          "600399",
+          "600416",
+          "600435",
+          "600456",
+          "600480",
+          "600482",
+          "600495",
+          "600501",
+          "600523",
+          "600562",
+          "600590",
+          "600592",
+          "600602",
+          "600685",
+          "600698",
+          "600760",
+          "600764",
+          "600765",
+          "600850",
+          "600855",
+          "600862",
+          "600877",
+          "600879",
+          "600893",
+          "600967",
+          "600990",
+          "601118",
+          "601208",
+          "601611",
+          "601989",
+          "603019",
+          "603131",
+          "603516",
+          "603678",
+          "603712",
+          "603766"
+        ],
+        "firstBoards": [
+          {
+            "code": "600850",
+            "name": "电科数字",
+            "close": 15.42,
+            "streak": 1,
+            "firstTime": "09:54:37",
+            "breaks": 0,
+            "source": "东方财富涨停池"
+          },
+          {
+            "code": "002268",
+            "name": "电科网安",
+            "close": 26.02,
+            "streak": 1,
+            "firstTime": "10:08:09",
+            "breaks": 0,
+            "source": "东方财富涨停池"
+          },
+          {
+            "code": "002368",
+            "name": "太极股份",
+            "close": 13.02,
+            "streak": 1,
+            "firstTime": "10:22:03",
+            "breaks": 0,
+            "source": "东方财富涨停池"
+          },
+          {
+            "code": "002583",
+            "name": "海能达",
+            "close": 9.32,
+            "streak": 1,
+            "firstTime": "10:01:39",
+            "breaks": 0,
+            "source": "东方财富涨停池"
+          },
+          {
+            "code": "002724",
+            "name": "海洋王",
+            "close": 10.54,
+            "streak": 1,
+            "firstTime": "13:24:06",
+            "breaks": 0,
+            "source": "东方财富涨停池"
+          }
+        ],
+        "leaders": [
+          {
+            "code": "600877",
+            "name": "电科芯片",
+            "close": 13.7,
+            "streak": 3,
+            "firstTime": "09:25:01",
+            "breaks": 1,
+            "source": "东方财富涨停池"
+          }
+        ],
+        "capacity": [
+          {
+            "code": "002268",
+            "name": "电科网安",
+            "cap": 22003450879.660004,
+            "pct": 0.10021141649048637,
+            "volumeRatio": 0.8179042366884373,
+            "participating": false
+          },
+          {
+            "code": "002436",
+            "name": "兴森科技",
+            "cap": 51330141602.600006,
+            "pct": -0.0088611749261569,
+            "volumeRatio": 0.867898125910008,
+            "participating": false
+          },
+          {
+            "code": "002428",
+            "name": "云南锗业",
+            "cap": 46671955199.99999,
+            "pct": -0.00027979854504767143,
+            "volumeRatio": 0.7682670989917196,
+            "participating": false
+          }
+        ],
+        "oldLeaders": [
+          {
+            "code": "002724",
+            "name": "海洋王",
+            "pastBoards": 13,
+            "maxChain": 6,
+            "dates": [
+              "2026-10-27",
+              "2026-11-23",
+              "2026-11-24",
+              "2026-12-02",
+              "2026-12-09"
+            ],
+            "previousPct": 0.026795284030010746,
+            "pct": 0.10020876826722325,
+            "advanced": false,
+            "currentActive": false
+          },
+          {
+            "code": "002268",
+            "name": "电科网安",
+            "pastBoards": 6,
+            "maxChain": 5,
+            "dates": [
+              "2026-12-03",
+              "2026-12-04",
+              "2026-12-07",
+              "2026-12-08",
+              "2026-12-09"
+            ],
+            "previousPct": 0.015021459227467782,
+            "pct": 0.10021141649048637,
+            "advanced": false,
+            "currentActive": false
+          }
+        ],
+        "complete": {
+          "firstBoards": false,
+          "capacity": false
+        }
+      },
+      "passedCount": 0,
+      "reviewCount": 0,
+      "definition": "各阈值为v0.3初版研究规则，未证明预测收益；五步规则共振仍不等于买入许可。"
+    },
+    {
+      "id": "gn_jght",
+      "name": "军工航天",
+      "date": "2026-12-17",
+      "membershipDate": "2026-12-17",
+      "retrospective": false,
+      "memberCount": 172,
+      "coverage": 0.7441860465116279,
+      "pct": 0.00585029427670364,
+      "state": "条件不符",
+      "steps": [
+        {
+          "key": "news",
+          "name": "消息级别",
+          "status": "fail",
+          "summary": "采集范围内未识别题材催化",
+          "items": [
+            {
+              "id": "em-202612173957842657",
+              "title": "塞尔维亚军工厂爆炸现场明火已扑灭",
+              "publishedAt": "2026-12-17T05:42:28.000Z",
+              "source": "东方财富公开快讯",
+              "url": "https://finance.eastmoney.com/a/202612173957842657.html",
+              "publicText": true,
+              "stockCodes": [],
+              "subjects": [],
+              "classification": {
+                "tier": "一般资讯",
+                "rank": 0,
+                "catalyst": false,
+                "reason": "未识别明确实施动作"
+              },
+              "matchedKeywords": [
+                "军工"
+              ]
+            },
+            {
+              "id": "em-202612173957803831",
+              "title": "抢占航空航天轻量化赛道 华菱线缆全面进军特种FPC",
+              "publishedAt": "2026-12-17T03:40:00.000Z",
+              "source": "东方财富公开快讯",
+              "url": "https://finance.eastmoney.com/a/202612173957803831.html",
+              "publicText": true,
+              "stockCodes": [
+                "001208"
+              ],
+              "subjects": [],
+              "classification": {
+                "tier": "一般资讯",
+                "rank": 0,
+                "catalyst": false,
+                "reason": "未识别明确实施动作"
+              },
+              "matchedKeywords": [
+                "航空航天"
+              ]
+            },
+            {
+              "id": "em-202612173957790257",
+              "title": "中国移动03星成功入轨，手机宽带直连卫星加速验证，卫星ETF永赢盘中涨超2%！",
+              "publishedAt": "2026-12-17T02:53:39.000Z",
+              "source": "东方财富公开快讯",
+              "url": "https://finance.eastmoney.com/a/202612173957790257.html",
+              "publicText": true,
+              "stockCodes": [],
+              "subjects": [],
+              "classification": {
+                "tier": "一般资讯",
+                "rank": 0,
+                "catalyst": false,
+                "reason": "未识别明确实施动作"
+              },
+              "matchedKeywords": [
+                "卫星"
+              ]
+            },
+            {
+              "id": "em-202612173957254774",
+              "title": "星座组网加速 陆海协同发射 我国商业航天迎来规模化应用关键期",
+              "publishedAt": "2026-12-16T23:06:07.000Z",
+              "source": "东方财富公开快讯",
+              "url": "https://finance.eastmoney.com/a/202612173957254774.html",
+              "publicText": true,
+              "stockCodes": [
+                "600941"
+              ],
+              "subjects": [],
+              "classification": {
+                "tier": "一般资讯",
+                "rank": 0,
+                "catalyst": false,
+                "reason": "未识别明确实施动作"
+              },
+              "matchedKeywords": [
+                "商业航天"
+              ]
+            },
+            {
+              "id": "em-202612163956857917",
+              "title": "电科蓝天：宇航电源产品已长期、广泛应用于卫星、航天器等领域",
+              "publishedAt": "2026-12-16T07:51:00.000Z",
+              "source": "东方财富公开快讯",
+              "url": "https://finance.eastmoney.com/a/202612163956857917.html",
+              "publicText": true,
+              "stockCodes": [
+                "688818"
+              ],
+              "subjects": [],
+              "classification": {
+                "tier": "一般资讯",
+                "rank": 0,
+                "catalyst": false,
+                "reason": "未识别明确实施动作"
+              },
+              "matchedKeywords": [
+                "卫星"
+              ]
+            }
+          ],
+          "coverage": "complete",
+          "definition": "机器按媒体标题/原文关键词分级；不把媒体A/B/C等级当政策级别，不推断消息首次公开或公司实际受益。"
+        },
+        {
+          "key": "tide",
+          "name": "首板潮",
+          "status": "unknown",
+          "summary": "首板或成分覆盖不足",
+          "firstBoards": [
+            {
+              "code": "600850",
+              "name": "电科数字",
+              "close": 15.42,
+              "streak": 1,
+              "firstTime": "09:54:37",
+              "breaks": 0,
+              "source": "东方财富涨停池"
+            },
+            {
+              "code": "002268",
+              "name": "电科网安",
+              "close": 26.02,
+              "streak": 1,
+              "firstTime": "10:08:09",
+              "breaks": 0,
+              "source": "东方财富涨停池"
+            },
+            {
+              "code": "002368",
+              "name": "太极股份",
+              "close": 13.02,
+              "streak": 1,
+              "firstTime": "10:22:03",
+              "breaks": 0,
+              "source": "东方财富涨停池"
+            },
+            {
+              "code": "002583",
+              "name": "海能达",
+              "close": 9.32,
+              "streak": 1,
+              "firstTime": "10:01:39",
+              "breaks": 0,
+              "source": "东方财富涨停池"
+            },
+            {
+              "code": "002724",
+              "name": "海洋王",
+              "close": 10.54,
+              "streak": 1,
+              "firstTime": "13:24:06",
+              "breaks": 0,
+              "source": "东方财富涨停池"
+            }
+          ],
+          "earlyCount": 4,
+          "limitCount": 6,
+          "coverage": 0.7441860465116279,
+          "missingLimits": 0,
+          "upBreadth": 0.5,
+          "breakoutBreadth": 0.0390625,
+          "volumeRatio": 0.8390927970451105,
+          "volumeCoverage": 1,
+          "index": null,
+          "proxyPassed": false,
+          "definition": "早盘窗口含集合竞价首次封板09:25至10:30；只统计收盘仍涨停且非连续涨停的首板。广度/量比是成分代理，不能替代官方板块指数创新高；不包含盘中炸板后未回封股票。"
+        },
+        {
+          "key": "capacity",
+          "name": "容量中军",
+          "status": "unknown",
+          "summary": "缺目标日市值或成分覆盖，不能确认中军",
+          "stocks": [
+            {
+              "code": "002268",
+              "name": "电科网安",
+              "cap": 22003450879.660004,
+              "pct": 0.10021141649048637,
+              "volumeRatio": 0.8179042366884373,
+              "participating": false
+            },
+            {
+              "code": "002436",
+              "name": "兴森科技",
+              "cap": 51330141602.600006,
+              "pct": -0.0088611749261569,
+              "volumeRatio": 0.867898125910008,
+              "participating": false
+            },
+            {
+              "code": "002428",
+              "name": "云南锗业",
+              "cap": 46671955199.99999,
+              "pct": -0.00027979854504767143,
+              "volumeRatio": 0.7682670989917196,
+              "participating": false
+            }
+          ],
+          "coverage": 0.7441860465116279,
+          "definition": "总市值≥100亿元，按目标日成交额挑前3只；至少1只涨幅≥2%且成交量/此前5日均量≥1.2。大市值只提供容量候选身份。"
+        },
+        {
+          "key": "oldLeader",
+          "name": "老龙异动",
+          "status": "unknown",
+          "summary": "历史强势候选尚未完整复核",
+          "stocks": [
+            {
+              "code": "002724",
+              "name": "海洋王",
+              "pastBoards": 13,
+              "maxChain": 6,
+              "dates": [
+                "2026-10-27",
+                "2026-11-23",
+                "2026-11-24",
+                "2026-12-02",
+                "2026-12-09"
+              ],
+              "previousPct": 0.026795284030010746,
+              "pct": 0.10020876826722325,
+              "advanced": false,
+              "currentActive": false
+            },
+            {
+              "code": "002268",
+              "name": "电科网安",
+              "pastBoards": 6,
+              "maxChain": 5,
+              "dates": [
+                "2026-12-03",
+                "2026-12-04",
+                "2026-12-07",
+                "2026-12-08",
+                "2026-12-09"
+              ],
+              "previousPct": 0.015021459227467782,
+              "pct": 0.10021141649048637,
+              "advanced": false,
+              "currentActive": false
+            }
+          ],
+          "unchecked": 0,
+          "definition": "在目标日之前60个交易日，排除最近5个交易日，至少3次涨停且曾2连板；前一交易日涨≥3%，今日涨≥3%且量比≥1.2。属于历史强势代理，题材归属和老龙身份仍需复核。"
+        },
+        {
+          "key": "nextDay",
+          "name": "次日验证",
+          "status": "pending",
+          "summary": "缺少前一交易日事前冻结名单，不能事后补选赢家"
+        }
+      ],
+      "snapshot": {
+        "memberCodes": [
+          "000026",
+          "000050",
+          "000059",
+          "000065",
+          "000070",
+          "000099",
+          "000425",
+          "000519",
+          "000547",
+          "000561",
+          "000595",
+          "000625",
+          "000733",
+          "000738",
+          "000748",
+          "000768",
+          "000777",
+          "000801",
+          "000901",
+          "000977",
+          "002013",
+          "002023",
+          "002025",
+          "002036",
+          "002046",
+          "002049",
+          "002065",
+          "002077",
+          "002097",
+          "002111",
+          "002151",
+          "002167",
+          "002179",
+          "002190",
+          "002214",
+          "002224",
+          "002246",
+          "002253",
+          "002254",
+          "002265",
+          "002268",
+          "002276",
+          "002297",
+          "002300",
+          "002303",
+          "002309",
+          "002338",
+          "002339",
+          "002342",
+          "002350",
+          "002361",
+          "002368",
+          "002405",
+          "002406",
+          "002413",
+          "002414",
+          "002423",
+          "002428",
+          "002434",
+          "002436",
+          "002439",
+          "002446",
+          "002451",
+          "002465",
+          "002519",
+          "002520",
+          "002544",
+          "002560",
+          "002564",
+          "002576",
+          "002583",
+          "002590",
+          "002651",
+          "002669",
+          "002724",
+          "300008",
+          "300024",
+          "300034",
+          "300045",
+          "300046",
+          "300053",
+          "300065",
+          "300084",
+          "300092",
+          "300095",
+          "300099",
+          "300101",
+          "300114",
+          "300159",
+          "300177",
+          "300185",
+          "300201",
+          "300213",
+          "300229",
+          "300252",
+          "300265",
+          "300278",
+          "300281",
+          "300302",
+          "300311",
+          "300324",
+          "300337",
+          "300342",
+          "300351",
+          "300353",
+          "300354",
+          "300395",
+          "300397",
+          "300402",
+          "300411",
+          "300414",
+          "300427",
+          "300447",
+          "300456",
+          "300474",
+          "300480",
+          "300516",
+          "300527",
+          "300542",
+          "600031",
+          "600038",
+          "600072",
+          "600100",
+          "600118",
+          "600148",
+          "600150",
+          "600151",
+          "600178",
+          "600184",
+          "600262",
+          "600271",
+          "600316",
+          "600330",
+          "600343",
+          "600353",
+          "600372",
+          "600391",
+          "600399",
+          "600416",
+          "600435",
+          "600456",
+          "600480",
+          "600482",
+          "600495",
+          "600501",
+          "600523",
+          "600562",
+          "600590",
+          "600592",
+          "600602",
+          "600685",
+          "600698",
+          "600760",
+          "600764",
+          "600765",
+          "600850",
+          "600855",
+          "600862",
+          "600877",
+          "600879",
+          "600893",
+          "600967",
+          "600990",
+          "601118",
+          "601208",
+          "601611",
+          "601727",
+          "601989",
+          "603019",
+          "603678",
+          "603766",
+          "603885"
+        ],
+        "firstBoards": [
+          {
+            "code": "600850",
+            "name": "电科数字",
+            "close": 15.42,
+            "streak": 1,
+            "firstTime": "09:54:37",
+            "breaks": 0,
+            "source": "东方财富涨停池"
+          },
+          {
+            "code": "002268",
+            "name": "电科网安",
+            "close": 26.02,
+            "streak": 1,
+            "firstTime": "10:08:09",
+            "breaks": 0,
+            "source": "东方财富涨停池"
+          },
+          {
+            "code": "002368",
+            "name": "太极股份",
+            "close": 13.02,
+            "streak": 1,
+            "firstTime": "10:22:03",
+            "breaks": 0,
+            "source": "东方财富涨停池"
+          },
+          {
+            "code": "002583",
+            "name": "海能达",
+            "close": 9.32,
+            "streak": 1,
+            "firstTime": "10:01:39",
+            "breaks": 0,
+            "source": "东方财富涨停池"
+          },
+          {
+            "code": "002724",
+            "name": "海洋王",
+            "close": 10.54,
+            "streak": 1,
+            "firstTime": "13:24:06",
+            "breaks": 0,
+            "source": "东方财富涨停池"
+          }
+        ],
+        "leaders": [
+          {
+            "code": "600877",
+            "name": "电科芯片",
+            "close": 13.7,
+            "streak": 3,
+            "firstTime": "09:25:01",
+            "breaks": 1,
+            "source": "东方财富涨停池"
+          }
+        ],
+        "capacity": [
+          {
+            "code": "002268",
+            "name": "电科网安",
+            "cap": 22003450879.660004,
+            "pct": 0.10021141649048637,
+            "volumeRatio": 0.8179042366884373,
+            "participating": false
+          },
+          {
+            "code": "002436",
+            "name": "兴森科技",
+            "cap": 51330141602.600006,
+            "pct": -0.0088611749261569,
+            "volumeRatio": 0.867898125910008,
+            "participating": false
+          },
+          {
+            "code": "002428",
+            "name": "云南锗业",
+            "cap": 46671955199.99999,
+            "pct": -0.00027979854504767143,
+            "volumeRatio": 0.7682670989917196,
+            "participating": false
+          }
+        ],
+        "oldLeaders": [
+          {
+            "code": "002724",
+            "name": "海洋王",
+            "pastBoards": 13,
+            "maxChain": 6,
+            "dates": [
+              "2026-10-27",
+              "2026-11-23",
+              "2026-11-24",
+              "2026-12-02",
+              "2026-12-09"
+            ],
+            "previousPct": 0.026795284030010746,
+            "pct": 0.10020876826722325,
+            "advanced": false,
+            "currentActive": false
+          },
+          {
+            "code": "002268",
+            "name": "电科网安",
+            "pastBoards": 6,
+            "maxChain": 5,
+            "dates": [
+              "2026-12-03",
+              "2026-12-04",
+              "2026-12-07",
+              "2026-12-08",
+              "2026-12-09"
+            ],
+            "previousPct": 0.015021459227467782,
+            "pct": 0.10021141649048637,
+            "advanced": false,
+            "currentActive": false
+          }
+        ],
+        "complete": {
+          "firstBoards": false,
+          "capacity": false
+        }
+      },
+      "passedCount": 0,
+      "reviewCount": 0,
+      "definition": "各阈值为v0.3初版研究规则，未证明预测收益；五步规则共振仍不等于买入许可。"
+    }
+  ],
+  "validations": [],
+  "settings": {
+    "maxThemes": 20,
+    "minimumMemberCoverage": 0.95,
+    "minimumFirstBoards": 3,
+    "openingWindowEnd": "10:30:00",
+    "minimumUpBreadth": 0.6,
+    "minimumBreakoutBreadth": 0.2,
+    "minimumVolumeRatio": 1.2,
+    "capacityMinCap": 10000000000,
+    "capacityMinimumRise": 0.02,
+    "capacityTopCount": 3,
+    "oldLeaderLookback": 60,
+    "oldLeaderMinimumBoards": 3,
+    "oldLeaderMinimumRise": 0.03,
+    "oldLeaderTopCount": 2,
+    "nextLeaderOpenPremium": 0.02,
+    "nextFirstBoardRetention": 0.5,
+    "nextCapacityFloor": -0.02,
+    "maxRawChecks": 180
+  },
+  "errors": [
+    {
+      "name": "上海本地",
+      "error": "概念成分覆盖不完整：123/118"
+    }
+  ],
+  "note": "收盘生成五步证据；盘中密集爆发只使用首次封板记录，无法还原全部炸板。榜单最多取目标日成分均涨幅前20个概念并保留昨日题材；当前成分与关键词关联不证明公司受益。"
+}
