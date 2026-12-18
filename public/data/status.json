@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-17",
-  "status": "partial",
-  "startedAt": "2026-12-17T14:30:28.138Z",
-  "phase": "部分数据未完成，不能解读为全市场筛选结果",
-  "done": 4422,
-  "total": 4422,
-  "generatedAt": "2026-12-17T14:57:05.623Z",
-  "candidateCount": 3
+  "date": "2026-12-18",
+  "status": "complete",
+  "startedAt": "2026-12-18T14:10:51.853Z",
+  "phase": "收盘价格扫描完成，完整策略条件仍待核验",
+  "done": 4423,
+  "total": 4423,
+  "generatedAt": "2026-12-18T14:34:47.261Z",
+  "candidateCount": 7
 }
