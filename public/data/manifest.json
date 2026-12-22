@@ -1,11 +1,12 @@
 {
-  "updatedAt": "2026-12-21T17:00:17.676Z",
+  "updatedAt": "2026-12-22T15:36:32.028Z",
   "dates": [
     {
       "date": "2026-12-22",
-      "status": "awaiting_close",
-      "candidateCount": 0,
-      "generatedAt": "2026-12-21T17:00:17.486Z"
+      "status": "partial",
+      "candidateCount": 20,
+      "generatedAt": "2026-12-22T15:36:31.910Z",
+      "coverage": 0.7768482930137915
     },
     {
       "date": "2026-12-18",

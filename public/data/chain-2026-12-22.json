@@ -1,0 +1,6876 @@
+{
+  "schema": 1,
+  "version": "v0.2-chain-observation",
+  "date": "2026-12-22",
+  "previousDate": "2026-12-21",
+  "generatedAt": "2026-12-22T15:34:45.512Z",
+  "frozenAt": "2026-12-22T15:34:45.512Z",
+  "retrospective": false,
+  "status": "partial",
+  "coverage": 0.7763961112367171,
+  "metrics": {
+    "scope": "主板与创业板；排除ST、退市与上市不足60交易日",
+    "coverage": 0.7763961112367171,
+    "complete": false,
+    "limitCount": 30,
+    "downCount": 23,
+    "highestBoard": 4,
+    "brokenCount": 26,
+    "breakRate": null,
+    "previousLimitCount": 74,
+    "feedback": null,
+    "promotionRate": null
+  },
+  "sentiment": {
+    "state": "证据不足",
+    "reason": "市场覆盖或昨日涨停反馈不完整",
+    "allowTargetBoards": [],
+    "definition": "初版规则标签，供次日研究；不是市场事实或胜率预测。"
+  },
+  "candidates": [
+    {
+      "code": "000736",
+      "name": "中交发展",
+      "segment": "主板",
+      "date": "2026-12-22",
+      "boardCount": 2,
+      "targetBoard": 3,
+      "route": "二板 → 三板观察",
+      "grade": "D",
+      "score": 55,
+      "parts": [
+        {
+          "label": "市场适配",
+          "points": 0,
+          "max": 20
+        },
+        {
+          "label": "题材联动",
+          "points": 0,
+          "max": 25
+        },
+        {
+          "label": "早盘封板",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "封板稳定",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "量能适中",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "成交容量",
+          "points": 10,
+          "max": 10
+        }
+      ],
+      "close": 4.38,
+      "low": 4.37,
+      "amount": 151117952,
+      "turnoverRate": 4.6203999519348145,
+      "volumeRatio": 3.6738179975989578,
+      "firstTime": "09:30:00",
+      "breaks": 0,
+      "isOnePrice": false,
+      "isT": false,
+      "highBoardRisk": false,
+      "themes": [],
+      "themeEvidence": {
+        "complete": false,
+        "name": null,
+        "limitCount": null,
+        "membershipDate": null
+      },
+      "hard": [
+        "市场环境：行情覆盖",
+        "市场环境：跌停下限未触线"
+      ],
+      "missing": [
+        "市场环境：涨跌停与前日反馈完整",
+        "市场环境：晋级数据完整",
+        "市场环境：昨日涨停平均反馈",
+        "市场环境：收盘涨停数量",
+        "市场环境：收盘跌停数量",
+        "题材联动：目标日题材成分与涨停核验",
+        "题材联动：同题材收盘涨停"
+      ],
+      "plan": {
+        "status": "盘中条件待验证",
+        "patterns": [
+          "三板分歧回封"
+        ],
+        "referenceLow": 4.37,
+        "nextLimitReference": 4.82,
+        "note": "参考低点不是自动止损；次日除权需重算涨停价。买入价、失效价、股数和可成交性需在盘中信号时确定。"
+      },
+      "executionStatus": "未产生盘中信号，未成交",
+      "sequential": {
+        "version": "v0.2-relay-sequential",
+        "stages": [
+          {
+            "key": "route",
+            "name": "目标板数",
+            "status": "pass",
+            "checks": [
+              {
+                "label": "连续收盘涨停板数",
+                "status": "pass",
+                "detail": "昨日 2 板 → 目标 3 板"
+              },
+              {
+                "label": "普通主板",
+                "status": "pass",
+                "detail": "初期仅做普通沪深主板"
+              }
+            ]
+          },
+          {
+            "key": "market",
+            "name": "市场环境",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "行情覆盖",
+                "status": "fail",
+                "detail": "至少 98%，实际 77.64%"
+              },
+              {
+                "label": "涨跌停与前日反馈完整",
+                "status": "unknown",
+                "detail": "缺数据，不能推断完整环境"
+              },
+              {
+                "label": "晋级数据完整",
+                "status": "unknown",
+                "detail": "未知"
+              },
+              {
+                "label": "昨日涨停平均反馈",
+                "status": "unknown",
+                "detail": "不低于 0.00%，实际 未知"
+              },
+              {
+                "label": "收盘涨停数量",
+                "status": "unknown",
+                "detail": "至少 15 只；已核验 30 只（下限）"
+              },
+              {
+                "label": "收盘跌停数量",
+                "status": "unknown",
+                "detail": "少于 15 只；已核验 23 只（下限）"
+              },
+              {
+                "label": "跌停下限未触线",
+                "status": "fail",
+                "detail": "已核验跌停 ≥15 时直接暂停"
+              }
+            ]
+          },
+          {
+            "key": "theme",
+            "name": "题材联动",
+            "status": "unknown",
+            "checks": [
+              {
+                "label": "目标日题材成分与涨停核验",
+                "status": "unknown",
+                "detail": "缺少完整的产业题材证据"
+              },
+              {
+                "label": "同题材收盘涨停",
+                "status": "unknown",
+                "detail": "至少 3 只，实际 未知"
+              }
+            ]
+          },
+          {
+            "key": "stock",
+            "name": "封板与成交",
+            "status": "pass",
+            "checks": [
+              {
+                "label": "目标日成交额",
+                "status": "pass",
+                "detail": "至少 1.00 亿元，实际 1.51亿元"
+              },
+              {
+                "label": "首次封板时间",
+                "status": "pass",
+                "detail": "不晚于 10:30:00，实际 09:30:00"
+              },
+              {
+                "label": "盘中开板次数",
+                "status": "pass",
+                "detail": "不超过 3 次，实际 0"
+              },
+              {
+                "label": "排除一字板",
+                "status": "pass",
+                "detail": "昨日非一字板"
+              }
+            ]
+          },
+          {
+            "key": "intraday",
+            "name": "盘中回封确认",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "业务、催化与实时题材",
+                "status": "pending",
+                "detail": "核实公司业务与催化依据；记录另外至少2只题材股高于昨收；核心连板未明显走弱"
+              },
+              {
+                "label": "真实回封过程",
+                "status": "pending",
+                "detail": "记录触板 → 板下成交 → 回到实际涨停价且出现新封单的时间；日线不提供触发信号"
+              }
+            ]
+          },
+          {
+            "key": "plan",
+            "name": "仓位与退出计划",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "事前计划",
+                "status": "pending",
+                "detail": "每只金额上限 3000 元、每日最多新买 1 只；100股整数单位；填写失效位、次日与时间退出条件"
+              }
+            ]
+          }
+        ],
+        "eodPassed": false,
+        "status": "excluded",
+        "firstBlock": "市场环境",
+        "summary": "规则排除"
+      }
+    },
+    {
+      "code": "603178",
+      "name": "圣龙股份",
+      "segment": "主板",
+      "date": "2026-12-22",
+      "boardCount": 1,
+      "targetBoard": 2,
+      "route": "首板 → 二板观察",
+      "grade": "D",
+      "score": 55,
+      "parts": [
+        {
+          "label": "市场适配",
+          "points": 0,
+          "max": 20
+        },
+        {
+          "label": "题材联动",
+          "points": 0,
+          "max": 25
+        },
+        {
+          "label": "早盘封板",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "封板稳定",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "量能适中",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "成交容量",
+          "points": 10,
+          "max": 10
+        }
+      ],
+      "close": 16.62,
+      "low": 15.24,
+      "amount": 141571699,
+      "turnoverRate": 3.636201858520508,
+      "volumeRatio": 0.8322619121382985,
+      "firstTime": "09:32:26",
+      "breaks": 0,
+      "isOnePrice": false,
+      "isT": false,
+      "highBoardRisk": false,
+      "themes": [],
+      "themeEvidence": {
+        "complete": false,
+        "name": null,
+        "limitCount": null,
+        "membershipDate": null
+      },
+      "hard": [
+        "市场环境：行情覆盖",
+        "市场环境：跌停下限未触线"
+      ],
+      "missing": [
+        "市场环境：涨跌停与前日反馈完整",
+        "市场环境：晋级数据完整",
+        "市场环境：昨日涨停平均反馈",
+        "市场环境：收盘涨停数量",
+        "市场环境：收盘跌停数量",
+        "题材联动：目标日题材成分与涨停核验",
+        "题材联动：同题材收盘涨停"
+      ],
+      "plan": {
+        "status": "盘中条件待验证",
+        "patterns": [
+          "二板分歧回封"
+        ],
+        "referenceLow": 15.24,
+        "nextLimitReference": 18.28,
+        "note": "参考低点不是自动止损；次日除权需重算涨停价。买入价、失效价、股数和可成交性需在盘中信号时确定。"
+      },
+      "executionStatus": "未产生盘中信号，未成交",
+      "sequential": {
+        "version": "v0.2-relay-sequential",
+        "stages": [
+          {
+            "key": "route",
+            "name": "目标板数",
+            "status": "pass",
+            "checks": [
+              {
+                "label": "连续收盘涨停板数",
+                "status": "pass",
+                "detail": "昨日 1 板 → 目标 2 板"
+              },
+              {
+                "label": "普通主板",
+                "status": "pass",
+                "detail": "初期仅做普通沪深主板"
+              }
+            ]
+          },
+          {
+            "key": "market",
+            "name": "市场环境",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "行情覆盖",
+                "status": "fail",
+                "detail": "至少 98%，实际 77.64%"
+              },
+              {
+                "label": "涨跌停与前日反馈完整",
+                "status": "unknown",
+                "detail": "缺数据，不能推断完整环境"
+              },
+              {
+                "label": "晋级数据完整",
+                "status": "unknown",
+                "detail": "未知"
+              },
+              {
+                "label": "昨日涨停平均反馈",
+                "status": "unknown",
+                "detail": "不低于 0.00%，实际 未知"
+              },
+              {
+                "label": "收盘涨停数量",
+                "status": "unknown",
+                "detail": "至少 15 只；已核验 30 只（下限）"
+              },
+              {
+                "label": "收盘跌停数量",
+                "status": "unknown",
+                "detail": "少于 15 只；已核验 23 只（下限）"
+              },
+              {
+                "label": "跌停下限未触线",
+                "status": "fail",
+                "detail": "已核验跌停 ≥15 时直接暂停"
+              }
+            ]
+          },
+          {
+            "key": "theme",
+            "name": "题材联动",
+            "status": "unknown",
+            "checks": [
+              {
+                "label": "目标日题材成分与涨停核验",
+                "status": "unknown",
+                "detail": "缺少完整的产业题材证据"
+              },
+              {
+                "label": "同题材收盘涨停",
+                "status": "unknown",
+                "detail": "至少 3 只，实际 未知"
+              }
+            ]
+          },
+          {
+            "key": "stock",
+            "name": "封板与成交",
+            "status": "pass",
+            "checks": [
+              {
+                "label": "目标日成交额",
+                "status": "pass",
+                "detail": "至少 1.00 亿元，实际 1.42亿元"
+              },
+              {
+                "label": "首次封板时间",
+                "status": "pass",
+                "detail": "不晚于 10:30:00，实际 09:32:26"
+              },
+              {
+                "label": "盘中开板次数",
+                "status": "pass",
+                "detail": "不超过 3 次，实际 0"
+              },
+              {
+                "label": "排除一字板",
+                "status": "pass",
+                "detail": "昨日非一字板"
+              }
+            ]
+          },
+          {
+            "key": "intraday",
+            "name": "盘中回封确认",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "业务、催化与实时题材",
+                "status": "pending",
+                "detail": "核实公司业务与催化依据；记录另外至少2只题材股高于昨收；核心连板未明显走弱"
+              },
+              {
+                "label": "真实回封过程",
+                "status": "pending",
+                "detail": "记录触板 → 板下成交 → 回到实际涨停价且出现新封单的时间；日线不提供触发信号"
+              }
+            ]
+          },
+          {
+            "key": "plan",
+            "name": "仓位与退出计划",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "事前计划",
+                "status": "pending",
+                "detail": "每只金额上限 3000 元、每日最多新买 1 只；100股整数单位；填写失效位、次日与时间退出条件"
+              }
+            ]
+          }
+        ],
+        "eodPassed": false,
+        "status": "excluded",
+        "firstBlock": "市场环境",
+        "summary": "规则排除"
+      }
+    },
+    {
+      "code": "603719",
+      "name": "良品铺子",
+      "segment": "主板",
+      "date": "2026-12-22",
+      "boardCount": 1,
+      "targetBoard": 2,
+      "route": "首板 → 二板观察",
+      "grade": "D",
+      "score": 55,
+      "parts": [
+        {
+          "label": "市场适配",
+          "points": 0,
+          "max": 20
+        },
+        {
+          "label": "题材联动",
+          "points": 0,
+          "max": 25
+        },
+        {
+          "label": "早盘封板",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "封板稳定",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "量能适中",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "成交容量",
+          "points": 10,
+          "max": 10
+        }
+      ],
+      "close": 10.13,
+      "low": 9.21,
+      "amount": 114118438,
+      "turnoverRate": 2.912407875061035,
+      "volumeRatio": 2.3077673537001053,
+      "firstTime": "10:02:57",
+      "breaks": 0,
+      "isOnePrice": false,
+      "isT": false,
+      "highBoardRisk": false,
+      "themes": [],
+      "themeEvidence": {
+        "complete": false,
+        "name": null,
+        "limitCount": null,
+        "membershipDate": null
+      },
+      "hard": [
+        "市场环境：行情覆盖",
+        "市场环境：跌停下限未触线"
+      ],
+      "missing": [
+        "市场环境：涨跌停与前日反馈完整",
+        "市场环境：晋级数据完整",
+        "市场环境：昨日涨停平均反馈",
+        "市场环境：收盘涨停数量",
+        "市场环境：收盘跌停数量",
+        "题材联动：目标日题材成分与涨停核验",
+        "题材联动：同题材收盘涨停"
+      ],
+      "plan": {
+        "status": "盘中条件待验证",
+        "patterns": [
+          "二板分歧回封"
+        ],
+        "referenceLow": 9.21,
+        "nextLimitReference": 11.14,
+        "note": "参考低点不是自动止损；次日除权需重算涨停价。买入价、失效价、股数和可成交性需在盘中信号时确定。"
+      },
+      "executionStatus": "未产生盘中信号，未成交",
+      "sequential": {
+        "version": "v0.2-relay-sequential",
+        "stages": [
+          {
+            "key": "route",
+            "name": "目标板数",
+            "status": "pass",
+            "checks": [
+              {
+                "label": "连续收盘涨停板数",
+                "status": "pass",
+                "detail": "昨日 1 板 → 目标 2 板"
+              },
+              {
+                "label": "普通主板",
+                "status": "pass",
+                "detail": "初期仅做普通沪深主板"
+              }
+            ]
+          },
+          {
+            "key": "market",
+            "name": "市场环境",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "行情覆盖",
+                "status": "fail",
+                "detail": "至少 98%，实际 77.64%"
+              },
+              {
+                "label": "涨跌停与前日反馈完整",
+                "status": "unknown",
+                "detail": "缺数据，不能推断完整环境"
+              },
+              {
+                "label": "晋级数据完整",
+                "status": "unknown",
+                "detail": "未知"
+              },
+              {
+                "label": "昨日涨停平均反馈",
+                "status": "unknown",
+                "detail": "不低于 0.00%，实际 未知"
+              },
+              {
+                "label": "收盘涨停数量",
+                "status": "unknown",
+                "detail": "至少 15 只；已核验 30 只（下限）"
+              },
+              {
+                "label": "收盘跌停数量",
+                "status": "unknown",
+                "detail": "少于 15 只；已核验 23 只（下限）"
+              },
+              {
+                "label": "跌停下限未触线",
+                "status": "fail",
+                "detail": "已核验跌停 ≥15 时直接暂停"
+              }
+            ]
+          },
+          {
+            "key": "theme",
+            "name": "题材联动",
+            "status": "unknown",
+            "checks": [
+              {
+                "label": "目标日题材成分与涨停核验",
+                "status": "unknown",
+                "detail": "缺少完整的产业题材证据"
+              },
+              {
+                "label": "同题材收盘涨停",
+                "status": "unknown",
+                "detail": "至少 3 只，实际 未知"
+              }
+            ]
+          },
+          {
+            "key": "stock",
+            "name": "封板与成交",
+            "status": "pass",
+            "checks": [
+              {
+                "label": "目标日成交额",
+                "status": "pass",
+                "detail": "至少 1.00 亿元，实际 1.14亿元"
+              },
+              {
+                "label": "首次封板时间",
+                "status": "pass",
+                "detail": "不晚于 10:30:00，实际 10:02:57"
+              },
+              {
+                "label": "盘中开板次数",
+                "status": "pass",
+                "detail": "不超过 3 次，实际 0"
+              },
+              {
+                "label": "排除一字板",
+                "status": "pass",
+                "detail": "昨日非一字板"
+              }
+            ]
+          },
+          {
+            "key": "intraday",
+            "name": "盘中回封确认",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "业务、催化与实时题材",
+                "status": "pending",
+                "detail": "核实公司业务与催化依据；记录另外至少2只题材股高于昨收；核心连板未明显走弱"
+              },
+              {
+                "label": "真实回封过程",
+                "status": "pending",
+                "detail": "记录触板 → 板下成交 → 回到实际涨停价且出现新封单的时间；日线不提供触发信号"
+              }
+            ]
+          },
+          {
+            "key": "plan",
+            "name": "仓位与退出计划",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "事前计划",
+                "status": "pending",
+                "detail": "每只金额上限 3000 元、每日最多新买 1 只；100股整数单位；填写失效位、次日与时间退出条件"
+              }
+            ]
+          }
+        ],
+        "eodPassed": false,
+        "status": "excluded",
+        "firstBlock": "市场环境",
+        "summary": "规则排除"
+      }
+    },
+    {
+      "code": "000796",
+      "name": "凯撒旅业",
+      "segment": "主板",
+      "date": "2026-12-22",
+      "boardCount": 3,
+      "targetBoard": 4,
+      "route": "3板 → 4板观察",
+      "grade": "D",
+      "score": 48,
+      "parts": [
+        {
+          "label": "市场适配",
+          "points": 0,
+          "max": 20
+        },
+        {
+          "label": "题材联动",
+          "points": 0,
+          "max": 25
+        },
+        {
+          "label": "早盘封板",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "封板稳定",
+          "points": 8,
+          "max": 15
+        },
+        {
+          "label": "量能适中",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "成交容量",
+          "points": 10,
+          "max": 10
+        }
+      ],
+      "close": 4.09,
+      "low": 3.92,
+      "amount": 488654480,
+      "turnoverRate": 9.022632598876953,
+      "volumeRatio": 3.6061747164355364,
+      "firstTime": "09:30:12",
+      "breaks": 1,
+      "isOnePrice": false,
+      "isT": false,
+      "highBoardRisk": false,
+      "themes": [],
+      "themeEvidence": {
+        "complete": false,
+        "name": null,
+        "limitCount": null,
+        "membershipDate": null
+      },
+      "hard": [
+        "市场环境：行情覆盖",
+        "市场环境：跌停下限未触线"
+      ],
+      "missing": [
+        "市场环境：涨跌停与前日反馈完整",
+        "市场环境：晋级数据完整",
+        "市场环境：昨日涨停平均反馈",
+        "市场环境：收盘涨停数量",
+        "市场环境：收盘跌停数量",
+        "题材联动：目标日题材成分与涨停核验",
+        "题材联动：同题材收盘涨停"
+      ],
+      "plan": {
+        "status": "盘中条件待验证",
+        "patterns": [
+          "高板分歧回封"
+        ],
+        "referenceLow": 3.92,
+        "nextLimitReference": 4.5,
+        "note": "参考低点不是自动止损；次日除权需重算涨停价。买入价、失效价、股数和可成交性需在盘中信号时确定。"
+      },
+      "executionStatus": "未产生盘中信号，未成交",
+      "sequential": {
+        "version": "v0.2-relay-sequential",
+        "stages": [
+          {
+            "key": "route",
+            "name": "目标板数",
+            "status": "pass",
+            "checks": [
+              {
+                "label": "连续收盘涨停板数",
+                "status": "pass",
+                "detail": "昨日 3 板 → 目标 4 板"
+              },
+              {
+                "label": "普通主板",
+                "status": "pass",
+                "detail": "初期仅做普通沪深主板"
+              }
+            ]
+          },
+          {
+            "key": "market",
+            "name": "市场环境",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "行情覆盖",
+                "status": "fail",
+                "detail": "至少 98%，实际 77.64%"
+              },
+              {
+                "label": "涨跌停与前日反馈完整",
+                "status": "unknown",
+                "detail": "缺数据，不能推断完整环境"
+              },
+              {
+                "label": "晋级数据完整",
+                "status": "unknown",
+                "detail": "未知"
+              },
+              {
+                "label": "昨日涨停平均反馈",
+                "status": "unknown",
+                "detail": "不低于 0.00%，实际 未知"
+              },
+              {
+                "label": "收盘涨停数量",
+                "status": "unknown",
+                "detail": "至少 15 只；已核验 30 只（下限）"
+              },
+              {
+                "label": "收盘跌停数量",
+                "status": "unknown",
+                "detail": "少于 15 只；已核验 23 只（下限）"
+              },
+              {
+                "label": "跌停下限未触线",
+                "status": "fail",
+                "detail": "已核验跌停 ≥15 时直接暂停"
+              }
+            ]
+          },
+          {
+            "key": "theme",
+            "name": "题材联动",
+            "status": "unknown",
+            "checks": [
+              {
+                "label": "目标日题材成分与涨停核验",
+                "status": "unknown",
+                "detail": "缺少完整的产业题材证据"
+              },
+              {
+                "label": "同题材收盘涨停",
+                "status": "unknown",
+                "detail": "至少 3 只，实际 未知"
+              }
+            ]
+          },
+          {
+            "key": "stock",
+            "name": "封板与成交",
+            "status": "pass",
+            "checks": [
+              {
+                "label": "目标日成交额",
+                "status": "pass",
+                "detail": "至少 1.00 亿元，实际 4.89亿元"
+              },
+              {
+                "label": "首次封板时间",
+                "status": "pass",
+                "detail": "不晚于 10:30:00，实际 09:30:12"
+              },
+              {
+                "label": "盘中开板次数",
+                "status": "pass",
+                "detail": "不超过 3 次，实际 1"
+              },
+              {
+                "label": "排除一字板",
+                "status": "pass",
+                "detail": "昨日非一字板"
+              },
+              {
+                "label": "高板连续缩量后首次放量开板",
+                "status": "pass",
+                "detail": "未触发此排除项"
+              }
+            ]
+          },
+          {
+            "key": "intraday",
+            "name": "盘中回封确认",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "业务、催化与实时题材",
+                "status": "pending",
+                "detail": "核实公司业务与催化依据；记录另外至少2只题材股高于昨收；核心连板未明显走弱"
+              },
+              {
+                "label": "真实回封过程",
+                "status": "pending",
+                "detail": "记录触板 → 板下成交 → 回到实际涨停价且出现新封单的时间；日线不提供触发信号"
+              }
+            ]
+          },
+          {
+            "key": "plan",
+            "name": "仓位与退出计划",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "事前计划",
+                "status": "pending",
+                "detail": "每只金额上限 3000 元、每日最多新买 1 只；100股整数单位；填写失效位、次日与时间退出条件"
+              }
+            ]
+          }
+        ],
+        "eodPassed": false,
+        "status": "excluded",
+        "firstBlock": "市场环境",
+        "summary": "规则排除"
+      }
+    },
+    {
+      "code": "002366",
+      "name": "融发核电",
+      "segment": "主板",
+      "date": "2026-12-22",
+      "boardCount": 1,
+      "targetBoard": 2,
+      "route": "首板 → 二板观察",
+      "grade": "D",
+      "score": 48,
+      "parts": [
+        {
+          "label": "市场适配",
+          "points": 0,
+          "max": 20
+        },
+        {
+          "label": "题材联动",
+          "points": 0,
+          "max": 25
+        },
+        {
+          "label": "早盘封板",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "封板稳定",
+          "points": 8,
+          "max": 15
+        },
+        {
+          "label": "量能适中",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "成交容量",
+          "points": 10,
+          "max": 10
+        }
+      ],
+      "close": 5.47,
+      "low": 4.85,
+      "amount": 573054592,
+      "turnoverRate": 5.759307384490967,
+      "volumeRatio": 2.908684362063184,
+      "firstTime": "10:27:03",
+      "breaks": 1,
+      "isOnePrice": false,
+      "isT": false,
+      "highBoardRisk": false,
+      "themes": [],
+      "themeEvidence": {
+        "complete": false,
+        "name": null,
+        "limitCount": null,
+        "membershipDate": null
+      },
+      "hard": [
+        "市场环境：行情覆盖",
+        "市场环境：跌停下限未触线"
+      ],
+      "missing": [
+        "市场环境：涨跌停与前日反馈完整",
+        "市场环境：晋级数据完整",
+        "市场环境：昨日涨停平均反馈",
+        "市场环境：收盘涨停数量",
+        "市场环境：收盘跌停数量",
+        "题材联动：目标日题材成分与涨停核验",
+        "题材联动：同题材收盘涨停"
+      ],
+      "plan": {
+        "status": "盘中条件待验证",
+        "patterns": [
+          "二板分歧回封"
+        ],
+        "referenceLow": 4.85,
+        "nextLimitReference": 6.02,
+        "note": "参考低点不是自动止损；次日除权需重算涨停价。买入价、失效价、股数和可成交性需在盘中信号时确定。"
+      },
+      "executionStatus": "未产生盘中信号，未成交",
+      "sequential": {
+        "version": "v0.2-relay-sequential",
+        "stages": [
+          {
+            "key": "route",
+            "name": "目标板数",
+            "status": "pass",
+            "checks": [
+              {
+                "label": "连续收盘涨停板数",
+                "status": "pass",
+                "detail": "昨日 1 板 → 目标 2 板"
+              },
+              {
+                "label": "普通主板",
+                "status": "pass",
+                "detail": "初期仅做普通沪深主板"
+              }
+            ]
+          },
+          {
+            "key": "market",
+            "name": "市场环境",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "行情覆盖",
+                "status": "fail",
+                "detail": "至少 98%，实际 77.64%"
+              },
+              {
+                "label": "涨跌停与前日反馈完整",
+                "status": "unknown",
+                "detail": "缺数据，不能推断完整环境"
+              },
+              {
+                "label": "晋级数据完整",
+                "status": "unknown",
+                "detail": "未知"
+              },
+              {
+                "label": "昨日涨停平均反馈",
+                "status": "unknown",
+                "detail": "不低于 0.00%，实际 未知"
+              },
+              {
+                "label": "收盘涨停数量",
+                "status": "unknown",
+                "detail": "至少 15 只；已核验 30 只（下限）"
+              },
+              {
+                "label": "收盘跌停数量",
+                "status": "unknown",
+                "detail": "少于 15 只；已核验 23 只（下限）"
+              },
+              {
+                "label": "跌停下限未触线",
+                "status": "fail",
+                "detail": "已核验跌停 ≥15 时直接暂停"
+              }
+            ]
+          },
+          {
+            "key": "theme",
+            "name": "题材联动",
+            "status": "unknown",
+            "checks": [
+              {
+                "label": "目标日题材成分与涨停核验",
+                "status": "unknown",
+                "detail": "缺少完整的产业题材证据"
+              },
+              {
+                "label": "同题材收盘涨停",
+                "status": "unknown",
+                "detail": "至少 3 只，实际 未知"
+              }
+            ]
+          },
+          {
+            "key": "stock",
+            "name": "封板与成交",
+            "status": "pass",
+            "checks": [
+              {
+                "label": "目标日成交额",
+                "status": "pass",
+                "detail": "至少 1.00 亿元，实际 5.73亿元"
+              },
+              {
+                "label": "首次封板时间",
+                "status": "pass",
+                "detail": "不晚于 10:30:00，实际 10:27:03"
+              },
+              {
+                "label": "盘中开板次数",
+                "status": "pass",
+                "detail": "不超过 3 次，实际 1"
+              },
+              {
+                "label": "排除一字板",
+                "status": "pass",
+                "detail": "昨日非一字板"
+              }
+            ]
+          },
+          {
+            "key": "intraday",
+            "name": "盘中回封确认",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "业务、催化与实时题材",
+                "status": "pending",
+                "detail": "核实公司业务与催化依据；记录另外至少2只题材股高于昨收；核心连板未明显走弱"
+              },
+              {
+                "label": "真实回封过程",
+                "status": "pending",
+                "detail": "记录触板 → 板下成交 → 回到实际涨停价且出现新封单的时间；日线不提供触发信号"
+              }
+            ]
+          },
+          {
+            "key": "plan",
+            "name": "仓位与退出计划",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "事前计划",
+                "status": "pending",
+                "detail": "每只金额上限 3000 元、每日最多新买 1 只；100股整数单位；填写失效位、次日与时间退出条件"
+              }
+            ]
+          }
+        ],
+        "eodPassed": false,
+        "status": "excluded",
+        "firstBlock": "市场环境",
+        "summary": "规则排除"
+      }
+    },
+    {
+      "code": "002918",
+      "name": "蒙娜丽莎",
+      "segment": "主板",
+      "date": "2026-12-22",
+      "boardCount": 1,
+      "targetBoard": 2,
+      "route": "首板 → 二板观察",
+      "grade": "D",
+      "score": 48,
+      "parts": [
+        {
+          "label": "市场适配",
+          "points": 0,
+          "max": 20
+        },
+        {
+          "label": "题材联动",
+          "points": 0,
+          "max": 25
+        },
+        {
+          "label": "早盘封板",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "封板稳定",
+          "points": 8,
+          "max": 15
+        },
+        {
+          "label": "量能适中",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "成交容量",
+          "points": 10,
+          "max": 10
+        }
+      ],
+      "close": 9.12,
+      "low": 8.23,
+      "amount": 144203634,
+      "turnoverRate": 7.488851547241211,
+      "volumeRatio": 3.8599434459382427,
+      "firstTime": "10:14:48",
+      "breaks": 1,
+      "isOnePrice": false,
+      "isT": false,
+      "highBoardRisk": false,
+      "themes": [],
+      "themeEvidence": {
+        "complete": false,
+        "name": null,
+        "limitCount": null,
+        "membershipDate": null
+      },
+      "hard": [
+        "市场环境：行情覆盖",
+        "市场环境：跌停下限未触线"
+      ],
+      "missing": [
+        "市场环境：涨跌停与前日反馈完整",
+        "市场环境：晋级数据完整",
+        "市场环境：昨日涨停平均反馈",
+        "市场环境：收盘涨停数量",
+        "市场环境：收盘跌停数量",
+        "题材联动：目标日题材成分与涨停核验",
+        "题材联动：同题材收盘涨停"
+      ],
+      "plan": {
+        "status": "盘中条件待验证",
+        "patterns": [
+          "二板分歧回封"
+        ],
+        "referenceLow": 8.23,
+        "nextLimitReference": 10.03,
+        "note": "参考低点不是自动止损；次日除权需重算涨停价。买入价、失效价、股数和可成交性需在盘中信号时确定。"
+      },
+      "executionStatus": "未产生盘中信号，未成交",
+      "sequential": {
+        "version": "v0.2-relay-sequential",
+        "stages": [
+          {
+            "key": "route",
+            "name": "目标板数",
+            "status": "pass",
+            "checks": [
+              {
+                "label": "连续收盘涨停板数",
+                "status": "pass",
+                "detail": "昨日 1 板 → 目标 2 板"
+              },
+              {
+                "label": "普通主板",
+                "status": "pass",
+                "detail": "初期仅做普通沪深主板"
+              }
+            ]
+          },
+          {
+            "key": "market",
+            "name": "市场环境",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "行情覆盖",
+                "status": "fail",
+                "detail": "至少 98%，实际 77.64%"
+              },
+              {
+                "label": "涨跌停与前日反馈完整",
+                "status": "unknown",
+                "detail": "缺数据，不能推断完整环境"
+              },
+              {
+                "label": "晋级数据完整",
+                "status": "unknown",
+                "detail": "未知"
+              },
+              {
+                "label": "昨日涨停平均反馈",
+                "status": "unknown",
+                "detail": "不低于 0.00%，实际 未知"
+              },
+              {
+                "label": "收盘涨停数量",
+                "status": "unknown",
+                "detail": "至少 15 只；已核验 30 只（下限）"
+              },
+              {
+                "label": "收盘跌停数量",
+                "status": "unknown",
+                "detail": "少于 15 只；已核验 23 只（下限）"
+              },
+              {
+                "label": "跌停下限未触线",
+                "status": "fail",
+                "detail": "已核验跌停 ≥15 时直接暂停"
+              }
+            ]
+          },
+          {
+            "key": "theme",
+            "name": "题材联动",
+            "status": "unknown",
+            "checks": [
+              {
+                "label": "目标日题材成分与涨停核验",
+                "status": "unknown",
+                "detail": "缺少完整的产业题材证据"
+              },
+              {
+                "label": "同题材收盘涨停",
+                "status": "unknown",
+                "detail": "至少 3 只，实际 未知"
+              }
+            ]
+          },
+          {
+            "key": "stock",
+            "name": "封板与成交",
+            "status": "pass",
+            "checks": [
+              {
+                "label": "目标日成交额",
+                "status": "pass",
+                "detail": "至少 1.00 亿元，实际 1.44亿元"
+              },
+              {
+                "label": "首次封板时间",
+                "status": "pass",
+                "detail": "不晚于 10:30:00，实际 10:14:48"
+              },
+              {
+                "label": "盘中开板次数",
+                "status": "pass",
+                "detail": "不超过 3 次，实际 1"
+              },
+              {
+                "label": "排除一字板",
+                "status": "pass",
+                "detail": "昨日非一字板"
+              }
+            ]
+          },
+          {
+            "key": "intraday",
+            "name": "盘中回封确认",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "业务、催化与实时题材",
+                "status": "pending",
+                "detail": "核实公司业务与催化依据；记录另外至少2只题材股高于昨收；核心连板未明显走弱"
+              },
+              {
+                "label": "真实回封过程",
+                "status": "pending",
+                "detail": "记录触板 → 板下成交 → 回到实际涨停价且出现新封单的时间；日线不提供触发信号"
+              }
+            ]
+          },
+          {
+            "key": "plan",
+            "name": "仓位与退出计划",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "事前计划",
+                "status": "pending",
+                "detail": "每只金额上限 3000 元、每日最多新买 1 只；100股整数单位；填写失效位、次日与时间退出条件"
+              }
+            ]
+          }
+        ],
+        "eodPassed": false,
+        "status": "excluded",
+        "firstBlock": "市场环境",
+        "summary": "规则排除"
+      }
+    },
+    {
+      "code": "603712",
+      "name": "七一二",
+      "segment": "主板",
+      "date": "2026-12-22",
+      "boardCount": 2,
+      "targetBoard": 3,
+      "route": "二板 → 三板观察",
+      "grade": "D",
+      "score": 48,
+      "parts": [
+        {
+          "label": "市场适配",
+          "points": 0,
+          "max": 20
+        },
+        {
+          "label": "题材联动",
+          "points": 0,
+          "max": 25
+        },
+        {
+          "label": "早盘封板",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "封板稳定",
+          "points": 8,
+          "max": 15
+        },
+        {
+          "label": "量能适中",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "成交容量",
+          "points": 10,
+          "max": 10
+        }
+      ],
+      "close": 13.82,
+      "low": 12.84,
+      "amount": 1034447136,
+      "turnoverRate": 9.881789207458496,
+      "volumeRatio": 3.5524215404502772,
+      "firstTime": "09:37:27",
+      "breaks": 2,
+      "isOnePrice": false,
+      "isT": false,
+      "highBoardRisk": false,
+      "themes": [],
+      "themeEvidence": {
+        "complete": false,
+        "name": null,
+        "limitCount": null,
+        "membershipDate": null
+      },
+      "hard": [
+        "市场环境：行情覆盖",
+        "市场环境：跌停下限未触线"
+      ],
+      "missing": [
+        "市场环境：涨跌停与前日反馈完整",
+        "市场环境：晋级数据完整",
+        "市场环境：昨日涨停平均反馈",
+        "市场环境：收盘涨停数量",
+        "市场环境：收盘跌停数量",
+        "题材联动：目标日题材成分与涨停核验",
+        "题材联动：同题材收盘涨停"
+      ],
+      "plan": {
+        "status": "盘中条件待验证",
+        "patterns": [
+          "三板分歧回封"
+        ],
+        "referenceLow": 12.84,
+        "nextLimitReference": 15.2,
+        "note": "参考低点不是自动止损；次日除权需重算涨停价。买入价、失效价、股数和可成交性需在盘中信号时确定。"
+      },
+      "executionStatus": "未产生盘中信号，未成交",
+      "sequential": {
+        "version": "v0.2-relay-sequential",
+        "stages": [
+          {
+            "key": "route",
+            "name": "目标板数",
+            "status": "pass",
+            "checks": [
+              {
+                "label": "连续收盘涨停板数",
+                "status": "pass",
+                "detail": "昨日 2 板 → 目标 3 板"
+              },
+              {
+                "label": "普通主板",
+                "status": "pass",
+                "detail": "初期仅做普通沪深主板"
+              }
+            ]
+          },
+          {
+            "key": "market",
+            "name": "市场环境",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "行情覆盖",
+                "status": "fail",
+                "detail": "至少 98%，实际 77.64%"
+              },
+              {
+                "label": "涨跌停与前日反馈完整",
+                "status": "unknown",
+                "detail": "缺数据，不能推断完整环境"
+              },
+              {
+                "label": "晋级数据完整",
+                "status": "unknown",
+                "detail": "未知"
+              },
+              {
+                "label": "昨日涨停平均反馈",
+                "status": "unknown",
+                "detail": "不低于 0.00%，实际 未知"
+              },
+              {
+                "label": "收盘涨停数量",
+                "status": "unknown",
+                "detail": "至少 15 只；已核验 30 只（下限）"
+              },
+              {
+                "label": "收盘跌停数量",
+                "status": "unknown",
+                "detail": "少于 15 只；已核验 23 只（下限）"
+              },
+              {
+                "label": "跌停下限未触线",
+                "status": "fail",
+                "detail": "已核验跌停 ≥15 时直接暂停"
+              }
+            ]
+          },
+          {
+            "key": "theme",
+            "name": "题材联动",
+            "status": "unknown",
+            "checks": [
+              {
+                "label": "目标日题材成分与涨停核验",
+                "status": "unknown",
+                "detail": "缺少完整的产业题材证据"
+              },
+              {
+                "label": "同题材收盘涨停",
+                "status": "unknown",
+                "detail": "至少 3 只，实际 未知"
+              }
+            ]
+          },
+          {
+            "key": "stock",
+            "name": "封板与成交",
+            "status": "pass",
+            "checks": [
+              {
+                "label": "目标日成交额",
+                "status": "pass",
+                "detail": "至少 1.00 亿元，实际 10.34亿元"
+              },
+              {
+                "label": "首次封板时间",
+                "status": "pass",
+                "detail": "不晚于 10:30:00，实际 09:37:27"
+              },
+              {
+                "label": "盘中开板次数",
+                "status": "pass",
+                "detail": "不超过 3 次，实际 2"
+              },
+              {
+                "label": "排除一字板",
+                "status": "pass",
+                "detail": "昨日非一字板"
+              }
+            ]
+          },
+          {
+            "key": "intraday",
+            "name": "盘中回封确认",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "业务、催化与实时题材",
+                "status": "pending",
+                "detail": "核实公司业务与催化依据；记录另外至少2只题材股高于昨收；核心连板未明显走弱"
+              },
+              {
+                "label": "真实回封过程",
+                "status": "pending",
+                "detail": "记录触板 → 板下成交 → 回到实际涨停价且出现新封单的时间；日线不提供触发信号"
+              }
+            ]
+          },
+          {
+            "key": "plan",
+            "name": "仓位与退出计划",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "事前计划",
+                "status": "pending",
+                "detail": "每只金额上限 3000 元、每日最多新买 1 只；100股整数单位；填写失效位、次日与时间退出条件"
+              }
+            ]
+          }
+        ],
+        "eodPassed": false,
+        "status": "excluded",
+        "firstBlock": "市场环境",
+        "summary": "规则排除"
+      }
+    },
+    {
+      "code": "603777",
+      "name": "来伊份",
+      "segment": "主板",
+      "date": "2026-12-22",
+      "boardCount": 2,
+      "targetBoard": 3,
+      "route": "二板 → 三板观察",
+      "grade": "D",
+      "score": 48,
+      "parts": [
+        {
+          "label": "市场适配",
+          "points": 0,
+          "max": 20
+        },
+        {
+          "label": "题材联动",
+          "points": 0,
+          "max": 25
+        },
+        {
+          "label": "早盘封板",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "封板稳定",
+          "points": 8,
+          "max": 15
+        },
+        {
+          "label": "量能适中",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "成交容量",
+          "points": 10,
+          "max": 10
+        }
+      ],
+      "close": 14.51,
+      "low": 13.3,
+      "amount": 372243792,
+      "turnoverRate": 7.8857645988464355,
+      "volumeRatio": 3.1784095839560336,
+      "firstTime": "10:03:13",
+      "breaks": 1,
+      "isOnePrice": false,
+      "isT": false,
+      "highBoardRisk": false,
+      "themes": [
+        {
+          "id": "gn_bjgn",
+          "name": "白酒概念"
+        }
+      ],
+      "themeEvidence": {
+        "complete": false,
+        "name": null,
+        "limitCount": null,
+        "membershipDate": null
+      },
+      "hard": [
+        "市场环境：行情覆盖",
+        "市场环境：跌停下限未触线"
+      ],
+      "missing": [
+        "市场环境：涨跌停与前日反馈完整",
+        "市场环境：晋级数据完整",
+        "市场环境：昨日涨停平均反馈",
+        "市场环境：收盘涨停数量",
+        "市场环境：收盘跌停数量",
+        "题材联动：目标日题材成分与涨停核验",
+        "题材联动：同题材收盘涨停"
+      ],
+      "plan": {
+        "status": "盘中条件待验证",
+        "patterns": [
+          "三板分歧回封"
+        ],
+        "referenceLow": 13.3,
+        "nextLimitReference": 15.96,
+        "note": "参考低点不是自动止损；次日除权需重算涨停价。买入价、失效价、股数和可成交性需在盘中信号时确定。"
+      },
+      "executionStatus": "未产生盘中信号，未成交",
+      "sequential": {
+        "version": "v0.2-relay-sequential",
+        "stages": [
+          {
+            "key": "route",
+            "name": "目标板数",
+            "status": "pass",
+            "checks": [
+              {
+                "label": "连续收盘涨停板数",
+                "status": "pass",
+                "detail": "昨日 2 板 → 目标 3 板"
+              },
+              {
+                "label": "普通主板",
+                "status": "pass",
+                "detail": "初期仅做普通沪深主板"
+              }
+            ]
+          },
+          {
+            "key": "market",
+            "name": "市场环境",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "行情覆盖",
+                "status": "fail",
+                "detail": "至少 98%，实际 77.64%"
+              },
+              {
+                "label": "涨跌停与前日反馈完整",
+                "status": "unknown",
+                "detail": "缺数据，不能推断完整环境"
+              },
+              {
+                "label": "晋级数据完整",
+                "status": "unknown",
+                "detail": "未知"
+              },
+              {
+                "label": "昨日涨停平均反馈",
+                "status": "unknown",
+                "detail": "不低于 0.00%，实际 未知"
+              },
+              {
+                "label": "收盘涨停数量",
+                "status": "unknown",
+                "detail": "至少 15 只；已核验 30 只（下限）"
+              },
+              {
+                "label": "收盘跌停数量",
+                "status": "unknown",
+                "detail": "少于 15 只；已核验 23 只（下限）"
+              },
+              {
+                "label": "跌停下限未触线",
+                "status": "fail",
+                "detail": "已核验跌停 ≥15 时直接暂停"
+              }
+            ]
+          },
+          {
+            "key": "theme",
+            "name": "题材联动",
+            "status": "unknown",
+            "checks": [
+              {
+                "label": "目标日题材成分与涨停核验",
+                "status": "unknown",
+                "detail": "缺少完整的产业题材证据"
+              },
+              {
+                "label": "同题材收盘涨停",
+                "status": "unknown",
+                "detail": "至少 3 只，实际 未知"
+              }
+            ]
+          },
+          {
+            "key": "stock",
+            "name": "封板与成交",
+            "status": "pass",
+            "checks": [
+              {
+                "label": "目标日成交额",
+                "status": "pass",
+                "detail": "至少 1.00 亿元，实际 3.72亿元"
+              },
+              {
+                "label": "首次封板时间",
+                "status": "pass",
+                "detail": "不晚于 10:30:00，实际 10:03:13"
+              },
+              {
+                "label": "盘中开板次数",
+                "status": "pass",
+                "detail": "不超过 3 次，实际 1"
+              },
+              {
+                "label": "排除一字板",
+                "status": "pass",
+                "detail": "昨日非一字板"
+              }
+            ]
+          },
+          {
+            "key": "intraday",
+            "name": "盘中回封确认",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "业务、催化与实时题材",
+                "status": "pending",
+                "detail": "核实公司业务与催化依据；记录另外至少2只题材股高于昨收；核心连板未明显走弱"
+              },
+              {
+                "label": "真实回封过程",
+                "status": "pending",
+                "detail": "记录触板 → 板下成交 → 回到实际涨停价且出现新封单的时间；日线不提供触发信号"
+              }
+            ]
+          },
+          {
+            "key": "plan",
+            "name": "仓位与退出计划",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "事前计划",
+                "status": "pending",
+                "detail": "每只金额上限 3000 元、每日最多新买 1 只；100股整数单位；填写失效位、次日与时间退出条件"
+              }
+            ]
+          }
+        ],
+        "eodPassed": false,
+        "status": "excluded",
+        "firstBlock": "市场环境",
+        "summary": "规则排除"
+      }
+    },
+    {
+      "code": "000908",
+      "name": "石药景峰",
+      "segment": "主板",
+      "date": "2026-12-22",
+      "boardCount": 1,
+      "targetBoard": 2,
+      "route": "首板 → 二板观察",
+      "grade": "D",
+      "score": 45,
+      "parts": [
+        {
+          "label": "市场适配",
+          "points": 0,
+          "max": 20
+        },
+        {
+          "label": "题材联动",
+          "points": 0,
+          "max": 25
+        },
+        {
+          "label": "早盘封板",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "封板稳定",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "量能适中",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "成交容量",
+          "points": 0,
+          "max": 10
+        }
+      ],
+      "close": 4.94,
+      "low": 4.6,
+      "amount": 65576768,
+      "turnoverRate": 1.5305289030075073,
+      "volumeRatio": 1.3933109943334219,
+      "firstTime": "09:31:27",
+      "breaks": 0,
+      "isOnePrice": false,
+      "isT": false,
+      "highBoardRisk": false,
+      "themes": [
+        {
+          "id": "gn_cxy",
+          "name": "创新药"
+        },
+        {
+          "id": "gn_fzy",
+          "name": "仿制药"
+        }
+      ],
+      "themeEvidence": {
+        "complete": true,
+        "name": "仿制药",
+        "limitCount": 1,
+        "membershipDate": "2026-12-22"
+      },
+      "hard": [
+        "市场环境：行情覆盖",
+        "市场环境：跌停下限未触线",
+        "题材联动：同题材收盘涨停",
+        "封板与成交：目标日成交额"
+      ],
+      "missing": [
+        "市场环境：涨跌停与前日反馈完整",
+        "市场环境：晋级数据完整",
+        "市场环境：昨日涨停平均反馈",
+        "市场环境：收盘涨停数量",
+        "市场环境：收盘跌停数量"
+      ],
+      "plan": {
+        "status": "盘中条件待验证",
+        "patterns": [
+          "二板分歧回封"
+        ],
+        "referenceLow": 4.6,
+        "nextLimitReference": 5.43,
+        "note": "参考低点不是自动止损；次日除权需重算涨停价。买入价、失效价、股数和可成交性需在盘中信号时确定。"
+      },
+      "executionStatus": "未产生盘中信号，未成交",
+      "sequential": {
+        "version": "v0.2-relay-sequential",
+        "stages": [
+          {
+            "key": "route",
+            "name": "目标板数",
+            "status": "pass",
+            "checks": [
+              {
+                "label": "连续收盘涨停板数",
+                "status": "pass",
+                "detail": "昨日 1 板 → 目标 2 板"
+              },
+              {
+                "label": "普通主板",
+                "status": "pass",
+                "detail": "初期仅做普通沪深主板"
+              }
+            ]
+          },
+          {
+            "key": "market",
+            "name": "市场环境",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "行情覆盖",
+                "status": "fail",
+                "detail": "至少 98%，实际 77.64%"
+              },
+              {
+                "label": "涨跌停与前日反馈完整",
+                "status": "unknown",
+                "detail": "缺数据，不能推断完整环境"
+              },
+              {
+                "label": "晋级数据完整",
+                "status": "unknown",
+                "detail": "未知"
+              },
+              {
+                "label": "昨日涨停平均反馈",
+                "status": "unknown",
+                "detail": "不低于 0.00%，实际 未知"
+              },
+              {
+                "label": "收盘涨停数量",
+                "status": "unknown",
+                "detail": "至少 15 只；已核验 30 只（下限）"
+              },
+              {
+                "label": "收盘跌停数量",
+                "status": "unknown",
+                "detail": "少于 15 只；已核验 23 只（下限）"
+              },
+              {
+                "label": "跌停下限未触线",
+                "status": "fail",
+                "detail": "已核验跌停 ≥15 时直接暂停"
+              }
+            ]
+          },
+          {
+            "key": "theme",
+            "name": "题材联动",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "目标日题材成分与涨停核验",
+                "status": "pass",
+                "detail": "仿制药"
+              },
+              {
+                "label": "同题材收盘涨停",
+                "status": "fail",
+                "detail": "至少 3 只，实际 1"
+              }
+            ]
+          },
+          {
+            "key": "stock",
+            "name": "封板与成交",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "目标日成交额",
+                "status": "fail",
+                "detail": "至少 1.00 亿元，实际 0.66亿元"
+              },
+              {
+                "label": "首次封板时间",
+                "status": "pass",
+                "detail": "不晚于 10:30:00，实际 09:31:27"
+              },
+              {
+                "label": "盘中开板次数",
+                "status": "pass",
+                "detail": "不超过 3 次，实际 0"
+              },
+              {
+                "label": "排除一字板",
+                "status": "pass",
+                "detail": "昨日非一字板"
+              }
+            ]
+          },
+          {
+            "key": "intraday",
+            "name": "盘中回封确认",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "业务、催化与实时题材",
+                "status": "pending",
+                "detail": "核实公司业务与催化依据；记录另外至少2只题材股高于昨收；核心连板未明显走弱"
+              },
+              {
+                "label": "真实回封过程",
+                "status": "pending",
+                "detail": "记录触板 → 板下成交 → 回到实际涨停价且出现新封单的时间；日线不提供触发信号"
+              }
+            ]
+          },
+          {
+            "key": "plan",
+            "name": "仓位与退出计划",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "事前计划",
+                "status": "pending",
+                "detail": "每只金额上限 3000 元、每日最多新买 1 只；100股整数单位；填写失效位、次日与时间退出条件"
+              }
+            ]
+          }
+        ],
+        "eodPassed": false,
+        "status": "excluded",
+        "firstBlock": "市场环境",
+        "summary": "规则排除"
+      }
+    },
+    {
+      "code": "002101",
+      "name": "广东鸿图",
+      "segment": "主板",
+      "date": "2026-12-22",
+      "boardCount": 1,
+      "targetBoard": 2,
+      "route": "首板 → 二板观察",
+      "grade": "D",
+      "score": 45,
+      "parts": [
+        {
+          "label": "市场适配",
+          "points": 0,
+          "max": 20
+        },
+        {
+          "label": "题材联动",
+          "points": 0,
+          "max": 25
+        },
+        {
+          "label": "早盘封板",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "封板稳定",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "量能适中",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "成交容量",
+          "points": 0,
+          "max": 10
+        }
+      ],
+      "close": 8.01,
+      "low": 7.25,
+      "amount": 59412461,
+      "turnoverRate": 1.1375805139541626,
+      "volumeRatio": 1.7671395977501498,
+      "firstTime": "09:41:18",
+      "breaks": 0,
+      "isOnePrice": false,
+      "isT": false,
+      "highBoardRisk": false,
+      "themes": [],
+      "themeEvidence": {
+        "complete": false,
+        "name": null,
+        "limitCount": null,
+        "membershipDate": null
+      },
+      "hard": [
+        "市场环境：行情覆盖",
+        "市场环境：跌停下限未触线",
+        "封板与成交：目标日成交额"
+      ],
+      "missing": [
+        "市场环境：涨跌停与前日反馈完整",
+        "市场环境：晋级数据完整",
+        "市场环境：昨日涨停平均反馈",
+        "市场环境：收盘涨停数量",
+        "市场环境：收盘跌停数量",
+        "题材联动：目标日题材成分与涨停核验",
+        "题材联动：同题材收盘涨停"
+      ],
+      "plan": {
+        "status": "盘中条件待验证",
+        "patterns": [
+          "二板分歧回封"
+        ],
+        "referenceLow": 7.25,
+        "nextLimitReference": 8.81,
+        "note": "参考低点不是自动止损；次日除权需重算涨停价。买入价、失效价、股数和可成交性需在盘中信号时确定。"
+      },
+      "executionStatus": "未产生盘中信号，未成交",
+      "sequential": {
+        "version": "v0.2-relay-sequential",
+        "stages": [
+          {
+            "key": "route",
+            "name": "目标板数",
+            "status": "pass",
+            "checks": [
+              {
+                "label": "连续收盘涨停板数",
+                "status": "pass",
+                "detail": "昨日 1 板 → 目标 2 板"
+              },
+              {
+                "label": "普通主板",
+                "status": "pass",
+                "detail": "初期仅做普通沪深主板"
+              }
+            ]
+          },
+          {
+            "key": "market",
+            "name": "市场环境",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "行情覆盖",
+                "status": "fail",
+                "detail": "至少 98%，实际 77.64%"
+              },
+              {
+                "label": "涨跌停与前日反馈完整",
+                "status": "unknown",
+                "detail": "缺数据，不能推断完整环境"
+              },
+              {
+                "label": "晋级数据完整",
+                "status": "unknown",
+                "detail": "未知"
+              },
+              {
+                "label": "昨日涨停平均反馈",
+                "status": "unknown",
+                "detail": "不低于 0.00%，实际 未知"
+              },
+              {
+                "label": "收盘涨停数量",
+                "status": "unknown",
+                "detail": "至少 15 只；已核验 30 只（下限）"
+              },
+              {
+                "label": "收盘跌停数量",
+                "status": "unknown",
+                "detail": "少于 15 只；已核验 23 只（下限）"
+              },
+              {
+                "label": "跌停下限未触线",
+                "status": "fail",
+                "detail": "已核验跌停 ≥15 时直接暂停"
+              }
+            ]
+          },
+          {
+            "key": "theme",
+            "name": "题材联动",
+            "status": "unknown",
+            "checks": [
+              {
+                "label": "目标日题材成分与涨停核验",
+                "status": "unknown",
+                "detail": "缺少完整的产业题材证据"
+              },
+              {
+                "label": "同题材收盘涨停",
+                "status": "unknown",
+                "detail": "至少 3 只，实际 未知"
+              }
+            ]
+          },
+          {
+            "key": "stock",
+            "name": "封板与成交",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "目标日成交额",
+                "status": "fail",
+                "detail": "至少 1.00 亿元，实际 0.59亿元"
+              },
+              {
+                "label": "首次封板时间",
+                "status": "pass",
+                "detail": "不晚于 10:30:00，实际 09:41:18"
+              },
+              {
+                "label": "盘中开板次数",
+                "status": "pass",
+                "detail": "不超过 3 次，实际 0"
+              },
+              {
+                "label": "排除一字板",
+                "status": "pass",
+                "detail": "昨日非一字板"
+              }
+            ]
+          },
+          {
+            "key": "intraday",
+            "name": "盘中回封确认",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "业务、催化与实时题材",
+                "status": "pending",
+                "detail": "核实公司业务与催化依据；记录另外至少2只题材股高于昨收；核心连板未明显走弱"
+              },
+              {
+                "label": "真实回封过程",
+                "status": "pending",
+                "detail": "记录触板 → 板下成交 → 回到实际涨停价且出现新封单的时间；日线不提供触发信号"
+              }
+            ]
+          },
+          {
+            "key": "plan",
+            "name": "仓位与退出计划",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "事前计划",
+                "status": "pending",
+                "detail": "每只金额上限 3000 元、每日最多新买 1 只；100股整数单位；填写失效位、次日与时间退出条件"
+              }
+            ]
+          }
+        ],
+        "eodPassed": false,
+        "status": "excluded",
+        "firstBlock": "市场环境",
+        "summary": "规则排除"
+      }
+    },
+    {
+      "code": "000525",
+      "name": "红太阳",
+      "segment": "主板",
+      "date": "2026-12-22",
+      "boardCount": 2,
+      "targetBoard": 3,
+      "route": "二板 → 三板观察",
+      "grade": "D",
+      "score": 40,
+      "parts": [
+        {
+          "label": "市场适配",
+          "points": 0,
+          "max": 20
+        },
+        {
+          "label": "题材联动",
+          "points": 0,
+          "max": 25
+        },
+        {
+          "label": "早盘封板",
+          "points": 0,
+          "max": 15
+        },
+        {
+          "label": "封板稳定",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "量能适中",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "成交容量",
+          "points": 10,
+          "max": 10
+        }
+      ],
+      "close": 6.06,
+      "low": 5.21,
+      "amount": 1387059632,
+      "turnoverRate": 22.25290870666504,
+      "volumeRatio": 1.5738974875420435,
+      "firstTime": "11:11:30",
+      "breaks": 0,
+      "isOnePrice": false,
+      "isT": false,
+      "highBoardRisk": false,
+      "themes": [
+        {
+          "id": "gn_cgl",
+          "name": "草甘膦"
+        },
+        {
+          "id": "gn_yhfz",
+          "name": "沿海发展"
+        },
+        {
+          "id": "gn_cxy",
+          "name": "创新药"
+        }
+      ],
+      "themeEvidence": {
+        "complete": true,
+        "name": "草甘膦",
+        "limitCount": 1,
+        "membershipDate": "2026-12-22"
+      },
+      "hard": [
+        "市场环境：行情覆盖",
+        "市场环境：跌停下限未触线",
+        "题材联动：同题材收盘涨停",
+        "封板与成交：首次封板时间"
+      ],
+      "missing": [
+        "市场环境：涨跌停与前日反馈完整",
+        "市场环境：晋级数据完整",
+        "市场环境：昨日涨停平均反馈",
+        "市场环境：收盘涨停数量",
+        "市场环境：收盘跌停数量"
+      ],
+      "plan": {
+        "status": "盘中条件待验证",
+        "patterns": [
+          "三板分歧回封"
+        ],
+        "referenceLow": 5.21,
+        "nextLimitReference": 6.67,
+        "note": "参考低点不是自动止损；次日除权需重算涨停价。买入价、失效价、股数和可成交性需在盘中信号时确定。"
+      },
+      "executionStatus": "未产生盘中信号，未成交",
+      "sequential": {
+        "version": "v0.2-relay-sequential",
+        "stages": [
+          {
+            "key": "route",
+            "name": "目标板数",
+            "status": "pass",
+            "checks": [
+              {
+                "label": "连续收盘涨停板数",
+                "status": "pass",
+                "detail": "昨日 2 板 → 目标 3 板"
+              },
+              {
+                "label": "普通主板",
+                "status": "pass",
+                "detail": "初期仅做普通沪深主板"
+              }
+            ]
+          },
+          {
+            "key": "market",
+            "name": "市场环境",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "行情覆盖",
+                "status": "fail",
+                "detail": "至少 98%，实际 77.64%"
+              },
+              {
+                "label": "涨跌停与前日反馈完整",
+                "status": "unknown",
+                "detail": "缺数据，不能推断完整环境"
+              },
+              {
+                "label": "晋级数据完整",
+                "status": "unknown",
+                "detail": "未知"
+              },
+              {
+                "label": "昨日涨停平均反馈",
+                "status": "unknown",
+                "detail": "不低于 0.00%，实际 未知"
+              },
+              {
+                "label": "收盘涨停数量",
+                "status": "unknown",
+                "detail": "至少 15 只；已核验 30 只（下限）"
+              },
+              {
+                "label": "收盘跌停数量",
+                "status": "unknown",
+                "detail": "少于 15 只；已核验 23 只（下限）"
+              },
+              {
+                "label": "跌停下限未触线",
+                "status": "fail",
+                "detail": "已核验跌停 ≥15 时直接暂停"
+              }
+            ]
+          },
+          {
+            "key": "theme",
+            "name": "题材联动",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "目标日题材成分与涨停核验",
+                "status": "pass",
+                "detail": "草甘膦"
+              },
+              {
+                "label": "同题材收盘涨停",
+                "status": "fail",
+                "detail": "至少 3 只，实际 1"
+              }
+            ]
+          },
+          {
+            "key": "stock",
+            "name": "封板与成交",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "目标日成交额",
+                "status": "pass",
+                "detail": "至少 1.00 亿元，实际 13.87亿元"
+              },
+              {
+                "label": "首次封板时间",
+                "status": "fail",
+                "detail": "不晚于 10:30:00，实际 11:11:30"
+              },
+              {
+                "label": "盘中开板次数",
+                "status": "pass",
+                "detail": "不超过 3 次，实际 0"
+              },
+              {
+                "label": "排除一字板",
+                "status": "pass",
+                "detail": "昨日非一字板"
+              }
+            ]
+          },
+          {
+            "key": "intraday",
+            "name": "盘中回封确认",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "业务、催化与实时题材",
+                "status": "pending",
+                "detail": "核实公司业务与催化依据；记录另外至少2只题材股高于昨收；核心连板未明显走弱"
+              },
+              {
+                "label": "真实回封过程",
+                "status": "pending",
+                "detail": "记录触板 → 板下成交 → 回到实际涨停价且出现新封单的时间；日线不提供触发信号"
+              }
+            ]
+          },
+          {
+            "key": "plan",
+            "name": "仓位与退出计划",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "事前计划",
+                "status": "pending",
+                "detail": "每只金额上限 3000 元、每日最多新买 1 只；100股整数单位；填写失效位、次日与时间退出条件"
+              }
+            ]
+          }
+        ],
+        "eodPassed": false,
+        "status": "excluded",
+        "firstBlock": "市场环境",
+        "summary": "规则排除"
+      }
+    },
+    {
+      "code": "002406",
+      "name": "远东传动",
+      "segment": "主板",
+      "date": "2026-12-22",
+      "boardCount": 1,
+      "targetBoard": 2,
+      "route": "首板 → 二板观察",
+      "grade": "D",
+      "score": 40,
+      "parts": [
+        {
+          "label": "市场适配",
+          "points": 0,
+          "max": 20
+        },
+        {
+          "label": "题材联动",
+          "points": 0,
+          "max": 25
+        },
+        {
+          "label": "早盘封板",
+          "points": 0,
+          "max": 15
+        },
+        {
+          "label": "封板稳定",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "量能适中",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "成交容量",
+          "points": 10,
+          "max": 10
+        }
+      ],
+      "close": 7.11,
+      "low": 6.37,
+      "amount": 564787056,
+      "turnoverRate": 14.610616683959961,
+      "volumeRatio": 2.2275867528598954,
+      "firstTime": "13:30:57",
+      "breaks": 0,
+      "isOnePrice": false,
+      "isT": false,
+      "highBoardRisk": false,
+      "themes": [],
+      "themeEvidence": {
+        "complete": false,
+        "name": null,
+        "limitCount": null,
+        "membershipDate": null
+      },
+      "hard": [
+        "市场环境：行情覆盖",
+        "市场环境：跌停下限未触线",
+        "封板与成交：首次封板时间"
+      ],
+      "missing": [
+        "市场环境：涨跌停与前日反馈完整",
+        "市场环境：晋级数据完整",
+        "市场环境：昨日涨停平均反馈",
+        "市场环境：收盘涨停数量",
+        "市场环境：收盘跌停数量",
+        "题材联动：目标日题材成分与涨停核验",
+        "题材联动：同题材收盘涨停"
+      ],
+      "plan": {
+        "status": "盘中条件待验证",
+        "patterns": [
+          "二板分歧回封"
+        ],
+        "referenceLow": 6.37,
+        "nextLimitReference": 7.82,
+        "note": "参考低点不是自动止损；次日除权需重算涨停价。买入价、失效价、股数和可成交性需在盘中信号时确定。"
+      },
+      "executionStatus": "未产生盘中信号，未成交",
+      "sequential": {
+        "version": "v0.2-relay-sequential",
+        "stages": [
+          {
+            "key": "route",
+            "name": "目标板数",
+            "status": "pass",
+            "checks": [
+              {
+                "label": "连续收盘涨停板数",
+                "status": "pass",
+                "detail": "昨日 1 板 → 目标 2 板"
+              },
+              {
+                "label": "普通主板",
+                "status": "pass",
+                "detail": "初期仅做普通沪深主板"
+              }
+            ]
+          },
+          {
+            "key": "market",
+            "name": "市场环境",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "行情覆盖",
+                "status": "fail",
+                "detail": "至少 98%，实际 77.64%"
+              },
+              {
+                "label": "涨跌停与前日反馈完整",
+                "status": "unknown",
+                "detail": "缺数据，不能推断完整环境"
+              },
+              {
+                "label": "晋级数据完整",
+                "status": "unknown",
+                "detail": "未知"
+              },
+              {
+                "label": "昨日涨停平均反馈",
+                "status": "unknown",
+                "detail": "不低于 0.00%，实际 未知"
+              },
+              {
+                "label": "收盘涨停数量",
+                "status": "unknown",
+                "detail": "至少 15 只；已核验 30 只（下限）"
+              },
+              {
+                "label": "收盘跌停数量",
+                "status": "unknown",
+                "detail": "少于 15 只；已核验 23 只（下限）"
+              },
+              {
+                "label": "跌停下限未触线",
+                "status": "fail",
+                "detail": "已核验跌停 ≥15 时直接暂停"
+              }
+            ]
+          },
+          {
+            "key": "theme",
+            "name": "题材联动",
+            "status": "unknown",
+            "checks": [
+              {
+                "label": "目标日题材成分与涨停核验",
+                "status": "unknown",
+                "detail": "缺少完整的产业题材证据"
+              },
+              {
+                "label": "同题材收盘涨停",
+                "status": "unknown",
+                "detail": "至少 3 只，实际 未知"
+              }
+            ]
+          },
+          {
+            "key": "stock",
+            "name": "封板与成交",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "目标日成交额",
+                "status": "pass",
+                "detail": "至少 1.00 亿元，实际 5.65亿元"
+              },
+              {
+                "label": "首次封板时间",
+                "status": "fail",
+                "detail": "不晚于 10:30:00，实际 13:30:57"
+              },
+              {
+                "label": "盘中开板次数",
+                "status": "pass",
+                "detail": "不超过 3 次，实际 0"
+              },
+              {
+                "label": "排除一字板",
+                "status": "pass",
+                "detail": "昨日非一字板"
+              }
+            ]
+          },
+          {
+            "key": "intraday",
+            "name": "盘中回封确认",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "业务、催化与实时题材",
+                "status": "pending",
+                "detail": "核实公司业务与催化依据；记录另外至少2只题材股高于昨收；核心连板未明显走弱"
+              },
+              {
+                "label": "真实回封过程",
+                "status": "pending",
+                "detail": "记录触板 → 板下成交 → 回到实际涨停价且出现新封单的时间；日线不提供触发信号"
+              }
+            ]
+          },
+          {
+            "key": "plan",
+            "name": "仓位与退出计划",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "事前计划",
+                "status": "pending",
+                "detail": "每只金额上限 3000 元、每日最多新买 1 只；100股整数单位；填写失效位、次日与时间退出条件"
+              }
+            ]
+          }
+        ],
+        "eodPassed": false,
+        "status": "excluded",
+        "firstBlock": "市场环境",
+        "summary": "规则排除"
+      }
+    },
+    {
+      "code": "603196",
+      "name": "璞源材料",
+      "segment": "主板",
+      "date": "2026-12-22",
+      "boardCount": 1,
+      "targetBoard": 2,
+      "route": "首板 → 二板观察",
+      "grade": "D",
+      "score": 40,
+      "parts": [
+        {
+          "label": "市场适配",
+          "points": 0,
+          "max": 20
+        },
+        {
+          "label": "题材联动",
+          "points": 0,
+          "max": 25
+        },
+        {
+          "label": "早盘封板",
+          "points": 0,
+          "max": 15
+        },
+        {
+          "label": "封板稳定",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "量能适中",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "成交容量",
+          "points": 10,
+          "max": 10
+        }
+      ],
+      "close": 16.39,
+      "low": 14.62,
+      "amount": 175517617,
+      "turnoverRate": 4.749311923980713,
+      "volumeRatio": 1.5201606694741505,
+      "firstTime": "14:14:22",
+      "breaks": 0,
+      "isOnePrice": false,
+      "isT": false,
+      "highBoardRisk": false,
+      "themes": [],
+      "themeEvidence": {
+        "complete": false,
+        "name": null,
+        "limitCount": null,
+        "membershipDate": null
+      },
+      "hard": [
+        "市场环境：行情覆盖",
+        "市场环境：跌停下限未触线",
+        "封板与成交：首次封板时间"
+      ],
+      "missing": [
+        "市场环境：涨跌停与前日反馈完整",
+        "市场环境：晋级数据完整",
+        "市场环境：昨日涨停平均反馈",
+        "市场环境：收盘涨停数量",
+        "市场环境：收盘跌停数量",
+        "题材联动：目标日题材成分与涨停核验",
+        "题材联动：同题材收盘涨停"
+      ],
+      "plan": {
+        "status": "盘中条件待验证",
+        "patterns": [
+          "二板分歧回封"
+        ],
+        "referenceLow": 14.62,
+        "nextLimitReference": 18.03,
+        "note": "参考低点不是自动止损；次日除权需重算涨停价。买入价、失效价、股数和可成交性需在盘中信号时确定。"
+      },
+      "executionStatus": "未产生盘中信号，未成交",
+      "sequential": {
+        "version": "v0.2-relay-sequential",
+        "stages": [
+          {
+            "key": "route",
+            "name": "目标板数",
+            "status": "pass",
+            "checks": [
+              {
+                "label": "连续收盘涨停板数",
+                "status": "pass",
+                "detail": "昨日 1 板 → 目标 2 板"
+              },
+              {
+                "label": "普通主板",
+                "status": "pass",
+                "detail": "初期仅做普通沪深主板"
+              }
+            ]
+          },
+          {
+            "key": "market",
+            "name": "市场环境",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "行情覆盖",
+                "status": "fail",
+                "detail": "至少 98%，实际 77.64%"
+              },
+              {
+                "label": "涨跌停与前日反馈完整",
+                "status": "unknown",
+                "detail": "缺数据，不能推断完整环境"
+              },
+              {
+                "label": "晋级数据完整",
+                "status": "unknown",
+                "detail": "未知"
+              },
+              {
+                "label": "昨日涨停平均反馈",
+                "status": "unknown",
+                "detail": "不低于 0.00%，实际 未知"
+              },
+              {
+                "label": "收盘涨停数量",
+                "status": "unknown",
+                "detail": "至少 15 只；已核验 30 只（下限）"
+              },
+              {
+                "label": "收盘跌停数量",
+                "status": "unknown",
+                "detail": "少于 15 只；已核验 23 只（下限）"
+              },
+              {
+                "label": "跌停下限未触线",
+                "status": "fail",
+                "detail": "已核验跌停 ≥15 时直接暂停"
+              }
+            ]
+          },
+          {
+            "key": "theme",
+            "name": "题材联动",
+            "status": "unknown",
+            "checks": [
+              {
+                "label": "目标日题材成分与涨停核验",
+                "status": "unknown",
+                "detail": "缺少完整的产业题材证据"
+              },
+              {
+                "label": "同题材收盘涨停",
+                "status": "unknown",
+                "detail": "至少 3 只，实际 未知"
+              }
+            ]
+          },
+          {
+            "key": "stock",
+            "name": "封板与成交",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "目标日成交额",
+                "status": "pass",
+                "detail": "至少 1.00 亿元，实际 1.76亿元"
+              },
+              {
+                "label": "首次封板时间",
+                "status": "fail",
+                "detail": "不晚于 10:30:00，实际 14:14:22"
+              },
+              {
+                "label": "盘中开板次数",
+                "status": "pass",
+                "detail": "不超过 3 次，实际 0"
+              },
+              {
+                "label": "排除一字板",
+                "status": "pass",
+                "detail": "昨日非一字板"
+              }
+            ]
+          },
+          {
+            "key": "intraday",
+            "name": "盘中回封确认",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "业务、催化与实时题材",
+                "status": "pending",
+                "detail": "核实公司业务与催化依据；记录另外至少2只题材股高于昨收；核心连板未明显走弱"
+              },
+              {
+                "label": "真实回封过程",
+                "status": "pending",
+                "detail": "记录触板 → 板下成交 → 回到实际涨停价且出现新封单的时间；日线不提供触发信号"
+              }
+            ]
+          },
+          {
+            "key": "plan",
+            "name": "仓位与退出计划",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "事前计划",
+                "status": "pending",
+                "detail": "每只金额上限 3000 元、每日最多新买 1 只；100股整数单位；填写失效位、次日与时间退出条件"
+              }
+            ]
+          }
+        ],
+        "eodPassed": false,
+        "status": "excluded",
+        "firstBlock": "市场环境",
+        "summary": "规则排除"
+      }
+    },
+    {
+      "code": "603395",
+      "name": "红四方",
+      "segment": "主板",
+      "date": "2026-12-22",
+      "boardCount": 1,
+      "targetBoard": 2,
+      "route": "首板 → 二板观察",
+      "grade": "D",
+      "score": 40,
+      "parts": [
+        {
+          "label": "市场适配",
+          "points": 0,
+          "max": 20
+        },
+        {
+          "label": "题材联动",
+          "points": 0,
+          "max": 25
+        },
+        {
+          "label": "早盘封板",
+          "points": 0,
+          "max": 15
+        },
+        {
+          "label": "封板稳定",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "量能适中",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "成交容量",
+          "points": 10,
+          "max": 10
+        }
+      ],
+      "close": 20.78,
+      "low": 18.64,
+      "amount": 213624447,
+      "turnoverRate": 16.436128616333008,
+      "volumeRatio": 3.1709684313003836,
+      "firstTime": "13:00:50",
+      "breaks": 0,
+      "isOnePrice": false,
+      "isT": false,
+      "highBoardRisk": false,
+      "themes": [],
+      "themeEvidence": {
+        "complete": false,
+        "name": null,
+        "limitCount": null,
+        "membershipDate": null
+      },
+      "hard": [
+        "市场环境：行情覆盖",
+        "市场环境：跌停下限未触线",
+        "封板与成交：首次封板时间"
+      ],
+      "missing": [
+        "市场环境：涨跌停与前日反馈完整",
+        "市场环境：晋级数据完整",
+        "市场环境：昨日涨停平均反馈",
+        "市场环境：收盘涨停数量",
+        "市场环境：收盘跌停数量",
+        "题材联动：目标日题材成分与涨停核验",
+        "题材联动：同题材收盘涨停"
+      ],
+      "plan": {
+        "status": "盘中条件待验证",
+        "patterns": [
+          "二板分歧回封"
+        ],
+        "referenceLow": 18.64,
+        "nextLimitReference": 22.86,
+        "note": "参考低点不是自动止损；次日除权需重算涨停价。买入价、失效价、股数和可成交性需在盘中信号时确定。"
+      },
+      "executionStatus": "未产生盘中信号，未成交",
+      "sequential": {
+        "version": "v0.2-relay-sequential",
+        "stages": [
+          {
+            "key": "route",
+            "name": "目标板数",
+            "status": "pass",
+            "checks": [
+              {
+                "label": "连续收盘涨停板数",
+                "status": "pass",
+                "detail": "昨日 1 板 → 目标 2 板"
+              },
+              {
+                "label": "普通主板",
+                "status": "pass",
+                "detail": "初期仅做普通沪深主板"
+              }
+            ]
+          },
+          {
+            "key": "market",
+            "name": "市场环境",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "行情覆盖",
+                "status": "fail",
+                "detail": "至少 98%，实际 77.64%"
+              },
+              {
+                "label": "涨跌停与前日反馈完整",
+                "status": "unknown",
+                "detail": "缺数据，不能推断完整环境"
+              },
+              {
+                "label": "晋级数据完整",
+                "status": "unknown",
+                "detail": "未知"
+              },
+              {
+                "label": "昨日涨停平均反馈",
+                "status": "unknown",
+                "detail": "不低于 0.00%，实际 未知"
+              },
+              {
+                "label": "收盘涨停数量",
+                "status": "unknown",
+                "detail": "至少 15 只；已核验 30 只（下限）"
+              },
+              {
+                "label": "收盘跌停数量",
+                "status": "unknown",
+                "detail": "少于 15 只；已核验 23 只（下限）"
+              },
+              {
+                "label": "跌停下限未触线",
+                "status": "fail",
+                "detail": "已核验跌停 ≥15 时直接暂停"
+              }
+            ]
+          },
+          {
+            "key": "theme",
+            "name": "题材联动",
+            "status": "unknown",
+            "checks": [
+              {
+                "label": "目标日题材成分与涨停核验",
+                "status": "unknown",
+                "detail": "缺少完整的产业题材证据"
+              },
+              {
+                "label": "同题材收盘涨停",
+                "status": "unknown",
+                "detail": "至少 3 只，实际 未知"
+              }
+            ]
+          },
+          {
+            "key": "stock",
+            "name": "封板与成交",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "目标日成交额",
+                "status": "pass",
+                "detail": "至少 1.00 亿元，实际 2.14亿元"
+              },
+              {
+                "label": "首次封板时间",
+                "status": "fail",
+                "detail": "不晚于 10:30:00，实际 13:00:50"
+              },
+              {
+                "label": "盘中开板次数",
+                "status": "pass",
+                "detail": "不超过 3 次，实际 0"
+              },
+              {
+                "label": "排除一字板",
+                "status": "pass",
+                "detail": "昨日非一字板"
+              }
+            ]
+          },
+          {
+            "key": "intraday",
+            "name": "盘中回封确认",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "业务、催化与实时题材",
+                "status": "pending",
+                "detail": "核实公司业务与催化依据；记录另外至少2只题材股高于昨收；核心连板未明显走弱"
+              },
+              {
+                "label": "真实回封过程",
+                "status": "pending",
+                "detail": "记录触板 → 板下成交 → 回到实际涨停价且出现新封单的时间；日线不提供触发信号"
+              }
+            ]
+          },
+          {
+            "key": "plan",
+            "name": "仓位与退出计划",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "事前计划",
+                "status": "pending",
+                "detail": "每只金额上限 3000 元、每日最多新买 1 只；100股整数单位；填写失效位、次日与时间退出条件"
+              }
+            ]
+          }
+        ],
+        "eodPassed": false,
+        "status": "excluded",
+        "firstBlock": "市场环境",
+        "summary": "规则排除"
+      }
+    },
+    {
+      "code": "603696",
+      "name": "安记食品",
+      "segment": "主板",
+      "date": "2026-12-22",
+      "boardCount": 1,
+      "targetBoard": 2,
+      "route": "首板 → 二板观察",
+      "grade": "D",
+      "score": 40,
+      "parts": [
+        {
+          "label": "市场适配",
+          "points": 0,
+          "max": 20
+        },
+        {
+          "label": "题材联动",
+          "points": 0,
+          "max": 25
+        },
+        {
+          "label": "早盘封板",
+          "points": 0,
+          "max": 15
+        },
+        {
+          "label": "封板稳定",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "量能适中",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "成交容量",
+          "points": 10,
+          "max": 10
+        }
+      ],
+      "close": 13.76,
+      "low": 12.28,
+      "amount": 479611120,
+      "turnoverRate": 15.3237943649292,
+      "volumeRatio": 1.7356363685395684,
+      "firstTime": "10:53:49",
+      "breaks": 0,
+      "isOnePrice": false,
+      "isT": false,
+      "highBoardRisk": false,
+      "themes": [],
+      "themeEvidence": {
+        "complete": false,
+        "name": null,
+        "limitCount": null,
+        "membershipDate": null
+      },
+      "hard": [
+        "市场环境：行情覆盖",
+        "市场环境：跌停下限未触线",
+        "封板与成交：首次封板时间"
+      ],
+      "missing": [
+        "市场环境：涨跌停与前日反馈完整",
+        "市场环境：晋级数据完整",
+        "市场环境：昨日涨停平均反馈",
+        "市场环境：收盘涨停数量",
+        "市场环境：收盘跌停数量",
+        "题材联动：目标日题材成分与涨停核验",
+        "题材联动：同题材收盘涨停"
+      ],
+      "plan": {
+        "status": "盘中条件待验证",
+        "patterns": [
+          "二板分歧回封"
+        ],
+        "referenceLow": 12.28,
+        "nextLimitReference": 15.14,
+        "note": "参考低点不是自动止损；次日除权需重算涨停价。买入价、失效价、股数和可成交性需在盘中信号时确定。"
+      },
+      "executionStatus": "未产生盘中信号，未成交",
+      "sequential": {
+        "version": "v0.2-relay-sequential",
+        "stages": [
+          {
+            "key": "route",
+            "name": "目标板数",
+            "status": "pass",
+            "checks": [
+              {
+                "label": "连续收盘涨停板数",
+                "status": "pass",
+                "detail": "昨日 1 板 → 目标 2 板"
+              },
+              {
+                "label": "普通主板",
+                "status": "pass",
+                "detail": "初期仅做普通沪深主板"
+              }
+            ]
+          },
+          {
+            "key": "market",
+            "name": "市场环境",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "行情覆盖",
+                "status": "fail",
+                "detail": "至少 98%，实际 77.64%"
+              },
+              {
+                "label": "涨跌停与前日反馈完整",
+                "status": "unknown",
+                "detail": "缺数据，不能推断完整环境"
+              },
+              {
+                "label": "晋级数据完整",
+                "status": "unknown",
+                "detail": "未知"
+              },
+              {
+                "label": "昨日涨停平均反馈",
+                "status": "unknown",
+                "detail": "不低于 0.00%，实际 未知"
+              },
+              {
+                "label": "收盘涨停数量",
+                "status": "unknown",
+                "detail": "至少 15 只；已核验 30 只（下限）"
+              },
+              {
+                "label": "收盘跌停数量",
+                "status": "unknown",
+                "detail": "少于 15 只；已核验 23 只（下限）"
+              },
+              {
+                "label": "跌停下限未触线",
+                "status": "fail",
+                "detail": "已核验跌停 ≥15 时直接暂停"
+              }
+            ]
+          },
+          {
+            "key": "theme",
+            "name": "题材联动",
+            "status": "unknown",
+            "checks": [
+              {
+                "label": "目标日题材成分与涨停核验",
+                "status": "unknown",
+                "detail": "缺少完整的产业题材证据"
+              },
+              {
+                "label": "同题材收盘涨停",
+                "status": "unknown",
+                "detail": "至少 3 只，实际 未知"
+              }
+            ]
+          },
+          {
+            "key": "stock",
+            "name": "封板与成交",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "目标日成交额",
+                "status": "pass",
+                "detail": "至少 1.00 亿元，实际 4.80亿元"
+              },
+              {
+                "label": "首次封板时间",
+                "status": "fail",
+                "detail": "不晚于 10:30:00，实际 10:53:49"
+              },
+              {
+                "label": "盘中开板次数",
+                "status": "pass",
+                "detail": "不超过 3 次，实际 0"
+              },
+              {
+                "label": "排除一字板",
+                "status": "pass",
+                "detail": "昨日非一字板"
+              }
+            ]
+          },
+          {
+            "key": "intraday",
+            "name": "盘中回封确认",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "业务、催化与实时题材",
+                "status": "pending",
+                "detail": "核实公司业务与催化依据；记录另外至少2只题材股高于昨收；核心连板未明显走弱"
+              },
+              {
+                "label": "真实回封过程",
+                "status": "pending",
+                "detail": "记录触板 → 板下成交 → 回到实际涨停价且出现新封单的时间；日线不提供触发信号"
+              }
+            ]
+          },
+          {
+            "key": "plan",
+            "name": "仓位与退出计划",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "事前计划",
+                "status": "pending",
+                "detail": "每只金额上限 3000 元、每日最多新买 1 只；100股整数单位；填写失效位、次日与时间退出条件"
+              }
+            ]
+          }
+        ],
+        "eodPassed": false,
+        "status": "excluded",
+        "firstBlock": "市场环境",
+        "summary": "规则排除"
+      }
+    },
+    {
+      "code": "605118",
+      "name": "力鼎光电",
+      "segment": "主板",
+      "date": "2026-12-22",
+      "boardCount": 2,
+      "targetBoard": 3,
+      "route": "二板 → 三板观察",
+      "grade": "D",
+      "score": 40,
+      "parts": [
+        {
+          "label": "市场适配",
+          "points": 0,
+          "max": 20
+        },
+        {
+          "label": "题材联动",
+          "points": 0,
+          "max": 25
+        },
+        {
+          "label": "早盘封板",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "封板稳定",
+          "points": 0,
+          "max": 15
+        },
+        {
+          "label": "量能适中",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "成交容量",
+          "points": 10,
+          "max": 10
+        }
+      ],
+      "close": 29.29,
+      "low": 27.29,
+      "amount": 711615008,
+      "turnoverRate": 6.015704154968262,
+      "volumeRatio": 2.9052692503041544,
+      "firstTime": "09:25:02",
+      "breaks": 7,
+      "isOnePrice": false,
+      "isT": true,
+      "highBoardRisk": false,
+      "themes": [],
+      "themeEvidence": {
+        "complete": false,
+        "name": null,
+        "limitCount": null,
+        "membershipDate": null
+      },
+      "hard": [
+        "市场环境：行情覆盖",
+        "市场环境：跌停下限未触线",
+        "封板与成交：盘中开板次数"
+      ],
+      "missing": [
+        "市场环境：涨跌停与前日反馈完整",
+        "市场环境：晋级数据完整",
+        "市场环境：昨日涨停平均反馈",
+        "市场环境：收盘涨停数量",
+        "市场环境：收盘跌停数量",
+        "题材联动：目标日题材成分与涨停核验",
+        "题材联动：同题材收盘涨停"
+      ],
+      "plan": {
+        "status": "盘中条件待验证",
+        "patterns": [
+          "三板分歧回封"
+        ],
+        "referenceLow": 27.29,
+        "nextLimitReference": 32.22,
+        "note": "参考低点不是自动止损；次日除权需重算涨停价。买入价、失效价、股数和可成交性需在盘中信号时确定。"
+      },
+      "executionStatus": "未产生盘中信号，未成交",
+      "sequential": {
+        "version": "v0.2-relay-sequential",
+        "stages": [
+          {
+            "key": "route",
+            "name": "目标板数",
+            "status": "pass",
+            "checks": [
+              {
+                "label": "连续收盘涨停板数",
+                "status": "pass",
+                "detail": "昨日 2 板 → 目标 3 板"
+              },
+              {
+                "label": "普通主板",
+                "status": "pass",
+                "detail": "初期仅做普通沪深主板"
+              }
+            ]
+          },
+          {
+            "key": "market",
+            "name": "市场环境",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "行情覆盖",
+                "status": "fail",
+                "detail": "至少 98%，实际 77.64%"
+              },
+              {
+                "label": "涨跌停与前日反馈完整",
+                "status": "unknown",
+                "detail": "缺数据，不能推断完整环境"
+              },
+              {
+                "label": "晋级数据完整",
+                "status": "unknown",
+                "detail": "未知"
+              },
+              {
+                "label": "昨日涨停平均反馈",
+                "status": "unknown",
+                "detail": "不低于 0.00%，实际 未知"
+              },
+              {
+                "label": "收盘涨停数量",
+                "status": "unknown",
+                "detail": "至少 15 只；已核验 30 只（下限）"
+              },
+              {
+                "label": "收盘跌停数量",
+                "status": "unknown",
+                "detail": "少于 15 只；已核验 23 只（下限）"
+              },
+              {
+                "label": "跌停下限未触线",
+                "status": "fail",
+                "detail": "已核验跌停 ≥15 时直接暂停"
+              }
+            ]
+          },
+          {
+            "key": "theme",
+            "name": "题材联动",
+            "status": "unknown",
+            "checks": [
+              {
+                "label": "目标日题材成分与涨停核验",
+                "status": "unknown",
+                "detail": "缺少完整的产业题材证据"
+              },
+              {
+                "label": "同题材收盘涨停",
+                "status": "unknown",
+                "detail": "至少 3 只，实际 未知"
+              }
+            ]
+          },
+          {
+            "key": "stock",
+            "name": "封板与成交",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "目标日成交额",
+                "status": "pass",
+                "detail": "至少 1.00 亿元，实际 7.12亿元"
+              },
+              {
+                "label": "首次封板时间",
+                "status": "pass",
+                "detail": "不晚于 10:30:00，实际 09:25:02"
+              },
+              {
+                "label": "盘中开板次数",
+                "status": "fail",
+                "detail": "不超过 3 次，实际 7"
+              },
+              {
+                "label": "排除一字板",
+                "status": "pass",
+                "detail": "昨日非一字板"
+              }
+            ]
+          },
+          {
+            "key": "intraday",
+            "name": "盘中回封确认",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "业务、催化与实时题材",
+                "status": "pending",
+                "detail": "核实公司业务与催化依据；记录另外至少2只题材股高于昨收；核心连板未明显走弱"
+              },
+              {
+                "label": "真实回封过程",
+                "status": "pending",
+                "detail": "记录触板 → 板下成交 → 回到实际涨停价且出现新封单的时间；日线不提供触发信号"
+              }
+            ]
+          },
+          {
+            "key": "plan",
+            "name": "仓位与退出计划",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "事前计划",
+                "status": "pending",
+                "detail": "每只金额上限 3000 元、每日最多新买 1 只；100股整数单位；填写失效位、次日与时间退出条件"
+              }
+            ]
+          }
+        ],
+        "eodPassed": false,
+        "status": "excluded",
+        "firstBlock": "市场环境",
+        "summary": "规则排除"
+      }
+    },
+    {
+      "code": "002662",
+      "name": "峰璟股份",
+      "segment": "主板",
+      "date": "2026-12-22",
+      "boardCount": 1,
+      "targetBoard": 2,
+      "route": "首板 → 二板观察",
+      "grade": "D",
+      "score": 38,
+      "parts": [
+        {
+          "label": "市场适配",
+          "points": 0,
+          "max": 20
+        },
+        {
+          "label": "题材联动",
+          "points": 0,
+          "max": 25
+        },
+        {
+          "label": "早盘封板",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "封板稳定",
+          "points": 8,
+          "max": 15
+        },
+        {
+          "label": "量能适中",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "成交容量",
+          "points": 0,
+          "max": 10
+        }
+      ],
+      "close": 2.77,
+      "low": 2.51,
+      "amount": 85130914,
+      "turnoverRate": 2.078469753265381,
+      "volumeRatio": 2.4197381106004503,
+      "firstTime": "09:42:27",
+      "breaks": 1,
+      "isOnePrice": false,
+      "isT": false,
+      "highBoardRisk": false,
+      "themes": [],
+      "themeEvidence": {
+        "complete": false,
+        "name": null,
+        "limitCount": null,
+        "membershipDate": null
+      },
+      "hard": [
+        "市场环境：行情覆盖",
+        "市场环境：跌停下限未触线",
+        "封板与成交：目标日成交额"
+      ],
+      "missing": [
+        "市场环境：涨跌停与前日反馈完整",
+        "市场环境：晋级数据完整",
+        "市场环境：昨日涨停平均反馈",
+        "市场环境：收盘涨停数量",
+        "市场环境：收盘跌停数量",
+        "题材联动：目标日题材成分与涨停核验",
+        "题材联动：同题材收盘涨停"
+      ],
+      "plan": {
+        "status": "盘中条件待验证",
+        "patterns": [
+          "二板分歧回封"
+        ],
+        "referenceLow": 2.51,
+        "nextLimitReference": 3.05,
+        "note": "参考低点不是自动止损；次日除权需重算涨停价。买入价、失效价、股数和可成交性需在盘中信号时确定。"
+      },
+      "executionStatus": "未产生盘中信号，未成交",
+      "sequential": {
+        "version": "v0.2-relay-sequential",
+        "stages": [
+          {
+            "key": "route",
+            "name": "目标板数",
+            "status": "pass",
+            "checks": [
+              {
+                "label": "连续收盘涨停板数",
+                "status": "pass",
+                "detail": "昨日 1 板 → 目标 2 板"
+              },
+              {
+                "label": "普通主板",
+                "status": "pass",
+                "detail": "初期仅做普通沪深主板"
+              }
+            ]
+          },
+          {
+            "key": "market",
+            "name": "市场环境",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "行情覆盖",
+                "status": "fail",
+                "detail": "至少 98%，实际 77.64%"
+              },
+              {
+                "label": "涨跌停与前日反馈完整",
+                "status": "unknown",
+                "detail": "缺数据，不能推断完整环境"
+              },
+              {
+                "label": "晋级数据完整",
+                "status": "unknown",
+                "detail": "未知"
+              },
+              {
+                "label": "昨日涨停平均反馈",
+                "status": "unknown",
+                "detail": "不低于 0.00%，实际 未知"
+              },
+              {
+                "label": "收盘涨停数量",
+                "status": "unknown",
+                "detail": "至少 15 只；已核验 30 只（下限）"
+              },
+              {
+                "label": "收盘跌停数量",
+                "status": "unknown",
+                "detail": "少于 15 只；已核验 23 只（下限）"
+              },
+              {
+                "label": "跌停下限未触线",
+                "status": "fail",
+                "detail": "已核验跌停 ≥15 时直接暂停"
+              }
+            ]
+          },
+          {
+            "key": "theme",
+            "name": "题材联动",
+            "status": "unknown",
+            "checks": [
+              {
+                "label": "目标日题材成分与涨停核验",
+                "status": "unknown",
+                "detail": "缺少完整的产业题材证据"
+              },
+              {
+                "label": "同题材收盘涨停",
+                "status": "unknown",
+                "detail": "至少 3 只，实际 未知"
+              }
+            ]
+          },
+          {
+            "key": "stock",
+            "name": "封板与成交",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "目标日成交额",
+                "status": "fail",
+                "detail": "至少 1.00 亿元，实际 0.85亿元"
+              },
+              {
+                "label": "首次封板时间",
+                "status": "pass",
+                "detail": "不晚于 10:30:00，实际 09:42:27"
+              },
+              {
+                "label": "盘中开板次数",
+                "status": "pass",
+                "detail": "不超过 3 次，实际 1"
+              },
+              {
+                "label": "排除一字板",
+                "status": "pass",
+                "detail": "昨日非一字板"
+              }
+            ]
+          },
+          {
+            "key": "intraday",
+            "name": "盘中回封确认",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "业务、催化与实时题材",
+                "status": "pending",
+                "detail": "核实公司业务与催化依据；记录另外至少2只题材股高于昨收；核心连板未明显走弱"
+              },
+              {
+                "label": "真实回封过程",
+                "status": "pending",
+                "detail": "记录触板 → 板下成交 → 回到实际涨停价且出现新封单的时间；日线不提供触发信号"
+              }
+            ]
+          },
+          {
+            "key": "plan",
+            "name": "仓位与退出计划",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "事前计划",
+                "status": "pending",
+                "detail": "每只金额上限 3000 元、每日最多新买 1 只；100股整数单位；填写失效位、次日与时间退出条件"
+              }
+            ]
+          }
+        ],
+        "eodPassed": false,
+        "status": "excluded",
+        "firstBlock": "市场环境",
+        "summary": "规则排除"
+      }
+    },
+    {
+      "code": "603677",
+      "name": "奇精机械",
+      "segment": "主板",
+      "date": "2026-12-22",
+      "boardCount": 1,
+      "targetBoard": 2,
+      "route": "首板 → 二板观察",
+      "grade": "D",
+      "score": 38,
+      "parts": [
+        {
+          "label": "市场适配",
+          "points": 0,
+          "max": 20
+        },
+        {
+          "label": "题材联动",
+          "points": 0,
+          "max": 25
+        },
+        {
+          "label": "早盘封板",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "封板稳定",
+          "points": 8,
+          "max": 15
+        },
+        {
+          "label": "量能适中",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "成交容量",
+          "points": 0,
+          "max": 10
+        }
+      ],
+      "close": 15.4,
+      "low": 13.93,
+      "amount": 54226218,
+      "turnoverRate": 1.8606146574020386,
+      "volumeRatio": 2.305218196788802,
+      "firstTime": "09:33:24",
+      "breaks": 1,
+      "isOnePrice": false,
+      "isT": false,
+      "highBoardRisk": false,
+      "themes": [],
+      "themeEvidence": {
+        "complete": false,
+        "name": null,
+        "limitCount": null,
+        "membershipDate": null
+      },
+      "hard": [
+        "市场环境：行情覆盖",
+        "市场环境：跌停下限未触线",
+        "封板与成交：目标日成交额"
+      ],
+      "missing": [
+        "市场环境：涨跌停与前日反馈完整",
+        "市场环境：晋级数据完整",
+        "市场环境：昨日涨停平均反馈",
+        "市场环境：收盘涨停数量",
+        "市场环境：收盘跌停数量",
+        "题材联动：目标日题材成分与涨停核验",
+        "题材联动：同题材收盘涨停"
+      ],
+      "plan": {
+        "status": "盘中条件待验证",
+        "patterns": [
+          "二板分歧回封"
+        ],
+        "referenceLow": 13.93,
+        "nextLimitReference": 16.94,
+        "note": "参考低点不是自动止损；次日除权需重算涨停价。买入价、失效价、股数和可成交性需在盘中信号时确定。"
+      },
+      "executionStatus": "未产生盘中信号，未成交",
+      "sequential": {
+        "version": "v0.2-relay-sequential",
+        "stages": [
+          {
+            "key": "route",
+            "name": "目标板数",
+            "status": "pass",
+            "checks": [
+              {
+                "label": "连续收盘涨停板数",
+                "status": "pass",
+                "detail": "昨日 1 板 → 目标 2 板"
+              },
+              {
+                "label": "普通主板",
+                "status": "pass",
+                "detail": "初期仅做普通沪深主板"
+              }
+            ]
+          },
+          {
+            "key": "market",
+            "name": "市场环境",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "行情覆盖",
+                "status": "fail",
+                "detail": "至少 98%，实际 77.64%"
+              },
+              {
+                "label": "涨跌停与前日反馈完整",
+                "status": "unknown",
+                "detail": "缺数据，不能推断完整环境"
+              },
+              {
+                "label": "晋级数据完整",
+                "status": "unknown",
+                "detail": "未知"
+              },
+              {
+                "label": "昨日涨停平均反馈",
+                "status": "unknown",
+                "detail": "不低于 0.00%，实际 未知"
+              },
+              {
+                "label": "收盘涨停数量",
+                "status": "unknown",
+                "detail": "至少 15 只；已核验 30 只（下限）"
+              },
+              {
+                "label": "收盘跌停数量",
+                "status": "unknown",
+                "detail": "少于 15 只；已核验 23 只（下限）"
+              },
+              {
+                "label": "跌停下限未触线",
+                "status": "fail",
+                "detail": "已核验跌停 ≥15 时直接暂停"
+              }
+            ]
+          },
+          {
+            "key": "theme",
+            "name": "题材联动",
+            "status": "unknown",
+            "checks": [
+              {
+                "label": "目标日题材成分与涨停核验",
+                "status": "unknown",
+                "detail": "缺少完整的产业题材证据"
+              },
+              {
+                "label": "同题材收盘涨停",
+                "status": "unknown",
+                "detail": "至少 3 只，实际 未知"
+              }
+            ]
+          },
+          {
+            "key": "stock",
+            "name": "封板与成交",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "目标日成交额",
+                "status": "fail",
+                "detail": "至少 1.00 亿元，实际 0.54亿元"
+              },
+              {
+                "label": "首次封板时间",
+                "status": "pass",
+                "detail": "不晚于 10:30:00，实际 09:33:24"
+              },
+              {
+                "label": "盘中开板次数",
+                "status": "pass",
+                "detail": "不超过 3 次，实际 1"
+              },
+              {
+                "label": "排除一字板",
+                "status": "pass",
+                "detail": "昨日非一字板"
+              }
+            ]
+          },
+          {
+            "key": "intraday",
+            "name": "盘中回封确认",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "业务、催化与实时题材",
+                "status": "pending",
+                "detail": "核实公司业务与催化依据；记录另外至少2只题材股高于昨收；核心连板未明显走弱"
+              },
+              {
+                "label": "真实回封过程",
+                "status": "pending",
+                "detail": "记录触板 → 板下成交 → 回到实际涨停价且出现新封单的时间；日线不提供触发信号"
+              }
+            ]
+          },
+          {
+            "key": "plan",
+            "name": "仓位与退出计划",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "事前计划",
+                "status": "pending",
+                "detail": "每只金额上限 3000 元、每日最多新买 1 只；100股整数单位；填写失效位、次日与时间退出条件"
+              }
+            ]
+          }
+        ],
+        "eodPassed": false,
+        "status": "excluded",
+        "firstBlock": "市场环境",
+        "summary": "规则排除"
+      }
+    },
+    {
+      "code": "000795",
+      "name": "英洛华",
+      "segment": "主板",
+      "date": "2026-12-22",
+      "boardCount": 1,
+      "targetBoard": 2,
+      "route": "首板 → 二板观察",
+      "grade": "D",
+      "score": 33,
+      "parts": [
+        {
+          "label": "市场适配",
+          "points": 0,
+          "max": 20
+        },
+        {
+          "label": "题材联动",
+          "points": 0,
+          "max": 25
+        },
+        {
+          "label": "早盘封板",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "封板稳定",
+          "points": 8,
+          "max": 15
+        },
+        {
+          "label": "量能适中",
+          "points": 0,
+          "max": 15
+        },
+        {
+          "label": "成交容量",
+          "points": 10,
+          "max": 10
+        }
+      ],
+      "close": 9.17,
+      "low": 8.33,
+      "amount": 774296592,
+      "turnoverRate": 7.673409461975098,
+      "volumeRatio": 9.163328882955051,
+      "firstTime": "10:17:36",
+      "breaks": 3,
+      "isOnePrice": false,
+      "isT": false,
+      "highBoardRisk": false,
+      "themes": [],
+      "themeEvidence": {
+        "complete": false,
+        "name": null,
+        "limitCount": null,
+        "membershipDate": null
+      },
+      "hard": [
+        "市场环境：行情覆盖",
+        "市场环境：跌停下限未触线"
+      ],
+      "missing": [
+        "市场环境：涨跌停与前日反馈完整",
+        "市场环境：晋级数据完整",
+        "市场环境：昨日涨停平均反馈",
+        "市场环境：收盘涨停数量",
+        "市场环境：收盘跌停数量",
+        "题材联动：目标日题材成分与涨停核验",
+        "题材联动：同题材收盘涨停"
+      ],
+      "plan": {
+        "status": "盘中条件待验证",
+        "patterns": [
+          "二板分歧回封"
+        ],
+        "referenceLow": 8.33,
+        "nextLimitReference": 10.09,
+        "note": "参考低点不是自动止损；次日除权需重算涨停价。买入价、失效价、股数和可成交性需在盘中信号时确定。"
+      },
+      "executionStatus": "未产生盘中信号，未成交",
+      "sequential": {
+        "version": "v0.2-relay-sequential",
+        "stages": [
+          {
+            "key": "route",
+            "name": "目标板数",
+            "status": "pass",
+            "checks": [
+              {
+                "label": "连续收盘涨停板数",
+                "status": "pass",
+                "detail": "昨日 1 板 → 目标 2 板"
+              },
+              {
+                "label": "普通主板",
+                "status": "pass",
+                "detail": "初期仅做普通沪深主板"
+              }
+            ]
+          },
+          {
+            "key": "market",
+            "name": "市场环境",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "行情覆盖",
+                "status": "fail",
+                "detail": "至少 98%，实际 77.64%"
+              },
+              {
+                "label": "涨跌停与前日反馈完整",
+                "status": "unknown",
+                "detail": "缺数据，不能推断完整环境"
+              },
+              {
+                "label": "晋级数据完整",
+                "status": "unknown",
+                "detail": "未知"
+              },
+              {
+                "label": "昨日涨停平均反馈",
+                "status": "unknown",
+                "detail": "不低于 0.00%，实际 未知"
+              },
+              {
+                "label": "收盘涨停数量",
+                "status": "unknown",
+                "detail": "至少 15 只；已核验 30 只（下限）"
+              },
+              {
+                "label": "收盘跌停数量",
+                "status": "unknown",
+                "detail": "少于 15 只；已核验 23 只（下限）"
+              },
+              {
+                "label": "跌停下限未触线",
+                "status": "fail",
+                "detail": "已核验跌停 ≥15 时直接暂停"
+              }
+            ]
+          },
+          {
+            "key": "theme",
+            "name": "题材联动",
+            "status": "unknown",
+            "checks": [
+              {
+                "label": "目标日题材成分与涨停核验",
+                "status": "unknown",
+                "detail": "缺少完整的产业题材证据"
+              },
+              {
+                "label": "同题材收盘涨停",
+                "status": "unknown",
+                "detail": "至少 3 只，实际 未知"
+              }
+            ]
+          },
+          {
+            "key": "stock",
+            "name": "封板与成交",
+            "status": "pass",
+            "checks": [
+              {
+                "label": "目标日成交额",
+                "status": "pass",
+                "detail": "至少 1.00 亿元，实际 7.74亿元"
+              },
+              {
+                "label": "首次封板时间",
+                "status": "pass",
+                "detail": "不晚于 10:30:00，实际 10:17:36"
+              },
+              {
+                "label": "盘中开板次数",
+                "status": "pass",
+                "detail": "不超过 3 次，实际 3"
+              },
+              {
+                "label": "排除一字板",
+                "status": "pass",
+                "detail": "昨日非一字板"
+              }
+            ]
+          },
+          {
+            "key": "intraday",
+            "name": "盘中回封确认",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "业务、催化与实时题材",
+                "status": "pending",
+                "detail": "核实公司业务与催化依据；记录另外至少2只题材股高于昨收；核心连板未明显走弱"
+              },
+              {
+                "label": "真实回封过程",
+                "status": "pending",
+                "detail": "记录触板 → 板下成交 → 回到实际涨停价且出现新封单的时间；日线不提供触发信号"
+              }
+            ]
+          },
+          {
+            "key": "plan",
+            "name": "仓位与退出计划",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "事前计划",
+                "status": "pending",
+                "detail": "每只金额上限 3000 元、每日最多新买 1 只；100股整数单位；填写失效位、次日与时间退出条件"
+              }
+            ]
+          }
+        ],
+        "eodPassed": false,
+        "status": "excluded",
+        "firstBlock": "市场环境",
+        "summary": "规则排除"
+      }
+    },
+    {
+      "code": "000985",
+      "name": "大庆华科",
+      "segment": "主板",
+      "date": "2026-12-22",
+      "boardCount": 1,
+      "targetBoard": 2,
+      "route": "首板 → 二板观察",
+      "grade": "D",
+      "score": 33,
+      "parts": [
+        {
+          "label": "市场适配",
+          "points": 0,
+          "max": 20
+        },
+        {
+          "label": "题材联动",
+          "points": 0,
+          "max": 25
+        },
+        {
+          "label": "早盘封板",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "封板稳定",
+          "points": 8,
+          "max": 15
+        },
+        {
+          "label": "量能适中",
+          "points": 0,
+          "max": 15
+        },
+        {
+          "label": "成交容量",
+          "points": 10,
+          "max": 10
+        }
+      ],
+      "close": 16.47,
+      "low": 14.84,
+      "amount": 112250947,
+      "turnoverRate": 5.396090030670166,
+      "volumeRatio": 5.590557020698474,
+      "firstTime": "09:41:30",
+      "breaks": 1,
+      "isOnePrice": false,
+      "isT": false,
+      "highBoardRisk": false,
+      "themes": [],
+      "themeEvidence": {
+        "complete": false,
+        "name": null,
+        "limitCount": null,
+        "membershipDate": null
+      },
+      "hard": [
+        "市场环境：行情覆盖",
+        "市场环境：跌停下限未触线"
+      ],
+      "missing": [
+        "市场环境：涨跌停与前日反馈完整",
+        "市场环境：晋级数据完整",
+        "市场环境：昨日涨停平均反馈",
+        "市场环境：收盘涨停数量",
+        "市场环境：收盘跌停数量",
+        "题材联动：目标日题材成分与涨停核验",
+        "题材联动：同题材收盘涨停"
+      ],
+      "plan": {
+        "status": "盘中条件待验证",
+        "patterns": [
+          "二板分歧回封"
+        ],
+        "referenceLow": 14.84,
+        "nextLimitReference": 18.12,
+        "note": "参考低点不是自动止损；次日除权需重算涨停价。买入价、失效价、股数和可成交性需在盘中信号时确定。"
+      },
+      "executionStatus": "未产生盘中信号，未成交",
+      "sequential": {
+        "version": "v0.2-relay-sequential",
+        "stages": [
+          {
+            "key": "route",
+            "name": "目标板数",
+            "status": "pass",
+            "checks": [
+              {
+                "label": "连续收盘涨停板数",
+                "status": "pass",
+                "detail": "昨日 1 板 → 目标 2 板"
+              },
+              {
+                "label": "普通主板",
+                "status": "pass",
+                "detail": "初期仅做普通沪深主板"
+              }
+            ]
+          },
+          {
+            "key": "market",
+            "name": "市场环境",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "行情覆盖",
+                "status": "fail",
+                "detail": "至少 98%，实际 77.64%"
+              },
+              {
+                "label": "涨跌停与前日反馈完整",
+                "status": "unknown",
+                "detail": "缺数据，不能推断完整环境"
+              },
+              {
+                "label": "晋级数据完整",
+                "status": "unknown",
+                "detail": "未知"
+              },
+              {
+                "label": "昨日涨停平均反馈",
+                "status": "unknown",
+                "detail": "不低于 0.00%，实际 未知"
+              },
+              {
+                "label": "收盘涨停数量",
+                "status": "unknown",
+                "detail": "至少 15 只；已核验 30 只（下限）"
+              },
+              {
+                "label": "收盘跌停数量",
+                "status": "unknown",
+                "detail": "少于 15 只；已核验 23 只（下限）"
+              },
+              {
+                "label": "跌停下限未触线",
+                "status": "fail",
+                "detail": "已核验跌停 ≥15 时直接暂停"
+              }
+            ]
+          },
+          {
+            "key": "theme",
+            "name": "题材联动",
+            "status": "unknown",
+            "checks": [
+              {
+                "label": "目标日题材成分与涨停核验",
+                "status": "unknown",
+                "detail": "缺少完整的产业题材证据"
+              },
+              {
+                "label": "同题材收盘涨停",
+                "status": "unknown",
+                "detail": "至少 3 只，实际 未知"
+              }
+            ]
+          },
+          {
+            "key": "stock",
+            "name": "封板与成交",
+            "status": "pass",
+            "checks": [
+              {
+                "label": "目标日成交额",
+                "status": "pass",
+                "detail": "至少 1.00 亿元，实际 1.12亿元"
+              },
+              {
+                "label": "首次封板时间",
+                "status": "pass",
+                "detail": "不晚于 10:30:00，实际 09:41:30"
+              },
+              {
+                "label": "盘中开板次数",
+                "status": "pass",
+                "detail": "不超过 3 次，实际 1"
+              },
+              {
+                "label": "排除一字板",
+                "status": "pass",
+                "detail": "昨日非一字板"
+              }
+            ]
+          },
+          {
+            "key": "intraday",
+            "name": "盘中回封确认",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "业务、催化与实时题材",
+                "status": "pending",
+                "detail": "核实公司业务与催化依据；记录另外至少2只题材股高于昨收；核心连板未明显走弱"
+              },
+              {
+                "label": "真实回封过程",
+                "status": "pending",
+                "detail": "记录触板 → 板下成交 → 回到实际涨停价且出现新封单的时间；日线不提供触发信号"
+              }
+            ]
+          },
+          {
+            "key": "plan",
+            "name": "仓位与退出计划",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "事前计划",
+                "status": "pending",
+                "detail": "每只金额上限 3000 元、每日最多新买 1 只；100股整数单位；填写失效位、次日与时间退出条件"
+              }
+            ]
+          }
+        ],
+        "eodPassed": false,
+        "status": "excluded",
+        "firstBlock": "市场环境",
+        "summary": "规则排除"
+      }
+    },
+    {
+      "code": "002642",
+      "name": "荣联科技",
+      "segment": "主板",
+      "date": "2026-12-22",
+      "boardCount": 1,
+      "targetBoard": 2,
+      "route": "首板 → 二板观察",
+      "grade": "D",
+      "score": 33,
+      "parts": [
+        {
+          "label": "市场适配",
+          "points": 0,
+          "max": 20
+        },
+        {
+          "label": "题材联动",
+          "points": 0,
+          "max": 25
+        },
+        {
+          "label": "早盘封板",
+          "points": 0,
+          "max": 15
+        },
+        {
+          "label": "封板稳定",
+          "points": 8,
+          "max": 15
+        },
+        {
+          "label": "量能适中",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "成交容量",
+          "points": 10,
+          "max": 10
+        }
+      ],
+      "close": 12.93,
+      "low": 11.19,
+      "amount": 3652118128,
+      "turnoverRate": 45.13349914550781,
+      "volumeRatio": 1.463467142608381,
+      "firstTime": "13:17:15",
+      "breaks": 3,
+      "isOnePrice": false,
+      "isT": false,
+      "highBoardRisk": false,
+      "themes": [
+        {
+          "id": "gn_jycx",
+          "name": "基因测序"
+        }
+      ],
+      "themeEvidence": {
+        "complete": true,
+        "name": "基因测序",
+        "limitCount": 1,
+        "membershipDate": "2026-12-22"
+      },
+      "hard": [
+        "市场环境：行情覆盖",
+        "市场环境：跌停下限未触线",
+        "题材联动：同题材收盘涨停",
+        "封板与成交：首次封板时间"
+      ],
+      "missing": [
+        "市场环境：涨跌停与前日反馈完整",
+        "市场环境：晋级数据完整",
+        "市场环境：昨日涨停平均反馈",
+        "市场环境：收盘涨停数量",
+        "市场环境：收盘跌停数量"
+      ],
+      "plan": {
+        "status": "盘中条件待验证",
+        "patterns": [
+          "二板分歧回封"
+        ],
+        "referenceLow": 11.19,
+        "nextLimitReference": 14.22,
+        "note": "参考低点不是自动止损；次日除权需重算涨停价。买入价、失效价、股数和可成交性需在盘中信号时确定。"
+      },
+      "executionStatus": "未产生盘中信号，未成交",
+      "sequential": {
+        "version": "v0.2-relay-sequential",
+        "stages": [
+          {
+            "key": "route",
+            "name": "目标板数",
+            "status": "pass",
+            "checks": [
+              {
+                "label": "连续收盘涨停板数",
+                "status": "pass",
+                "detail": "昨日 1 板 → 目标 2 板"
+              },
+              {
+                "label": "普通主板",
+                "status": "pass",
+                "detail": "初期仅做普通沪深主板"
+              }
+            ]
+          },
+          {
+            "key": "market",
+            "name": "市场环境",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "行情覆盖",
+                "status": "fail",
+                "detail": "至少 98%，实际 77.64%"
+              },
+              {
+                "label": "涨跌停与前日反馈完整",
+                "status": "unknown",
+                "detail": "缺数据，不能推断完整环境"
+              },
+              {
+                "label": "晋级数据完整",
+                "status": "unknown",
+                "detail": "未知"
+              },
+              {
+                "label": "昨日涨停平均反馈",
+                "status": "unknown",
+                "detail": "不低于 0.00%，实际 未知"
+              },
+              {
+                "label": "收盘涨停数量",
+                "status": "unknown",
+                "detail": "至少 15 只；已核验 30 只（下限）"
+              },
+              {
+                "label": "收盘跌停数量",
+                "status": "unknown",
+                "detail": "少于 15 只；已核验 23 只（下限）"
+              },
+              {
+                "label": "跌停下限未触线",
+                "status": "fail",
+                "detail": "已核验跌停 ≥15 时直接暂停"
+              }
+            ]
+          },
+          {
+            "key": "theme",
+            "name": "题材联动",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "目标日题材成分与涨停核验",
+                "status": "pass",
+                "detail": "基因测序"
+              },
+              {
+                "label": "同题材收盘涨停",
+                "status": "fail",
+                "detail": "至少 3 只，实际 1"
+              }
+            ]
+          },
+          {
+            "key": "stock",
+            "name": "封板与成交",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "目标日成交额",
+                "status": "pass",
+                "detail": "至少 1.00 亿元，实际 36.52亿元"
+              },
+              {
+                "label": "首次封板时间",
+                "status": "fail",
+                "detail": "不晚于 10:30:00，实际 13:17:15"
+              },
+              {
+                "label": "盘中开板次数",
+                "status": "pass",
+                "detail": "不超过 3 次，实际 3"
+              },
+              {
+                "label": "排除一字板",
+                "status": "pass",
+                "detail": "昨日非一字板"
+              }
+            ]
+          },
+          {
+            "key": "intraday",
+            "name": "盘中回封确认",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "业务、催化与实时题材",
+                "status": "pending",
+                "detail": "核实公司业务与催化依据；记录另外至少2只题材股高于昨收；核心连板未明显走弱"
+              },
+              {
+                "label": "真实回封过程",
+                "status": "pending",
+                "detail": "记录触板 → 板下成交 → 回到实际涨停价且出现新封单的时间；日线不提供触发信号"
+              }
+            ]
+          },
+          {
+            "key": "plan",
+            "name": "仓位与退出计划",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "事前计划",
+                "status": "pending",
+                "detail": "每只金额上限 3000 元、每日最多新买 1 只；100股整数单位；填写失效位、次日与时间退出条件"
+              }
+            ]
+          }
+        ],
+        "eodPassed": false,
+        "status": "excluded",
+        "firstBlock": "市场环境",
+        "summary": "规则排除"
+      }
+    },
+    {
+      "code": "603069",
+      "name": "海汽集团",
+      "segment": "主板",
+      "date": "2026-12-22",
+      "boardCount": 1,
+      "targetBoard": 2,
+      "route": "首板 → 二板观察",
+      "grade": "D",
+      "score": 33,
+      "parts": [
+        {
+          "label": "市场适配",
+          "points": 0,
+          "max": 20
+        },
+        {
+          "label": "题材联动",
+          "points": 0,
+          "max": 25
+        },
+        {
+          "label": "早盘封板",
+          "points": 0,
+          "max": 15
+        },
+        {
+          "label": "封板稳定",
+          "points": 8,
+          "max": 15
+        },
+        {
+          "label": "量能适中",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "成交容量",
+          "points": 10,
+          "max": 10
+        }
+      ],
+      "close": 13.37,
+      "low": 11.55,
+      "amount": 419619104,
+      "turnoverRate": 10.507719993591309,
+      "volumeRatio": 3.647352175489087,
+      "firstTime": "10:39:18",
+      "breaks": 3,
+      "isOnePrice": false,
+      "isT": false,
+      "highBoardRisk": false,
+      "themes": [
+        {
+          "id": "gn_hnzm",
+          "name": "海南自贸"
+        }
+      ],
+      "themeEvidence": {
+        "complete": false,
+        "name": null,
+        "limitCount": null,
+        "membershipDate": null
+      },
+      "hard": [
+        "市场环境：行情覆盖",
+        "市场环境：跌停下限未触线",
+        "封板与成交：首次封板时间"
+      ],
+      "missing": [
+        "市场环境：涨跌停与前日反馈完整",
+        "市场环境：晋级数据完整",
+        "市场环境：昨日涨停平均反馈",
+        "市场环境：收盘涨停数量",
+        "市场环境：收盘跌停数量",
+        "题材联动：目标日题材成分与涨停核验",
+        "题材联动：同题材收盘涨停"
+      ],
+      "plan": {
+        "status": "盘中条件待验证",
+        "patterns": [
+          "二板分歧回封"
+        ],
+        "referenceLow": 11.55,
+        "nextLimitReference": 14.71,
+        "note": "参考低点不是自动止损；次日除权需重算涨停价。买入价、失效价、股数和可成交性需在盘中信号时确定。"
+      },
+      "executionStatus": "未产生盘中信号，未成交",
+      "sequential": {
+        "version": "v0.2-relay-sequential",
+        "stages": [
+          {
+            "key": "route",
+            "name": "目标板数",
+            "status": "pass",
+            "checks": [
+              {
+                "label": "连续收盘涨停板数",
+                "status": "pass",
+                "detail": "昨日 1 板 → 目标 2 板"
+              },
+              {
+                "label": "普通主板",
+                "status": "pass",
+                "detail": "初期仅做普通沪深主板"
+              }
+            ]
+          },
+          {
+            "key": "market",
+            "name": "市场环境",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "行情覆盖",
+                "status": "fail",
+                "detail": "至少 98%，实际 77.64%"
+              },
+              {
+                "label": "涨跌停与前日反馈完整",
+                "status": "unknown",
+                "detail": "缺数据，不能推断完整环境"
+              },
+              {
+                "label": "晋级数据完整",
+                "status": "unknown",
+                "detail": "未知"
+              },
+              {
+                "label": "昨日涨停平均反馈",
+                "status": "unknown",
+                "detail": "不低于 0.00%，实际 未知"
+              },
+              {
+                "label": "收盘涨停数量",
+                "status": "unknown",
+                "detail": "至少 15 只；已核验 30 只（下限）"
+              },
+              {
+                "label": "收盘跌停数量",
+                "status": "unknown",
+                "detail": "少于 15 只；已核验 23 只（下限）"
+              },
+              {
+                "label": "跌停下限未触线",
+                "status": "fail",
+                "detail": "已核验跌停 ≥15 时直接暂停"
+              }
+            ]
+          },
+          {
+            "key": "theme",
+            "name": "题材联动",
+            "status": "unknown",
+            "checks": [
+              {
+                "label": "目标日题材成分与涨停核验",
+                "status": "unknown",
+                "detail": "缺少完整的产业题材证据"
+              },
+              {
+                "label": "同题材收盘涨停",
+                "status": "unknown",
+                "detail": "至少 3 只，实际 未知"
+              }
+            ]
+          },
+          {
+            "key": "stock",
+            "name": "封板与成交",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "目标日成交额",
+                "status": "pass",
+                "detail": "至少 1.00 亿元，实际 4.20亿元"
+              },
+              {
+                "label": "首次封板时间",
+                "status": "fail",
+                "detail": "不晚于 10:30:00，实际 10:39:18"
+              },
+              {
+                "label": "盘中开板次数",
+                "status": "pass",
+                "detail": "不超过 3 次，实际 3"
+              },
+              {
+                "label": "排除一字板",
+                "status": "pass",
+                "detail": "昨日非一字板"
+              }
+            ]
+          },
+          {
+            "key": "intraday",
+            "name": "盘中回封确认",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "业务、催化与实时题材",
+                "status": "pending",
+                "detail": "核实公司业务与催化依据；记录另外至少2只题材股高于昨收；核心连板未明显走弱"
+              },
+              {
+                "label": "真实回封过程",
+                "status": "pending",
+                "detail": "记录触板 → 板下成交 → 回到实际涨停价且出现新封单的时间；日线不提供触发信号"
+              }
+            ]
+          },
+          {
+            "key": "plan",
+            "name": "仓位与退出计划",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "事前计划",
+                "status": "pending",
+                "detail": "每只金额上限 3000 元、每日最多新买 1 只；100股整数单位；填写失效位、次日与时间退出条件"
+              }
+            ]
+          }
+        ],
+        "eodPassed": false,
+        "status": "excluded",
+        "firstBlock": "市场环境",
+        "summary": "规则排除"
+      }
+    },
+    {
+      "code": "000573",
+      "name": "粤宏远Ａ",
+      "segment": "主板",
+      "date": "2026-12-22",
+      "boardCount": 4,
+      "targetBoard": 5,
+      "route": "4板 → 5板观察",
+      "grade": "D",
+      "score": 30,
+      "parts": [
+        {
+          "label": "市场适配",
+          "points": 0,
+          "max": 20
+        },
+        {
+          "label": "题材联动",
+          "points": 0,
+          "max": 25
+        },
+        {
+          "label": "早盘封板",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "封板稳定",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "量能适中",
+          "points": 0,
+          "max": 15
+        },
+        {
+          "label": "成交容量",
+          "points": 0,
+          "max": 10
+        }
+      ],
+      "close": 6.14,
+      "low": 6.14,
+      "amount": 37262450,
+      "turnoverRate": 0.9594038128852844,
+      "volumeRatio": 0.12251989474530002,
+      "firstTime": "09:25:00",
+      "breaks": 0,
+      "isOnePrice": true,
+      "isT": false,
+      "highBoardRisk": false,
+      "themes": [
+        {
+          "id": "gn_gqgn",
+          "name": "股期概念"
+        }
+      ],
+      "themeEvidence": {
+        "complete": false,
+        "name": null,
+        "limitCount": null,
+        "membershipDate": null
+      },
+      "hard": [
+        "市场环境：行情覆盖",
+        "市场环境：跌停下限未触线",
+        "封板与成交：目标日成交额",
+        "封板与成交：排除一字板"
+      ],
+      "missing": [
+        "市场环境：涨跌停与前日反馈完整",
+        "市场环境：晋级数据完整",
+        "市场环境：昨日涨停平均反馈",
+        "市场环境：收盘涨停数量",
+        "市场环境：收盘跌停数量",
+        "题材联动：目标日题材成分与涨停核验",
+        "题材联动：同题材收盘涨停"
+      ],
+      "plan": {
+        "status": "盘中条件待验证",
+        "patterns": [
+          "高板分歧回封"
+        ],
+        "referenceLow": 6.14,
+        "nextLimitReference": 6.75,
+        "note": "参考低点不是自动止损；次日除权需重算涨停价。买入价、失效价、股数和可成交性需在盘中信号时确定。"
+      },
+      "executionStatus": "未产生盘中信号，未成交",
+      "sequential": {
+        "version": "v0.2-relay-sequential",
+        "stages": [
+          {
+            "key": "route",
+            "name": "目标板数",
+            "status": "pass",
+            "checks": [
+              {
+                "label": "连续收盘涨停板数",
+                "status": "pass",
+                "detail": "昨日 4 板 → 目标 5 板"
+              },
+              {
+                "label": "普通主板",
+                "status": "pass",
+                "detail": "初期仅做普通沪深主板"
+              }
+            ]
+          },
+          {
+            "key": "market",
+            "name": "市场环境",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "行情覆盖",
+                "status": "fail",
+                "detail": "至少 98%，实际 77.64%"
+              },
+              {
+                "label": "涨跌停与前日反馈完整",
+                "status": "unknown",
+                "detail": "缺数据，不能推断完整环境"
+              },
+              {
+                "label": "晋级数据完整",
+                "status": "unknown",
+                "detail": "未知"
+              },
+              {
+                "label": "昨日涨停平均反馈",
+                "status": "unknown",
+                "detail": "不低于 0.00%，实际 未知"
+              },
+              {
+                "label": "收盘涨停数量",
+                "status": "unknown",
+                "detail": "至少 15 只；已核验 30 只（下限）"
+              },
+              {
+                "label": "收盘跌停数量",
+                "status": "unknown",
+                "detail": "少于 15 只；已核验 23 只（下限）"
+              },
+              {
+                "label": "跌停下限未触线",
+                "status": "fail",
+                "detail": "已核验跌停 ≥15 时直接暂停"
+              }
+            ]
+          },
+          {
+            "key": "theme",
+            "name": "题材联动",
+            "status": "unknown",
+            "checks": [
+              {
+                "label": "目标日题材成分与涨停核验",
+                "status": "unknown",
+                "detail": "缺少完整的产业题材证据"
+              },
+              {
+                "label": "同题材收盘涨停",
+                "status": "unknown",
+                "detail": "至少 3 只，实际 未知"
+              }
+            ]
+          },
+          {
+            "key": "stock",
+            "name": "封板与成交",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "目标日成交额",
+                "status": "fail",
+                "detail": "至少 1.00 亿元，实际 0.37亿元"
+              },
+              {
+                "label": "首次封板时间",
+                "status": "pass",
+                "detail": "不晚于 10:30:00，实际 09:25:00"
+              },
+              {
+                "label": "盘中开板次数",
+                "status": "pass",
+                "detail": "不超过 3 次，实际 0"
+              },
+              {
+                "label": "排除一字板",
+                "status": "fail",
+                "detail": "昨日一字板，跳过"
+              },
+              {
+                "label": "高板连续缩量后首次放量开板",
+                "status": "pass",
+                "detail": "未触发此排除项"
+              }
+            ]
+          },
+          {
+            "key": "intraday",
+            "name": "盘中回封确认",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "业务、催化与实时题材",
+                "status": "pending",
+                "detail": "核实公司业务与催化依据；记录另外至少2只题材股高于昨收；核心连板未明显走弱"
+              },
+              {
+                "label": "真实回封过程",
+                "status": "pending",
+                "detail": "记录触板 → 板下成交 → 回到实际涨停价且出现新封单的时间；日线不提供触发信号"
+              }
+            ]
+          },
+          {
+            "key": "plan",
+            "name": "仓位与退出计划",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "事前计划",
+                "status": "pending",
+                "detail": "每只金额上限 3000 元、每日最多新买 1 只；100股整数单位；填写失效位、次日与时间退出条件"
+              }
+            ]
+          }
+        ],
+        "eodPassed": false,
+        "status": "excluded",
+        "firstBlock": "市场环境",
+        "summary": "规则排除"
+      }
+    },
+    {
+      "code": "002482",
+      "name": "广田集团",
+      "segment": "主板",
+      "date": "2026-12-22",
+      "boardCount": 2,
+      "targetBoard": 3,
+      "route": "二板 → 三板观察",
+      "grade": "D",
+      "score": 30,
+      "parts": [
+        {
+          "label": "市场适配",
+          "points": 0,
+          "max": 20
+        },
+        {
+          "label": "题材联动",
+          "points": 0,
+          "max": 25
+        },
+        {
+          "label": "早盘封板",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "封板稳定",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "量能适中",
+          "points": 0,
+          "max": 15
+        },
+        {
+          "label": "成交容量",
+          "points": 0,
+          "max": 10
+        }
+      ],
+      "close": 1.07,
+      "low": 1.07,
+      "amount": 72313598,
+      "turnoverRate": 1.8054531812667847,
+      "volumeRatio": 0.29666697472280756,
+      "firstTime": "09:25:00",
+      "breaks": 0,
+      "isOnePrice": true,
+      "isT": false,
+      "highBoardRisk": false,
+      "themes": [],
+      "themeEvidence": {
+        "complete": false,
+        "name": null,
+        "limitCount": null,
+        "membershipDate": null
+      },
+      "hard": [
+        "市场环境：行情覆盖",
+        "市场环境：跌停下限未触线",
+        "封板与成交：目标日成交额",
+        "封板与成交：排除一字板"
+      ],
+      "missing": [
+        "市场环境：涨跌停与前日反馈完整",
+        "市场环境：晋级数据完整",
+        "市场环境：昨日涨停平均反馈",
+        "市场环境：收盘涨停数量",
+        "市场环境：收盘跌停数量",
+        "题材联动：目标日题材成分与涨停核验",
+        "题材联动：同题材收盘涨停"
+      ],
+      "plan": {
+        "status": "盘中条件待验证",
+        "patterns": [
+          "三板分歧回封"
+        ],
+        "referenceLow": 1.07,
+        "nextLimitReference": 1.18,
+        "note": "参考低点不是自动止损；次日除权需重算涨停价。买入价、失效价、股数和可成交性需在盘中信号时确定。"
+      },
+      "executionStatus": "未产生盘中信号，未成交",
+      "sequential": {
+        "version": "v0.2-relay-sequential",
+        "stages": [
+          {
+            "key": "route",
+            "name": "目标板数",
+            "status": "pass",
+            "checks": [
+              {
+                "label": "连续收盘涨停板数",
+                "status": "pass",
+                "detail": "昨日 2 板 → 目标 3 板"
+              },
+              {
+                "label": "普通主板",
+                "status": "pass",
+                "detail": "初期仅做普通沪深主板"
+              }
+            ]
+          },
+          {
+            "key": "market",
+            "name": "市场环境",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "行情覆盖",
+                "status": "fail",
+                "detail": "至少 98%，实际 77.64%"
+              },
+              {
+                "label": "涨跌停与前日反馈完整",
+                "status": "unknown",
+                "detail": "缺数据，不能推断完整环境"
+              },
+              {
+                "label": "晋级数据完整",
+                "status": "unknown",
+                "detail": "未知"
+              },
+              {
+                "label": "昨日涨停平均反馈",
+                "status": "unknown",
+                "detail": "不低于 0.00%，实际 未知"
+              },
+              {
+                "label": "收盘涨停数量",
+                "status": "unknown",
+                "detail": "至少 15 只；已核验 30 只（下限）"
+              },
+              {
+                "label": "收盘跌停数量",
+                "status": "unknown",
+                "detail": "少于 15 只；已核验 23 只（下限）"
+              },
+              {
+                "label": "跌停下限未触线",
+                "status": "fail",
+                "detail": "已核验跌停 ≥15 时直接暂停"
+              }
+            ]
+          },
+          {
+            "key": "theme",
+            "name": "题材联动",
+            "status": "unknown",
+            "checks": [
+              {
+                "label": "目标日题材成分与涨停核验",
+                "status": "unknown",
+                "detail": "缺少完整的产业题材证据"
+              },
+              {
+                "label": "同题材收盘涨停",
+                "status": "unknown",
+                "detail": "至少 3 只，实际 未知"
+              }
+            ]
+          },
+          {
+            "key": "stock",
+            "name": "封板与成交",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "目标日成交额",
+                "status": "fail",
+                "detail": "至少 1.00 亿元，实际 0.72亿元"
+              },
+              {
+                "label": "首次封板时间",
+                "status": "pass",
+                "detail": "不晚于 10:30:00，实际 09:25:00"
+              },
+              {
+                "label": "盘中开板次数",
+                "status": "pass",
+                "detail": "不超过 3 次，实际 0"
+              },
+              {
+                "label": "排除一字板",
+                "status": "fail",
+                "detail": "昨日一字板，跳过"
+              }
+            ]
+          },
+          {
+            "key": "intraday",
+            "name": "盘中回封确认",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "业务、催化与实时题材",
+                "status": "pending",
+                "detail": "核实公司业务与催化依据；记录另外至少2只题材股高于昨收；核心连板未明显走弱"
+              },
+              {
+                "label": "真实回封过程",
+                "status": "pending",
+                "detail": "记录触板 → 板下成交 → 回到实际涨停价且出现新封单的时间；日线不提供触发信号"
+              }
+            ]
+          },
+          {
+            "key": "plan",
+            "name": "仓位与退出计划",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "事前计划",
+                "status": "pending",
+                "detail": "每只金额上限 3000 元、每日最多新买 1 只；100股整数单位；填写失效位、次日与时间退出条件"
+              }
+            ]
+          }
+        ],
+        "eodPassed": false,
+        "status": "excluded",
+        "firstBlock": "市场环境",
+        "summary": "规则排除"
+      }
+    },
+    {
+      "code": "603352",
+      "name": "至信股份",
+      "segment": "主板",
+      "date": "2026-12-22",
+      "boardCount": 1,
+      "targetBoard": 2,
+      "route": "首板 → 二板观察",
+      "grade": "D",
+      "score": 30,
+      "parts": [
+        {
+          "label": "市场适配",
+          "points": 0,
+          "max": 20
+        },
+        {
+          "label": "题材联动",
+          "points": 0,
+          "max": 25
+        },
+        {
+          "label": "早盘封板",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "封板稳定",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "量能适中",
+          "points": 0,
+          "max": 15
+        },
+        {
+          "label": "成交容量",
+          "points": 0,
+          "max": 10
+        }
+      ],
+      "close": 22.87,
+      "low": 20.73,
+      "amount": 96698264,
+      "turnoverRate": 9.44333553314209,
+      "volumeRatio": 6.323859607657764,
+      "firstTime": "09:53:07",
+      "breaks": 0,
+      "isOnePrice": false,
+      "isT": false,
+      "highBoardRisk": false,
+      "themes": [],
+      "themeEvidence": {
+        "complete": false,
+        "name": null,
+        "limitCount": null,
+        "membershipDate": null
+      },
+      "hard": [
+        "市场环境：行情覆盖",
+        "市场环境：跌停下限未触线",
+        "封板与成交：目标日成交额"
+      ],
+      "missing": [
+        "市场环境：涨跌停与前日反馈完整",
+        "市场环境：晋级数据完整",
+        "市场环境：昨日涨停平均反馈",
+        "市场环境：收盘涨停数量",
+        "市场环境：收盘跌停数量",
+        "题材联动：目标日题材成分与涨停核验",
+        "题材联动：同题材收盘涨停"
+      ],
+      "plan": {
+        "status": "盘中条件待验证",
+        "patterns": [
+          "二板分歧回封"
+        ],
+        "referenceLow": 20.73,
+        "nextLimitReference": 25.16,
+        "note": "参考低点不是自动止损；次日除权需重算涨停价。买入价、失效价、股数和可成交性需在盘中信号时确定。"
+      },
+      "executionStatus": "未产生盘中信号，未成交",
+      "sequential": {
+        "version": "v0.2-relay-sequential",
+        "stages": [
+          {
+            "key": "route",
+            "name": "目标板数",
+            "status": "pass",
+            "checks": [
+              {
+                "label": "连续收盘涨停板数",
+                "status": "pass",
+                "detail": "昨日 1 板 → 目标 2 板"
+              },
+              {
+                "label": "普通主板",
+                "status": "pass",
+                "detail": "初期仅做普通沪深主板"
+              }
+            ]
+          },
+          {
+            "key": "market",
+            "name": "市场环境",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "行情覆盖",
+                "status": "fail",
+                "detail": "至少 98%，实际 77.64%"
+              },
+              {
+                "label": "涨跌停与前日反馈完整",
+                "status": "unknown",
+                "detail": "缺数据，不能推断完整环境"
+              },
+              {
+                "label": "晋级数据完整",
+                "status": "unknown",
+                "detail": "未知"
+              },
+              {
+                "label": "昨日涨停平均反馈",
+                "status": "unknown",
+                "detail": "不低于 0.00%，实际 未知"
+              },
+              {
+                "label": "收盘涨停数量",
+                "status": "unknown",
+                "detail": "至少 15 只；已核验 30 只（下限）"
+              },
+              {
+                "label": "收盘跌停数量",
+                "status": "unknown",
+                "detail": "少于 15 只；已核验 23 只（下限）"
+              },
+              {
+                "label": "跌停下限未触线",
+                "status": "fail",
+                "detail": "已核验跌停 ≥15 时直接暂停"
+              }
+            ]
+          },
+          {
+            "key": "theme",
+            "name": "题材联动",
+            "status": "unknown",
+            "checks": [
+              {
+                "label": "目标日题材成分与涨停核验",
+                "status": "unknown",
+                "detail": "缺少完整的产业题材证据"
+              },
+              {
+                "label": "同题材收盘涨停",
+                "status": "unknown",
+                "detail": "至少 3 只，实际 未知"
+              }
+            ]
+          },
+          {
+            "key": "stock",
+            "name": "封板与成交",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "目标日成交额",
+                "status": "fail",
+                "detail": "至少 1.00 亿元，实际 0.97亿元"
+              },
+              {
+                "label": "首次封板时间",
+                "status": "pass",
+                "detail": "不晚于 10:30:00，实际 09:53:07"
+              },
+              {
+                "label": "盘中开板次数",
+                "status": "pass",
+                "detail": "不超过 3 次，实际 0"
+              },
+              {
+                "label": "排除一字板",
+                "status": "pass",
+                "detail": "昨日非一字板"
+              }
+            ]
+          },
+          {
+            "key": "intraday",
+            "name": "盘中回封确认",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "业务、催化与实时题材",
+                "status": "pending",
+                "detail": "核实公司业务与催化依据；记录另外至少2只题材股高于昨收；核心连板未明显走弱"
+              },
+              {
+                "label": "真实回封过程",
+                "status": "pending",
+                "detail": "记录触板 → 板下成交 → 回到实际涨停价且出现新封单的时间；日线不提供触发信号"
+              }
+            ]
+          },
+          {
+            "key": "plan",
+            "name": "仓位与退出计划",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "事前计划",
+                "status": "pending",
+                "detail": "每只金额上限 3000 元、每日最多新买 1 只；100股整数单位；填写失效位、次日与时间退出条件"
+              }
+            ]
+          }
+        ],
+        "eodPassed": false,
+        "status": "excluded",
+        "firstBlock": "市场环境",
+        "summary": "规则排除"
+      }
+    },
+    {
+      "code": "003026",
+      "name": "中晶科技",
+      "segment": "主板",
+      "date": "2026-12-22",
+      "boardCount": 1,
+      "targetBoard": 2,
+      "route": "首板 → 二板观察",
+      "grade": "D",
+      "score": 25,
+      "parts": [
+        {
+          "label": "市场适配",
+          "points": 0,
+          "max": 20
+        },
+        {
+          "label": "题材联动",
+          "points": 0,
+          "max": 25
+        },
+        {
+          "label": "早盘封板",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "封板稳定",
+          "points": 0,
+          "max": 15
+        },
+        {
+          "label": "量能适中",
+          "points": 0,
+          "max": 15
+        },
+        {
+          "label": "成交容量",
+          "points": 10,
+          "max": 10
+        }
+      ],
+      "close": 29.02,
+      "low": 26.4,
+      "amount": 1004323168,
+      "turnoverRate": 24.364381790161133,
+      "volumeRatio": 4.39700306959807,
+      "firstTime": "09:36:48",
+      "breaks": 4,
+      "isOnePrice": false,
+      "isT": false,
+      "highBoardRisk": false,
+      "themes": [],
+      "themeEvidence": {
+        "complete": false,
+        "name": null,
+        "limitCount": null,
+        "membershipDate": null
+      },
+      "hard": [
+        "市场环境：行情覆盖",
+        "市场环境：跌停下限未触线",
+        "封板与成交：盘中开板次数"
+      ],
+      "missing": [
+        "市场环境：涨跌停与前日反馈完整",
+        "市场环境：晋级数据完整",
+        "市场环境：昨日涨停平均反馈",
+        "市场环境：收盘涨停数量",
+        "市场环境：收盘跌停数量",
+        "题材联动：目标日题材成分与涨停核验",
+        "题材联动：同题材收盘涨停"
+      ],
+      "plan": {
+        "status": "盘中条件待验证",
+        "patterns": [
+          "二板分歧回封"
+        ],
+        "referenceLow": 26.4,
+        "nextLimitReference": 31.92,
+        "note": "参考低点不是自动止损；次日除权需重算涨停价。买入价、失效价、股数和可成交性需在盘中信号时确定。"
+      },
+      "executionStatus": "未产生盘中信号，未成交",
+      "sequential": {
+        "version": "v0.2-relay-sequential",
+        "stages": [
+          {
+            "key": "route",
+            "name": "目标板数",
+            "status": "pass",
+            "checks": [
+              {
+                "label": "连续收盘涨停板数",
+                "status": "pass",
+                "detail": "昨日 1 板 → 目标 2 板"
+              },
+              {
+                "label": "普通主板",
+                "status": "pass",
+                "detail": "初期仅做普通沪深主板"
+              }
+            ]
+          },
+          {
+            "key": "market",
+            "name": "市场环境",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "行情覆盖",
+                "status": "fail",
+                "detail": "至少 98%，实际 77.64%"
+              },
+              {
+                "label": "涨跌停与前日反馈完整",
+                "status": "unknown",
+                "detail": "缺数据，不能推断完整环境"
+              },
+              {
+                "label": "晋级数据完整",
+                "status": "unknown",
+                "detail": "未知"
+              },
+              {
+                "label": "昨日涨停平均反馈",
+                "status": "unknown",
+                "detail": "不低于 0.00%，实际 未知"
+              },
+              {
+                "label": "收盘涨停数量",
+                "status": "unknown",
+                "detail": "至少 15 只；已核验 30 只（下限）"
+              },
+              {
+                "label": "收盘跌停数量",
+                "status": "unknown",
+                "detail": "少于 15 只；已核验 23 只（下限）"
+              },
+              {
+                "label": "跌停下限未触线",
+                "status": "fail",
+                "detail": "已核验跌停 ≥15 时直接暂停"
+              }
+            ]
+          },
+          {
+            "key": "theme",
+            "name": "题材联动",
+            "status": "unknown",
+            "checks": [
+              {
+                "label": "目标日题材成分与涨停核验",
+                "status": "unknown",
+                "detail": "缺少完整的产业题材证据"
+              },
+              {
+                "label": "同题材收盘涨停",
+                "status": "unknown",
+                "detail": "至少 3 只，实际 未知"
+              }
+            ]
+          },
+          {
+            "key": "stock",
+            "name": "封板与成交",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "目标日成交额",
+                "status": "pass",
+                "detail": "至少 1.00 亿元，实际 10.04亿元"
+              },
+              {
+                "label": "首次封板时间",
+                "status": "pass",
+                "detail": "不晚于 10:30:00，实际 09:36:48"
+              },
+              {
+                "label": "盘中开板次数",
+                "status": "fail",
+                "detail": "不超过 3 次，实际 4"
+              },
+              {
+                "label": "排除一字板",
+                "status": "pass",
+                "detail": "昨日非一字板"
+              }
+            ]
+          },
+          {
+            "key": "intraday",
+            "name": "盘中回封确认",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "业务、催化与实时题材",
+                "status": "pending",
+                "detail": "核实公司业务与催化依据；记录另外至少2只题材股高于昨收；核心连板未明显走弱"
+              },
+              {
+                "label": "真实回封过程",
+                "status": "pending",
+                "detail": "记录触板 → 板下成交 → 回到实际涨停价且出现新封单的时间；日线不提供触发信号"
+              }
+            ]
+          },
+          {
+            "key": "plan",
+            "name": "仓位与退出计划",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "事前计划",
+                "status": "pending",
+                "detail": "每只金额上限 3000 元、每日最多新买 1 只；100股整数单位；填写失效位、次日与时间退出条件"
+              }
+            ]
+          }
+        ],
+        "eodPassed": false,
+        "status": "excluded",
+        "firstBlock": "市场环境",
+        "summary": "规则排除"
+      }
+    },
+    {
+      "code": "603080",
+      "name": "新疆火炬",
+      "segment": "主板",
+      "date": "2026-12-22",
+      "boardCount": 2,
+      "targetBoard": 3,
+      "route": "二板 → 三板观察",
+      "grade": "D",
+      "score": 25,
+      "parts": [
+        {
+          "label": "市场适配",
+          "points": 0,
+          "max": 20
+        },
+        {
+          "label": "题材联动",
+          "points": 0,
+          "max": 25
+        },
+        {
+          "label": "早盘封板",
+          "points": 0,
+          "max": 15
+        },
+        {
+          "label": "封板稳定",
+          "points": 0,
+          "max": 15
+        },
+        {
+          "label": "量能适中",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "成交容量",
+          "points": 10,
+          "max": 10
+        }
+      ],
+      "close": 36.42,
+      "low": 32.8,
+      "amount": 885614608,
+      "turnoverRate": 17.65807342529297,
+      "volumeRatio": 1.0314791406418353,
+      "firstTime": "11:18:48",
+      "breaks": 8,
+      "isOnePrice": false,
+      "isT": false,
+      "highBoardRisk": false,
+      "themes": [],
+      "themeEvidence": {
+        "complete": false,
+        "name": null,
+        "limitCount": null,
+        "membershipDate": null
+      },
+      "hard": [
+        "市场环境：行情覆盖",
+        "市场环境：跌停下限未触线",
+        "封板与成交：首次封板时间",
+        "封板与成交：盘中开板次数"
+      ],
+      "missing": [
+        "市场环境：涨跌停与前日反馈完整",
+        "市场环境：晋级数据完整",
+        "市场环境：昨日涨停平均反馈",
+        "市场环境：收盘涨停数量",
+        "市场环境：收盘跌停数量",
+        "题材联动：目标日题材成分与涨停核验",
+        "题材联动：同题材收盘涨停"
+      ],
+      "plan": {
+        "status": "盘中条件待验证",
+        "patterns": [
+          "三板分歧回封"
+        ],
+        "referenceLow": 32.8,
+        "nextLimitReference": 40.06,
+        "note": "参考低点不是自动止损；次日除权需重算涨停价。买入价、失效价、股数和可成交性需在盘中信号时确定。"
+      },
+      "executionStatus": "未产生盘中信号，未成交",
+      "sequential": {
+        "version": "v0.2-relay-sequential",
+        "stages": [
+          {
+            "key": "route",
+            "name": "目标板数",
+            "status": "pass",
+            "checks": [
+              {
+                "label": "连续收盘涨停板数",
+                "status": "pass",
+                "detail": "昨日 2 板 → 目标 3 板"
+              },
+              {
+                "label": "普通主板",
+                "status": "pass",
+                "detail": "初期仅做普通沪深主板"
+              }
+            ]
+          },
+          {
+            "key": "market",
+            "name": "市场环境",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "行情覆盖",
+                "status": "fail",
+                "detail": "至少 98%，实际 77.64%"
+              },
+              {
+                "label": "涨跌停与前日反馈完整",
+                "status": "unknown",
+                "detail": "缺数据，不能推断完整环境"
+              },
+              {
+                "label": "晋级数据完整",
+                "status": "unknown",
+                "detail": "未知"
+              },
+              {
+                "label": "昨日涨停平均反馈",
+                "status": "unknown",
+                "detail": "不低于 0.00%，实际 未知"
+              },
+              {
+                "label": "收盘涨停数量",
+                "status": "unknown",
+                "detail": "至少 15 只；已核验 30 只（下限）"
+              },
+              {
+                "label": "收盘跌停数量",
+                "status": "unknown",
+                "detail": "少于 15 只；已核验 23 只（下限）"
+              },
+              {
+                "label": "跌停下限未触线",
+                "status": "fail",
+                "detail": "已核验跌停 ≥15 时直接暂停"
+              }
+            ]
+          },
+          {
+            "key": "theme",
+            "name": "题材联动",
+            "status": "unknown",
+            "checks": [
+              {
+                "label": "目标日题材成分与涨停核验",
+                "status": "unknown",
+                "detail": "缺少完整的产业题材证据"
+              },
+              {
+                "label": "同题材收盘涨停",
+                "status": "unknown",
+                "detail": "至少 3 只，实际 未知"
+              }
+            ]
+          },
+          {
+            "key": "stock",
+            "name": "封板与成交",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "目标日成交额",
+                "status": "pass",
+                "detail": "至少 1.00 亿元，实际 8.86亿元"
+              },
+              {
+                "label": "首次封板时间",
+                "status": "fail",
+                "detail": "不晚于 10:30:00，实际 11:18:48"
+              },
+              {
+                "label": "盘中开板次数",
+                "status": "fail",
+                "detail": "不超过 3 次，实际 8"
+              },
+              {
+                "label": "排除一字板",
+                "status": "pass",
+                "detail": "昨日非一字板"
+              }
+            ]
+          },
+          {
+            "key": "intraday",
+            "name": "盘中回封确认",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "业务、催化与实时题材",
+                "status": "pending",
+                "detail": "核实公司业务与催化依据；记录另外至少2只题材股高于昨收；核心连板未明显走弱"
+              },
+              {
+                "label": "真实回封过程",
+                "status": "pending",
+                "detail": "记录触板 → 板下成交 → 回到实际涨停价且出现新封单的时间；日线不提供触发信号"
+              }
+            ]
+          },
+          {
+            "key": "plan",
+            "name": "仓位与退出计划",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "事前计划",
+                "status": "pending",
+                "detail": "每只金额上限 3000 元、每日最多新买 1 只；100股整数单位；填写失效位、次日与时间退出条件"
+              }
+            ]
+          }
+        ],
+        "eodPassed": false,
+        "status": "excluded",
+        "firstBlock": "市场环境",
+        "summary": "规则排除"
+      }
+    },
+    {
+      "code": "603755",
+      "name": "日辰股份",
+      "segment": "主板",
+      "date": "2026-12-22",
+      "boardCount": 1,
+      "targetBoard": 2,
+      "route": "首板 → 二板观察",
+      "grade": "D",
+      "score": 25,
+      "parts": [
+        {
+          "label": "市场适配",
+          "points": 0,
+          "max": 20
+        },
+        {
+          "label": "题材联动",
+          "points": 0,
+          "max": 25
+        },
+        {
+          "label": "早盘封板",
+          "points": 0,
+          "max": 15
+        },
+        {
+          "label": "封板稳定",
+          "points": 0,
+          "max": 15
+        },
+        {
+          "label": "量能适中",
+          "points": 15,
+          "max": 15
+        },
+        {
+          "label": "成交容量",
+          "points": 10,
+          "max": 10
+        }
+      ],
+      "close": 28.4,
+      "low": 25.87,
+      "amount": 145779736,
+      "turnoverRate": 5.349764823913574,
+      "volumeRatio": 3.0327209179332706,
+      "firstTime": "13:52:19",
+      "breaks": 4,
+      "isOnePrice": false,
+      "isT": false,
+      "highBoardRisk": false,
+      "themes": [],
+      "themeEvidence": {
+        "complete": false,
+        "name": null,
+        "limitCount": null,
+        "membershipDate": null
+      },
+      "hard": [
+        "市场环境：行情覆盖",
+        "市场环境：跌停下限未触线",
+        "封板与成交：首次封板时间",
+        "封板与成交：盘中开板次数"
+      ],
+      "missing": [
+        "市场环境：涨跌停与前日反馈完整",
+        "市场环境：晋级数据完整",
+        "市场环境：昨日涨停平均反馈",
+        "市场环境：收盘涨停数量",
+        "市场环境：收盘跌停数量",
+        "题材联动：目标日题材成分与涨停核验",
+        "题材联动：同题材收盘涨停"
+      ],
+      "plan": {
+        "status": "盘中条件待验证",
+        "patterns": [
+          "二板分歧回封"
+        ],
+        "referenceLow": 25.87,
+        "nextLimitReference": 31.24,
+        "note": "参考低点不是自动止损；次日除权需重算涨停价。买入价、失效价、股数和可成交性需在盘中信号时确定。"
+      },
+      "executionStatus": "未产生盘中信号，未成交",
+      "sequential": {
+        "version": "v0.2-relay-sequential",
+        "stages": [
+          {
+            "key": "route",
+            "name": "目标板数",
+            "status": "pass",
+            "checks": [
+              {
+                "label": "连续收盘涨停板数",
+                "status": "pass",
+                "detail": "昨日 1 板 → 目标 2 板"
+              },
+              {
+                "label": "普通主板",
+                "status": "pass",
+                "detail": "初期仅做普通沪深主板"
+              }
+            ]
+          },
+          {
+            "key": "market",
+            "name": "市场环境",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "行情覆盖",
+                "status": "fail",
+                "detail": "至少 98%，实际 77.64%"
+              },
+              {
+                "label": "涨跌停与前日反馈完整",
+                "status": "unknown",
+                "detail": "缺数据，不能推断完整环境"
+              },
+              {
+                "label": "晋级数据完整",
+                "status": "unknown",
+                "detail": "未知"
+              },
+              {
+                "label": "昨日涨停平均反馈",
+                "status": "unknown",
+                "detail": "不低于 0.00%，实际 未知"
+              },
+              {
+                "label": "收盘涨停数量",
+                "status": "unknown",
+                "detail": "至少 15 只；已核验 30 只（下限）"
+              },
+              {
+                "label": "收盘跌停数量",
+                "status": "unknown",
+                "detail": "少于 15 只；已核验 23 只（下限）"
+              },
+              {
+                "label": "跌停下限未触线",
+                "status": "fail",
+                "detail": "已核验跌停 ≥15 时直接暂停"
+              }
+            ]
+          },
+          {
+            "key": "theme",
+            "name": "题材联动",
+            "status": "unknown",
+            "checks": [
+              {
+                "label": "目标日题材成分与涨停核验",
+                "status": "unknown",
+                "detail": "缺少完整的产业题材证据"
+              },
+              {
+                "label": "同题材收盘涨停",
+                "status": "unknown",
+                "detail": "至少 3 只，实际 未知"
+              }
+            ]
+          },
+          {
+            "key": "stock",
+            "name": "封板与成交",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "目标日成交额",
+                "status": "pass",
+                "detail": "至少 1.00 亿元，实际 1.46亿元"
+              },
+              {
+                "label": "首次封板时间",
+                "status": "fail",
+                "detail": "不晚于 10:30:00，实际 13:52:19"
+              },
+              {
+                "label": "盘中开板次数",
+                "status": "fail",
+                "detail": "不超过 3 次，实际 4"
+              },
+              {
+                "label": "排除一字板",
+                "status": "pass",
+                "detail": "昨日非一字板"
+              }
+            ]
+          },
+          {
+            "key": "intraday",
+            "name": "盘中回封确认",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "业务、催化与实时题材",
+                "status": "pending",
+                "detail": "核实公司业务与催化依据；记录另外至少2只题材股高于昨收；核心连板未明显走弱"
+              },
+              {
+                "label": "真实回封过程",
+                "status": "pending",
+                "detail": "记录触板 → 板下成交 → 回到实际涨停价且出现新封单的时间；日线不提供触发信号"
+              }
+            ]
+          },
+          {
+            "key": "plan",
+            "name": "仓位与退出计划",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "事前计划",
+                "status": "pending",
+                "detail": "每只金额上限 3000 元、每日最多新买 1 只；100股整数单位；填写失效位、次日与时间退出条件"
+              }
+            ]
+          }
+        ],
+        "eodPassed": false,
+        "status": "excluded",
+        "firstBlock": "市场环境",
+        "summary": "规则排除"
+      }
+    },
+    {
+      "code": "603293",
+      "name": "埃泰克",
+      "segment": "主板",
+      "date": "2026-12-22",
+      "boardCount": 2,
+      "targetBoard": 3,
+      "route": "二板 → 三板观察",
+      "grade": "D",
+      "score": 18,
+      "parts": [
+        {
+          "label": "市场适配",
+          "points": 0,
+          "max": 20
+        },
+        {
+          "label": "题材联动",
+          "points": 0,
+          "max": 25
+        },
+        {
+          "label": "早盘封板",
+          "points": 0,
+          "max": 15
+        },
+        {
+          "label": "封板稳定",
+          "points": 8,
+          "max": 15
+        },
+        {
+          "label": "量能适中",
+          "points": 0,
+          "max": 15
+        },
+        {
+          "label": "成交容量",
+          "points": 10,
+          "max": 10
+        }
+      ],
+      "close": 33.96,
+      "low": 30.39,
+      "amount": 303421232,
+      "turnoverRate": 26.42690658569336,
+      "volumeRatio": 4.079282755515417,
+      "firstTime": "14:34:16",
+      "breaks": 1,
+      "isOnePrice": false,
+      "isT": false,
+      "highBoardRisk": false,
+      "themes": [],
+      "themeEvidence": {
+        "complete": false,
+        "name": null,
+        "limitCount": null,
+        "membershipDate": null
+      },
+      "hard": [
+        "市场环境：行情覆盖",
+        "市场环境：跌停下限未触线",
+        "封板与成交：首次封板时间"
+      ],
+      "missing": [
+        "市场环境：涨跌停与前日反馈完整",
+        "市场环境：晋级数据完整",
+        "市场环境：昨日涨停平均反馈",
+        "市场环境：收盘涨停数量",
+        "市场环境：收盘跌停数量",
+        "题材联动：目标日题材成分与涨停核验",
+        "题材联动：同题材收盘涨停"
+      ],
+      "plan": {
+        "status": "盘中条件待验证",
+        "patterns": [
+          "三板分歧回封"
+        ],
+        "referenceLow": 30.39,
+        "nextLimitReference": 37.36,
+        "note": "参考低点不是自动止损；次日除权需重算涨停价。买入价、失效价、股数和可成交性需在盘中信号时确定。"
+      },
+      "executionStatus": "未产生盘中信号，未成交",
+      "sequential": {
+        "version": "v0.2-relay-sequential",
+        "stages": [
+          {
+            "key": "route",
+            "name": "目标板数",
+            "status": "pass",
+            "checks": [
+              {
+                "label": "连续收盘涨停板数",
+                "status": "pass",
+                "detail": "昨日 2 板 → 目标 3 板"
+              },
+              {
+                "label": "普通主板",
+                "status": "pass",
+                "detail": "初期仅做普通沪深主板"
+              }
+            ]
+          },
+          {
+            "key": "market",
+            "name": "市场环境",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "行情覆盖",
+                "status": "fail",
+                "detail": "至少 98%，实际 77.64%"
+              },
+              {
+                "label": "涨跌停与前日反馈完整",
+                "status": "unknown",
+                "detail": "缺数据，不能推断完整环境"
+              },
+              {
+                "label": "晋级数据完整",
+                "status": "unknown",
+                "detail": "未知"
+              },
+              {
+                "label": "昨日涨停平均反馈",
+                "status": "unknown",
+                "detail": "不低于 0.00%，实际 未知"
+              },
+              {
+                "label": "收盘涨停数量",
+                "status": "unknown",
+                "detail": "至少 15 只；已核验 30 只（下限）"
+              },
+              {
+                "label": "收盘跌停数量",
+                "status": "unknown",
+                "detail": "少于 15 只；已核验 23 只（下限）"
+              },
+              {
+                "label": "跌停下限未触线",
+                "status": "fail",
+                "detail": "已核验跌停 ≥15 时直接暂停"
+              }
+            ]
+          },
+          {
+            "key": "theme",
+            "name": "题材联动",
+            "status": "unknown",
+            "checks": [
+              {
+                "label": "目标日题材成分与涨停核验",
+                "status": "unknown",
+                "detail": "缺少完整的产业题材证据"
+              },
+              {
+                "label": "同题材收盘涨停",
+                "status": "unknown",
+                "detail": "至少 3 只，实际 未知"
+              }
+            ]
+          },
+          {
+            "key": "stock",
+            "name": "封板与成交",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "目标日成交额",
+                "status": "pass",
+                "detail": "至少 1.00 亿元，实际 3.03亿元"
+              },
+              {
+                "label": "首次封板时间",
+                "status": "fail",
+                "detail": "不晚于 10:30:00，实际 14:34:16"
+              },
+              {
+                "label": "盘中开板次数",
+                "status": "pass",
+                "detail": "不超过 3 次，实际 1"
+              },
+              {
+                "label": "排除一字板",
+                "status": "pass",
+                "detail": "昨日非一字板"
+              }
+            ]
+          },
+          {
+            "key": "intraday",
+            "name": "盘中回封确认",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "业务、催化与实时题材",
+                "status": "pending",
+                "detail": "核实公司业务与催化依据；记录另外至少2只题材股高于昨收；核心连板未明显走弱"
+              },
+              {
+                "label": "真实回封过程",
+                "status": "pending",
+                "detail": "记录触板 → 板下成交 → 回到实际涨停价且出现新封单的时间；日线不提供触发信号"
+              }
+            ]
+          },
+          {
+            "key": "plan",
+            "name": "仓位与退出计划",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "事前计划",
+                "status": "pending",
+                "detail": "每只金额上限 3000 元、每日最多新买 1 只；100股整数单位；填写失效位、次日与时间退出条件"
+              }
+            ]
+          }
+        ],
+        "eodPassed": false,
+        "status": "excluded",
+        "firstBlock": "市场环境",
+        "summary": "规则排除"
+      }
+    },
+    {
+      "code": "001325",
+      "name": "元创股份",
+      "segment": "主板",
+      "date": "2026-12-22",
+      "boardCount": 2,
+      "targetBoard": 3,
+      "route": "二板 → 三板观察",
+      "grade": "D",
+      "score": 10,
+      "parts": [
+        {
+          "label": "市场适配",
+          "points": 0,
+          "max": 20
+        },
+        {
+          "label": "题材联动",
+          "points": 0,
+          "max": 25
+        },
+        {
+          "label": "早盘封板",
+          "points": 0,
+          "max": 15
+        },
+        {
+          "label": "封板稳定",
+          "points": 0,
+          "max": 15
+        },
+        {
+          "label": "量能适中",
+          "points": 0,
+          "max": 15
+        },
+        {
+          "label": "成交容量",
+          "points": 10,
+          "max": 10
+        }
+      ],
+      "close": 39.45,
+      "low": 36.42,
+      "amount": 272824448,
+      "turnoverRate": 31.925411224365234,
+      "volumeRatio": 6.175683464196747,
+      "firstTime": "13:06:36",
+      "breaks": 6,
+      "isOnePrice": false,
+      "isT": false,
+      "highBoardRisk": false,
+      "themes": [],
+      "themeEvidence": {
+        "complete": false,
+        "name": null,
+        "limitCount": null,
+        "membershipDate": null
+      },
+      "hard": [
+        "市场环境：行情覆盖",
+        "市场环境：跌停下限未触线",
+        "封板与成交：首次封板时间",
+        "封板与成交：盘中开板次数"
+      ],
+      "missing": [
+        "市场环境：涨跌停与前日反馈完整",
+        "市场环境：晋级数据完整",
+        "市场环境：昨日涨停平均反馈",
+        "市场环境：收盘涨停数量",
+        "市场环境：收盘跌停数量",
+        "题材联动：目标日题材成分与涨停核验",
+        "题材联动：同题材收盘涨停"
+      ],
+      "plan": {
+        "status": "盘中条件待验证",
+        "patterns": [
+          "三板分歧回封"
+        ],
+        "referenceLow": 36.42,
+        "nextLimitReference": 43.4,
+        "note": "参考低点不是自动止损；次日除权需重算涨停价。买入价、失效价、股数和可成交性需在盘中信号时确定。"
+      },
+      "executionStatus": "未产生盘中信号，未成交",
+      "sequential": {
+        "version": "v0.2-relay-sequential",
+        "stages": [
+          {
+            "key": "route",
+            "name": "目标板数",
+            "status": "pass",
+            "checks": [
+              {
+                "label": "连续收盘涨停板数",
+                "status": "pass",
+                "detail": "昨日 2 板 → 目标 3 板"
+              },
+              {
+                "label": "普通主板",
+                "status": "pass",
+                "detail": "初期仅做普通沪深主板"
+              }
+            ]
+          },
+          {
+            "key": "market",
+            "name": "市场环境",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "行情覆盖",
+                "status": "fail",
+                "detail": "至少 98%，实际 77.64%"
+              },
+              {
+                "label": "涨跌停与前日反馈完整",
+                "status": "unknown",
+                "detail": "缺数据，不能推断完整环境"
+              },
+              {
+                "label": "晋级数据完整",
+                "status": "unknown",
+                "detail": "未知"
+              },
+              {
+                "label": "昨日涨停平均反馈",
+                "status": "unknown",
+                "detail": "不低于 0.00%，实际 未知"
+              },
+              {
+                "label": "收盘涨停数量",
+                "status": "unknown",
+                "detail": "至少 15 只；已核验 30 只（下限）"
+              },
+              {
+                "label": "收盘跌停数量",
+                "status": "unknown",
+                "detail": "少于 15 只；已核验 23 只（下限）"
+              },
+              {
+                "label": "跌停下限未触线",
+                "status": "fail",
+                "detail": "已核验跌停 ≥15 时直接暂停"
+              }
+            ]
+          },
+          {
+            "key": "theme",
+            "name": "题材联动",
+            "status": "unknown",
+            "checks": [
+              {
+                "label": "目标日题材成分与涨停核验",
+                "status": "unknown",
+                "detail": "缺少完整的产业题材证据"
+              },
+              {
+                "label": "同题材收盘涨停",
+                "status": "unknown",
+                "detail": "至少 3 只，实际 未知"
+              }
+            ]
+          },
+          {
+            "key": "stock",
+            "name": "封板与成交",
+            "status": "fail",
+            "checks": [
+              {
+                "label": "目标日成交额",
+                "status": "pass",
+                "detail": "至少 1.00 亿元，实际 2.73亿元"
+              },
+              {
+                "label": "首次封板时间",
+                "status": "fail",
+                "detail": "不晚于 10:30:00，实际 13:06:36"
+              },
+              {
+                "label": "盘中开板次数",
+                "status": "fail",
+                "detail": "不超过 3 次，实际 6"
+              },
+              {
+                "label": "排除一字板",
+                "status": "pass",
+                "detail": "昨日非一字板"
+              }
+            ]
+          },
+          {
+            "key": "intraday",
+            "name": "盘中回封确认",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "业务、催化与实时题材",
+                "status": "pending",
+                "detail": "核实公司业务与催化依据；记录另外至少2只题材股高于昨收；核心连板未明显走弱"
+              },
+              {
+                "label": "真实回封过程",
+                "status": "pending",
+                "detail": "记录触板 → 板下成交 → 回到实际涨停价且出现新封单的时间；日线不提供触发信号"
+              }
+            ]
+          },
+          {
+            "key": "plan",
+            "name": "仓位与退出计划",
+            "status": "pending",
+            "checks": [
+              {
+                "label": "事前计划",
+                "status": "pending",
+                "detail": "每只金额上限 3000 元、每日最多新买 1 只；100股整数单位；填写失效位、次日与时间退出条件"
+              }
+            ]
+          }
+        ],
+        "eodPassed": false,
+        "status": "excluded",
+        "firstBlock": "市场环境",
+        "summary": "规则排除"
+      }
+    }
+  ],
+  "review": {
+    "status": "pending",
+    "items": [],
+    "reason": "没有上一交易日事前冻结的完整名单；历史重扫不计成绩",
+    "label": "观察反馈，非交易收益"
+  },
+  "unresolved": [
+    {
+      "code": "603159",
+      "name": "上海亚虹",
+      "reason": "停牌、缺日线或价量无效"
+    }
+  ],
+  "errors": [],
+  "settings": {
+    "minimumCoverage": 0.98,
+    "maxChecks": 250,
+    "maxCheckMinutes": 4,
+    "minimumAmount": 100000000,
+    "minimumThemeLimits": 3,
+    "minimumThemeCoverage": 0.95,
+    "earlyTime": "10:30:00",
+    "maximumBreaks": 3,
+    "minimumScore": 70,
+    "watchScore": 50,
+    "minimumVolumeRatio": 0.8,
+    "maximumVolumeRatio": 4,
+    "retreatDownCount": 15,
+    "retreatFeedback": -0.02,
+    "risingLimitCount": 40,
+    "risingPromotion": 0.3,
+    "iceLimitCount": 15,
+    "sequential": {
+      "minimumCoverage": 0.98,
+      "minimumLimits": 15,
+      "maximumDowns": 15,
+      "minimumFeedback": 0,
+      "minimumThemeLimits": 3,
+      "minimumAmount": 100000000,
+      "earlyTime": "10:30:00",
+      "maximumBreaks": 3,
+      "mainBoardOnly": true,
+      "positionCap": 3000,
+      "maxNewPositions": 1,
+      "riskFraction": 0.005,
+      "costReserve": 20
+    }
+  },
+  "snapshotFile": "market-snapshot-2026-12-22.json",
+  "note": "v0.2顺序筛选：B盘后通过、待人工盘中复核；C缺项；D排除。研究分不是胜率，未产生盘中信号或成交。"
+}
