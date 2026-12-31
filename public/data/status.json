@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "status": "partial",
-  "startedAt": "2026-12-30T15:23:10.484Z",
+  "startedAt": "2026-12-31T15:33:35.863Z",
   "phase": "部分数据未完成，不能解读为全市场筛选结果",
-  "done": 4423,
-  "total": 4423,
-  "generatedAt": "2026-12-30T15:50:02.429Z",
-  "candidateCount": 49
+  "done": 4424,
+  "total": 4424,
+  "generatedAt": "2026-12-31T16:00:36.927Z",
+  "candidateCount": 39
 }
