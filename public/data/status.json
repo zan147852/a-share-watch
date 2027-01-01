@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-31",
-  "status": "partial",
-  "startedAt": "2026-12-31T15:33:35.863Z",
-  "phase": "部分数据未完成，不能解读为全市场筛选结果",
-  "done": 4424,
-  "total": 4424,
-  "generatedAt": "2026-12-31T16:00:36.927Z",
-  "candidateCount": 39
+  "date": "2027-01-01",
+  "status": "no_target_bar",
+  "startedAt": "2027-01-01T15:57:17.331Z",
+  "phase": "行情源没有目标日指数K线，可能休市或数据尚未更新；不视为无候选",
+  "done": 0,
+  "total": 0,
+  "generatedAt": "2027-01-01T15:57:17.331Z",
+  "candidateCount": 0
 }
